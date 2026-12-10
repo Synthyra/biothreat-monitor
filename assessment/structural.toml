@@ -1,0 +1,107 @@
+# Structural threads (accidental and deliberate domains) and the mitigation score.
+# Authors' judgment from public evidence (METHODOLOGY.md sections 5.5 and 7); formal elicitation is planned.
+# Scores 0-10 for imminence (i), severity (s), scale (c); confidence 0-1. Governance and
+# capability-diffusion indicators only; no agent-specific or pathway assessment.
+version = "v0-draft"
+
+[[thread]]
+id = "screening-gap"
+superseded_by = "engineered"   # measured by the Engineered Biothreat sub-index (METHODOLOGY.md section 8)
+domain = "deliberate"
+name = "Synthesis screening gap"
+i = 4.0
+s = 8.0
+severity_rationale = "Severity (method 0.2.0, authors' judgment): unchanged at 8.0, matching engineered-deliberate; fallback only, not scored while the engineered sub-index runs."
+c = 6.0
+confidence = 0.6
+dynamic_topic = "synthesis-screening"
+rationale = """No binding screening mandate is in force yet: NSTM-6 procurement deadlines start 13 Jul 2027 and
+NIST standards are due 3 Feb 2027. Screening is voluntary (IGSC, about 80% of market by one estimate). Published
+work shows AI-redesigned sequences can slip past homology screening until patched. Imminence is moderate
+because the gap is closing on a dated schedule."""
+evidence = [
+  "https://www.whitehouse.gov/wp-content/uploads/2026/11/NSTM-6-NASS-Policy.pdf",
+  "https://www.science.org/doi/abs/10.1126/science.adu8578",
+  "https://www.longtermresilience.org/reports/cost-benefit-analysis-of-synthetic-nucleic-acid-screening-for-the-uk/",
+]
+
+[[thread]]
+id = "ai-bio-diffusion"
+superseded_by = "engineered"
+domain = "deliberate"
+name = "AI-and-bio capability diffusion"
+i = 5.0
+s = 8.0
+severity_rationale = "Severity (method 0.2.0, authors' judgment): unchanged at 8.0, matching engineered-deliberate; fallback only, not scored while the engineered sub-index runs."
+c = 6.0
+confidence = 0.4
+rationale = """Steady stream of public evaluations of AI agents on biological design and screening tasks; open
+protein-design models; safeguards emerging (watermarking, data filtering, which UK AISI found is not durable
+to fine-tuning; UK AI Biosecurity Lab). Imminence reflects declared capability tiers and safeguard durability; see
+EBI factor D (fallback only; publication volume is no longer used)."""
+evidence = [
+  "https://www.aisi.gov.uk/research/the-effectiveness-and-durability-of-pretraining-data-filtering-in-protein-language-models",
+  "https://deepmind.google/blog/introducing-synthid-bio/",
+  "https://www.gov.uk/government/news/introducing-the-ai-biosecurity-lab",
+  "https://arxiv.org/abs/2610.13116v1",
+]
+
+[[thread]]
+id = "state-programs"
+domain = "deliberate"
+name = "State programs and BWC compliance"
+i = 3.0
+s = 7.0
+severity_rationale = "Severity (method 0.2.0, authors' judgment): 9.0 -> 7.0. The 9 was anchored to 'plausible global catastrophic harm', which is reach and belongs on Scale; per person affected, conditional on use, the consequence is set at the band of severe natural infections (7)."
+c = 5.0
+confidence = 0.30
+rationale = """The US 2025 arms-control compliance report assesses that Russia and North Korea maintain offensive
+biological weapons programs and raises concerns about China and Iran. This is a single government's assessment,
+not independently verified. The BWC has no verification body. Low imminence (very low base rate of state use),
+low confidence. Earlier evidence links concerned chemical weapons and were replaced."""
+evidence = [
+  "https://www.globalsecurity.org/military/library/news/2025/05/mil-250522-state02.htm",
+  "https://www.sipri.org/yearbook/2026/12",
+]
+grade = "assessed"
+
+[[thread]]
+id = "lab-expansion"
+domain = "accidental"
+name = "High-containment lab expansion and oversight"
+i = 3.5
+s = 6.0
+severity_rationale = "Severity (method 0.2.0, authors' judgment): 7.0 -> 6.0. The 7 was anchored to 'mass-casualty potential in a region', which is reach; per laboratory-acquired infection, across the range of agents handled under high containment, most with vaccines or treatments, the consequence is set at 6."
+c = 5.0
+confidence = 0.35   # confidence ladder: capability-only cap
+dynamic_topic = "lab-biosafety"
+rationale = """Growth in BSL-3/4 capacity worldwide with uneven oversight; US tightened federally funded
+gain-of-function work (EO 14292, Jul 2026 shutdowns) and proposed a new NIH biosafety policy (Sep 2026).
+Reported incidents are rare and under-reported, hence moderate confidence."""
+evidence = [
+  "https://www.globalbiolabs.org/",
+  "https://www.federalregister.gov/documents/2025/05/08/2025-08266/improving-the-safety-and-security-of-biological-research",
+  "https://www.federalregister.gov/documents/2026/09/14/2026-18646/draft-nih-biosafety-policy-for-research-involving-biohazards",
+  "https://www.cidrap.umn.edu/dual-use-research/feds-shut-down-dangerous-gain-function-research-tighten-oversight-foreign",
+]
+
+[mitigation]
+p = 4.5
+confidence = 0.4
+applied = false   # preparedness scores failed to predict COVID-19 outcomes
+                  # (Haider 2020; Lancet 2022), so mitigation is reported alongside the index, not subtracted.
+set_by = "authors' judgment (2026-12-08; was 5.0). NSTM-6 credited only once its schedules fire"
+rationale = """Mixed: new screening policy (NSTM-6) and UK AI Biosecurity Lab funding on the plus side; US
+withdrawal from WHO and strained outbreak response (DRC Ebola, H5N1 in US dairy herds) on the minus side."""
+evidence = [
+  "https://www.whitehouse.gov/wp-content/uploads/2026/11/NSTM-6-NASS-Policy.pdf",
+  "https://www.gov.uk/government/news/introducing-the-ai-biosecurity-lab",
+  "https://www.gov.uk/government/publications/uk-biological-security-strategy-implementation-report-july-2025-july-2026",
+]
+
+[setting]
+# Expert setting: bounded adjustment to the computed index, published with a rationale.
+adjustment = 0.0
+rationale = "No expert setting yet (v0)."
+set_by = ""
+date = ""

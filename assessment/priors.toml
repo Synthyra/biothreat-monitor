@@ -1,0 +1,42 @@
+# Natural-disease severity priors (0-10) per pathogen tag. Authors' judgment (METHODOLOGY.md sections 5.1
+# and 7); formal elicitation is planned. Basis: public case-fatality bands,
+# countermeasure availability and WHO priority-pathogen status. Natural disease only: these are
+# public-health severity facts, not misuse assessments.
+version = "v0.1"
+review_by = "2027-03-08"
+# Values not marked otherwise are the authors' judgment of 2026-12-08 (grade: assessed; citations to add).
+
+[severity]
+ebola = { s = 9.0, basis = "CFR often 25-90%. Countermeasures differ by species: Zaire has a licensed vaccine and mAbs; Bundibugyo and Sudan have none approved. Current Bundibugyo outbreak about 64% CFR among resolved cases (WHO DON). Species split not yet made", set_by = "authors' judgment (2026-12-08)" }
+marburg = { s = 9.0, basis = "CFR 24-88%; no licensed vaccine or therapeutic; WHO priority pathogen" }
+nipah = { s = 8.5, basis = "CFR 40-75%; no licensed countermeasures; WHO priority pathogen" }
+avian-influenza = { s = 7.0, basis = "Historical H5N1 CFR is inflated by ascertainment of severe cases; recent clade 2.3.4.4b human cases mostly mild. Pandemic potential belongs in imminence, scale and forecasts, not per-case severity", set_by = "authors' judgment (2026-12-08; was 8.0)" }
+lassa = { s = 7.0, basis = "Severe in hospitalised cases; no licensed vaccine; WHO priority pathogen" }
+cchf = { s = 7.0, basis = "CFR 10-40%; no licensed vaccine; WHO priority pathogen" }
+mers = { s = 7.0, basis = "CFR about 35% in reported cases; no licensed vaccine" }
+sars = { s = 8.0, basis = "SARS-CoV-1 (2003): CFR about 10%, no vaccine or antiviral; no cases since 2004", set_by = "authors' judgment, added after eval E0 (2026-12-08)" }
+unknown = { s = 6.5, basis = "Cluster of illness with no identified agent: severity unknown, so treated as moderate-high until identified", set_by = "authors' judgment, added after eval E2 (2026-12-08)" }
+zika = { s = 5.0, basis = "Mostly mild, but congenital Zika syndrome and Guillain-Barre; no vaccine", set_by = "authors' judgment, added after eval E0 (2026-12-08)" }
+plague = { s = 6.5, basis = "High CFR untreated, but cheap effective antibiotics; outbreak mortality driven by delay to care", set_by = "authors' judgment (2026-12-08; was 7.0)" }
+hantavirus = { s = 6.5, basis = "Andes virus can spread person to person; HPS CFR about 35%" }
+yellow-fever = { s = 6.0, basis = "Severe-phase CFR 30-60%; effective vaccine; supply constraints" }
+polio = { s = 6.0, basis = "Paralysis; eradication target, so any case is a programme failure" }
+anthrax = { s = 6.0, basis = "Severe forms lethal untreated; not person-to-person" }
+amr = { s = 5.5, basis = "Drug-resistant infections; slow-moving global burden" }
+mpox = { s = 5.0, basis = "Clade I CFR higher than clade II; vaccine available" }
+cholera = { s = 5.0, basis = "Rapid deaths without rehydration; vaccine supply constrained" }
+measles = { s = 5.0, basis = "Highly transmissible; deaths among unvaccinated children; vaccine available" }
+diphtheria = { s = 5.0, basis = "CFR 5-10%; vaccine and antitoxin (scarce)" }
+candida-auris = { s = 4.5, basis = "Healthcare-associated, drug-resistant fungal infection" }
+covid = { s = 4.0, basis = "Endemic; vaccines and antivirals available" }
+influenza = { s = 4.0, basis = "Seasonal; vaccines and antivirals available" }
+tuberculosis = { s = 4.0, basis = "Large global burden; treatable; resistant strains worse" }
+dengue = { s = 4.0, basis = "Severe dengue CFR low with care; very large burden" }
+oropouche = { s = 3.5, basis = "Emerging arbovirus; vertical transmission concerns" }
+chikungunya = { s = 3.0, basis = "Low CFR; chronic arthralgia; vaccine licensed" }
+west-nile = { s = 3.0, basis = "Mostly mild; neuroinvasive minority" }
+rsv = { s = 3.0, basis = "Infant and elderly burden; vaccines and monoclonals available" }
+pertussis = { s = 3.0, basis = "Infant deaths; vaccine available" }
+listeria = { s = 3.0, basis = "Foodborne; severe in pregnancy and elderly" }
+e-coli = { s = 3.0, basis = "STEC outbreaks; HUS risk in children" }
+salmonella = { s = 2.0, basis = "Foodborne; usually self-limiting" }

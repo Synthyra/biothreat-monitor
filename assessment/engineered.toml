@@ -1,0 +1,302 @@
+# Engineered Biothreat sub-index (EBI): indicators. Authors' judgment from public evidence.
+# Measures how much risk from designed or enhanced biological agents (intentional or inadvertent)
+# is getting past society's guardrails, from aggregate public and (later) telemetry signals.
+# Never models how to build anything: indicators are diffusion, access, actor signals and
+# guardrail performance. See METHODOLOGY.md section 5.6.
+#
+# Indicator fields:
+#   factor     D design diffusion | A physical access | XI actor signals, intentional |
+#              XU actor signals, inadvertent | L guardrail leakage
+#   kind       public (value set from cited evidence) | dynamic (computed from monitor items) |
+#              telemetry (from screening customers; empty until data exists) | derived
+#   value      current value (public); dynamic and telemetry are filled at run time
+#   low, high  normalisation anchors -> 0..1 (value at or below low = 0, at or above high = 1)
+#   weight     weight within its factor
+#   role       "score" (default) or "context": context indicators are shown but never move the score
+#              (e.g. misuse disclosures: more transparency must not read as more risk)
+version = "v0.1"
+review_by = "2027-03-08"
+#   grade      evidence grade: documented | assessed | estimated | asserted | counted | telemetry. Only
+#              documented values, live counts and telemetry count as "measured"; the rest is judgment.
+#   range      plausible [low, high] for the raw value, published alongside the point.
+#   schedule   step changes apply only when the named evidence event has happened (assessment/events.toml),
+#              never on a calendar date alone.
+
+[[indicator]]
+id = "ai_bio_eval_signals"
+factor = "D"
+kind = "dynamic"
+name = "AI-and-bio capability evaluations and safety papers (90 d)"
+query = { tags_all = ["ai-bio"], tags_any = ["biosecurity-policy", "synthesis-screening", "dual-use-research"], days = 90 }
+low = 0
+high = 30
+weight = 1.0
+role = "context"
+grade = "counted"
+note = "Counts publications; measures attention, not capability. Shown, never scored."
+
+[[indicator]]
+id = "frontier_bio_tiers"
+factor = "D"
+kind = "public"
+name = "Frontier developers publicly operating at an elevated bio-risk safeguard tier"
+value = 2
+low = 0
+high = 5
+weight = 1.5
+grade = "documented"
+evidence = ["https://anthropic.com/news/activating-asl3-protections",
+            "https://deploymentsafety.openai.com/chatgpt-agent",
+            "https://deploymentsafety.openai.com/gpt-rosalind-5-5"]
+note = "Publicly stated that a deployed model reached an elevated bio safeguard tier: Anthropic ASL-3 (May 2025), OpenAI 'High' biological and chemical (verified 2026-12-08). A third developer is reported only second-hand. Of about 5 frontier developers; a lower bound."
+
+[[indicator]]
+id = "open_model_safeguard_durability"
+factor = "D"
+kind = "public"
+name = "Safeguards on open-weight biological design models are not durable"
+value = 0.8
+low = 0
+high = 1
+weight = 1.0
+grade = "assessed"
+evidence = ["https://www.aisi.gov.uk/research/the-effectiveness-and-durability-of-pretraining-data-filtering-in-protein-language-models"]
+note = "UK AISI: filtering raises the cost of recovering removed capability in one protein model family but does not remove it. Single study."
+
+[[indicator]]
+id = "designed_share"
+factor = "D"
+kind = "telemetry"
+name = "Share of screened orders predicted to be designed (de novo or AI-generated)"
+low = 0.0
+high = 0.25
+weight = 2.0
+grade = "telemetry"
+note = "Synthyra natural-vs-designed inference, aggregated across contributing providers. Measures adoption of design, not threat."
+
+[[indicator]]
+id = "synthesis_volume_growth"
+factor = "A"
+kind = "public"
+name = "Synthetic gene volume growth, year on year"
+value = 0.39
+low = 0.0
+high = 0.5
+weight = 1.0
+grade = "estimated"
+evidence = ["https://www.nasdaq.com/articles/twist-bioscience-q4-earnings-call-highlights"]
+note = "Twist genes shipped FY2026 about 1.3M vs about 938K FY2025. One provider; proxy for the market."
+
+[[indicator]]
+id = "benchtop_authorization_gap"
+factor = "A"
+kind = "public"
+name = "Benchtop synthesizers operating without mandatory screener authorization"
+value = 1.0
+low = 0
+high = 1
+weight = 1.0
+evidence = ["https://www.whitehouse.gov/wp-content/uploads/2026/11/NSTM-6-NASS-Policy.pdf"]
+grade = "documented"
+note = "No binding authorization requirement anywhere today. NSTM-6 adds one for federally funded buyers once NIST benchtop standards exist; installed machines keep operating."
+schedule = [{ date = "2027-10-11", value = 0.5, requires = "nist-benchtop-standards" }]
+
+[[indicator]]
+id = "lab_automation_signals"
+factor = "A"
+kind = "dynamic"
+name = "Lab automation, cloud-lab and autonomous-lab signals (90 d)"
+query = { tags_any = ["lab-automation"], days = 90, min_history_days = 180, min_items = 10 }
+low = 0
+high = 15
+weight = 1.0
+grade = "counted"
+note = "Counts reports and papers on automated, cloud or self-driving labs. Unmeasured until the tag has 180 days of history and 10 items (cold start)."
+
+[[indicator]]
+id = "screened_throughput_growth"
+factor = "A"
+kind = "telemetry"
+name = "Screened order throughput growth (orders of 50 nt or more), year on year"
+grade = "telemetry"
+low = 0.0
+high = 0.5
+weight = 1.0
+
+[[indicator]]
+id = "misuse_disclosures"
+factor = "XI"
+kind = "dynamic"
+name = "Disclosed misuse attempts, bio bug bounties and threat reports from AI developers (365 d)"
+query = { sources = ["AI developers", "AI Incident Database"], days = 365 }
+role = "context"
+grade = "counted"
+low = 0
+high = 10
+weight = 1.0
+
+[[indicator]]
+id = "enforcement_cases"
+factor = "XI"
+kind = "dynamic"
+name = "Prosecutions involving biological agents or toxins (365 d)"
+query = { sources = ["DOJ"], days = 365, exclude_hoax = true, distinct_cases = true }
+low = 0
+high = 6
+weight = 1.0
+role = "context"
+grade = "counted"
+note = "US only; distinct non-hoax cases. Prosecutions measure enforcement working, not intent across actors."
+
+[[indicator]]
+id = "kyc_unresolved_rate"
+factor = "XI"
+kind = "telemetry"
+name = "Flagged orders unresolved after customer-legitimacy review (per million screened)"
+grade = "telemetry"
+low = 0.0
+high = 5.0
+weight = 2.0
+
+[[indicator]]
+id = "lab_incident_signals"
+factor = "XU"
+kind = "dynamic"
+name = "Lab incident and biosafety-failure reports (365 d)"
+query = { categories = ["lab-incident"], days = 365 }
+low = 0
+high = 12
+weight = 1.0
+grade = "counted"
+note = "Reported lab incidents; reporting is voluntary and uneven."
+
+[[indicator]]
+id = "function_flags_legit"
+factor = "XU"
+kind = "telemetry"
+name = "Function-level concern flags on orders from verified legitimate customers (per million)"
+low = 0.0
+high = 500.0
+weight = 2.0
+grade = "telemetry"
+note = "Anchor raised from 50 (function flagging trades precision for recall). Inadvertent hazard: legitimate design work producing concerning predicted function."
+
+[[indicator]]
+id = "screening_coverage"
+factor = "L"
+kind = "public"
+name = "Share of synthesis market NOT under any sequence screening"
+role = "context"   # 2026-12-09: now an input to the below-the-bar share, which is what scores
+value = 0.2
+range = [0.10, 0.35]
+low = 0.0
+high = 0.5
+weight = 1.5
+grade = "asserted"
+evidence = ["https://www.nti.org/analysis/articles/common-mechanism-prevent-illicit-gene-synthesis/"]
+note = "IGSC self-reported about 80% of global synthesis capacity (2009, restated 2018). Capacity is not order share and nobody verifies it; hence the wide range."
+schedule = [{ date = "2027-07-13", value = 0.15, requires = "hhs-adherent-supplier-list" }]
+
+[[indicator]]
+id = "tested_tool_share"
+factor = "L"
+kind = "public"
+role = "context"
+name = "Share of screened synthesis run through a tool shown to catch AI-redesigned designs"
+value = 0.5
+range = [0.25, 0.75]
+low = 0.0
+high = 1.0
+weight = 1.0
+grade = "assessed"
+evidence = ["https://www.science.org/doi/abs/10.1126/science.adu8578"]
+note = "Estimate; no adoption data exists. In the one published red team, three of four screening-tool developers deployed patches against AI-redesigned variants. Nobody publishes which providers run patched or independently tested tools, or what share of orders they handle. Authors' judgment, 2026-12-09."
+
+[[indicator]]
+id = "below_tested_bar"
+factor = "L"
+kind = "derived"
+name = "Share of synthesis below the bar: unscreened, or screened by a tool not shown to catch AI-redesigned designs"
+low = 0.0
+high = 1.0
+weight = 1.5
+grade = "assessed"
+evidence = ["https://www.science.org/doi/abs/10.1126/science.adu8578",
+            "https://www.nist.gov/programs-projects/biosecurity-synthetic-nucleic-acid-sequences"]
+note = "Unscreened share plus screened share times the share not run through a tested tool. The bar is an independent, vendor-neutral test against AI-redesigned designs, not any one vendor's product."
+
+[[indicator]]
+id = "designed_escape"
+factor = "L"
+kind = "public"
+name = "Screened-system miss rate (published red-team: AI-redesigned variants missed after patching)"
+value = 0.03
+range = [0.01, 0.10]
+grade = "documented"
+low = 0.0
+high = 0.2
+weight = 1.5
+evidence = ["https://www.science.org/doi/abs/10.1126/science.adu8578",
+            "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1827740/full"]
+note = "Wittmann et al., Science 2025: about 97% flagged after patches, on an in-silico challenge subset. Field adoption of patched tools is unmeasured; the range reflects that."
+
+[[indicator]]
+id = "kyc_binding"
+factor = "L"
+kind = "public"
+name = "Customer-legitimacy screening not legally required"
+value = 1.0
+low = 0
+high = 1
+weight = 1.0
+grade = "documented"
+evidence = ["https://www.whitehouse.gov/wp-content/uploads/2026/11/NSTM-6-NASS-Policy.pdf"]
+schedule = [{ date = "2027-07-13", value = 0.6, requires = "hhs-adherent-supplier-list" }]
+
+[[indicator]]
+id = "function_only_flag_share"
+factor = "L"
+kind = "telemetry"
+name = "Share of function-level concern flags with no homology hit (homology blind spot)"
+low = 0.0
+high = 0.5
+weight = 2.0
+role = "context"
+grade = "telemetry"
+note = "What homology-only screening would miss. These orders WERE caught, so this is never leakage (substituting it would penalise better screening)."
+
+[[indicator]]
+id = "challenge_set_miss_rate"
+factor = "L"
+kind = "telemetry"
+name = "Held-out challenge-set miss rate across contributing screeners"
+low = 0.0
+high = 0.2
+weight = 2.0
+grade = "telemetry"
+note = "Evaluator-built, evaluator-held challenge set, never published; aggregate miss rate. Replaces the public red-team figure when present."
+
+[[indicator]]
+id = "unresolved_shipped_rate"
+factor = "L"
+kind = "telemetry"
+name = "Orders shipped while a concern flag was unresolved (per million screened)"
+low = 0.0
+high = 2.0
+weight = 1.0
+grade = "telemetry"
+
+[scale]
+# Breadth if the event occurs (method 0.3.0 definition of Scale), on the structural anchors: 10 global and
+# unbounded, 7 multi-region, 4 national, 1 a single site. Authors' judgment.
+deliberate = 5.0
+inadvertent = 5.0
+rationale = "Set at 5.0, the reach used for the other deliberate and accidental structural threads: recorded deliberate and laboratory events have stayed within one country, and a transmissible agent could reach several."
+change = "Method 0.3.0: Scale was 10 * sqrt(D * A), how many actors have design capability and physical access. That measures opportunity, which bears on likelihood; breadth is how many people an event would reach. D and A stay in the paths on the Screening tab."
+
+[severity]
+deliberate = 8.0
+inadvertent = 6.5
+rationale = "Consequence per person affected, conditional on the event (method 0.2.0 definition of Severity). Authors' judgment; slow-moving."
+deliberate_rationale = "9.0 -> 8.0 (method 0.2.0, authors' judgment): 9.0 was a consequence ceiling, a reasonable worst case that includes reach; per person affected it is set at the band of the most severe natural infections with limited countermeasures (8), not above them."
+inadvertent_rationale = "6.5 unchanged (method 0.2.0, authors' judgment): already a per-person consequence for an accidental exposure, below the deliberate case."

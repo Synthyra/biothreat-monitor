@@ -1,0 +1,38 @@
+{
+ "eval": "E13",
+ "result_file": "evals/results/E13.json",
+ "result_sha256": "c635c067784007e6eb9c26a3efe8ca685f3d421b5c4ef194eb2fbe70a17567db",
+ "note": "Written after the run. E13.json is unchanged; this file adds the provenance the runner now records for every result.",
+ "registered_commit": "6f0f03b062c26b8d45dacc46dc63f431b4ac938c",
+ "registered_at": "2026-12-10T08:55:41-05:00",
+ "run_commit": "6f0f03b062c26b8d45dacc46dc63f431b4ac938c",
+ "result_committed_in": "3da4b50fb74a119667d1f6d3d1a4272db3459622",
+ "result_committed_at": "2026-12-10T08:55:53-05:00",
+ "dirty": null,
+ "dirty_basis": "not recorded at the run. The result was committed alone, 12 seconds after the run commit, and rerunning the run commit's code reproduces it exactly (archive.reproduced)",
+ "config_sha256_at_run_commit": {
+  "assessment/countermeasures.toml": "75001d7f9ce7616d82c82400d0b1cb4225ba2cb095415da396abe2ea0902bbec",
+  "assessment/engineered.toml": "8c815951160feb89d0f2d5726d204114fd8ec66bcaa8133c4f03f5f1ee81a2b6",
+  "assessment/epi_params.toml": "cf15729a6cfe877008a417e98d36f09de91d31dc05003fff1fcd3da1ed0288e0",
+  "assessment/events.toml": "04ab7e4a73b988823065865064eb8bd0b63f650761fd84ee1bf452e918a2ab01",
+  "assessment/forecasts.toml": "81f2c883e149fbf6c7264435c7e627ceeb861008993fd9740c8ba46d1f853f1a",
+  "assessment/priors.toml": "7df548f40365131fcfc3e4e50fe2c9186141c142f3ef562b0fe99167e30b45e9",
+  "assessment/structural.toml": "53d66b8c3363aecfef93a65cf7fd9c24f84509f320ed4db70409410b74298762"
+ },
+ "code_sha256_at_run_commit": {
+  "threat_monitor/predict.py": "33ad4512519dc59411bedccf499ab0a48fea7fe6076d90f76010cb6d56026aa7",
+  "threat_monitor/evals/e13_holdout.py": "16c79833109e8bc51b2a06040bdfb42ee5f4611ee97dd34fb9820185b4534236",
+  "threat_monitor/evals/archive.py": "79614b27a8f613119848e25828bdef1a64497b09117d50d98c0d67977276d0b5",
+  "evals/prereg/E13-holdout.md": "f047ce91d586211a9fe388589ef9b12ef7f880feb305fedce3bcdf0120025c6a"
+ },
+ "archive": {
+  "file": "data/archive.db",
+  "file_sha256": "5c1e41de1a9537cd72db035c51b9e96fa39e3c7f2b3c1f10f68bc27fa9d51ffa",
+  "basis": "sha256 of data/archive.db when this file was written (2026-12-10); E2.json and E10.json recorded the same value on 2026-12-10",
+  "reproduced": "e13_holdout.run() from a git archive of the run commit, on this archive file, gives continue, spread and primary identical to E13.json"
+ },
+ "in_git": {
+  "archive": false,
+  "reason": "the WHO DON archive is kept on this machine; its sha256 identifies it"
+ }
+}

@@ -1,0 +1,386 @@
+# Forecast log: dated, resolvable predictions that build a track record for the judgment-based index.
+# Each question carries one [[q.f]] row per forecast, never edited after its date. Every row is one of the authors'
+# forecasts, labelled "forecast A" to "forecast F" in a fixed order, plus the authors' "first draft". The question's
+# p is the pooled forecast: geometric mean of odds over the lettered rows. The rows share information, so the pool is
+# scored as one forecast; the first draft is kept and scored separately. The letters carry no meaning beyond order.
+# Brier score = mean (p - outcome)^2 (lower is better;
+# always saying 50% scores 0.25).
+# resolution: true | false, set by hand with a source URL, or automatically where `auto` is given.
+version = "v0.1"
+
+[[q]]
+id = "nist-standard-2027-02"
+question = "Will NIST publish the nucleic acid synthesis screening standard called for by NSTM-6 by 3 Feb 2027?"
+opened = "2026-12-08"
+resolves_by = "2027-02-03"
+basis = "Dated deliverable in NSTM-6; federal standards often slip."
+
+[[q.f]]
+label = "first draft"
+p = 0.55
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast A"
+p = 0.5
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast B"
+p = 0.35
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast C"
+p = 0.4
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast D"
+p = 0.45
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast E"
+p = 0.45
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast F"
+p = 0.3
+date = "2026-12-08"
+
+[[q]]
+id = "ebola-15k-2027-03"
+question = "Will WHO-reported cumulative cases in the current Ebola (Bundibugyo) outbreak exceed 15,000 by 31 Mar 2027?"
+opened = "2026-12-08"
+resolves_by = "2027-03-31"
+basis = "12,550 on 4 Dec at about 67 per day and flat (implied R 0.98); 15,000 needs about 37 days at that rate."
+auto = { kind = "who_cases", pathogen = "ebola", threshold = 15000 }
+
+[[q.f]]
+label = "first draft"
+p = 0.8
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast A"
+p = 0.93
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast B"
+p = 0.88
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast C"
+p = 0.85
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast D"
+p = 0.88
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast E"
+p = 0.85
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast F"
+p = 0.9
+date = "2026-12-08"
+
+[[q]]
+id = "ebola-over-2027-06"
+question = "Will WHO declare the current Ebola (Bundibugyo) outbreak over by 30 Jun 2027?"
+opened = "2026-12-08"
+resolves_by = "2027-06-30"
+basis = "Still about 67 cases per day; declaring an end needs 42 days with no new cases after the last one."
+
+[[q.f]]
+label = "first draft"
+p = 0.1
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast A"
+p = 0.02
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast B"
+p = 0.05
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast C"
+p = 0.07
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast D"
+p = 0.07
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast E"
+p = 0.07
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast F"
+p = 0.03
+date = "2026-12-08"
+
+[[q]]
+id = "new-pheic-2027-06"
+question = "Will WHO declare a new PHEIC (not one already in force on 8 Dec 2026) by 30 Jun 2027?"
+opened = "2026-12-08"
+resolves_by = "2027-06-30"
+basis = "Base rate of about 9 PHEICs in 17 years, so about 0.27 per half-year; discounted because none is building now."
+
+[[q.f]]
+label = "first draft"
+p = 0.12
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast A"
+p = 0.13
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast B"
+p = 0.1
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast C"
+p = 0.1
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast D"
+p = 0.12
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast E"
+p = 0.15
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast F"
+p = 0.13
+date = "2026-12-08"
+
+[[q]]
+id = "h5-sustained-h2h-2027-06"
+question = "Will WHO report sustained human-to-human transmission of H5N1 by 30 Jun 2027?"
+opened = "2026-12-08"
+resolves_by = "2027-06-30"
+basis = "No sustained human-to-human transmission to date; US wastewater detections falling."
+
+[[q.f]]
+label = "first draft"
+p = 0.03
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast A"
+p = 0.02
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast B"
+p = 0.02
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast C"
+p = 0.03
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast D"
+p = 0.02
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast E"
+p = 0.02
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast F"
+p = 0.02
+date = "2026-12-08"
+
+[[q]]
+id = "eu-biotech-act-2027"
+question = "Will the EU Biotech Act be published in the Official Journal by 31 Dec 2027?"
+opened = "2026-12-08"
+resolves_by = "2027-12-31"
+basis = "Commission proposal stage; EU files typically take 18-30 months to adoption."
+
+[[q.f]]
+label = "first draft"
+p = 0.35
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast A"
+p = 0.3
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast B"
+p = 0.3
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast C"
+p = 0.3
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast D"
+p = 0.25
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast E"
+p = 0.3
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast F"
+p = 0.25
+date = "2026-12-08"
+
+[[q]]
+id = "hhs-adherent-list-2027-04"
+question = "Will HHS publish the NSTM-6 list of adherent synthesis suppliers by 14 Apr 2027?"
+opened = "2026-12-08"
+resolves_by = "2027-04-14"
+basis = "Dated NSTM-6 deliverable (day 160); federal deliverables often slip."
+
+[[q.f]]
+label = "forecast B"
+p = 0.4
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast C"
+p = 0.45
+date = "2026-12-08"
+
+[[q]]
+id = "challenge-set-catch-rate-2027"
+question = "Will an independent evaluator publish an aggregate challenge-set catch rate for commercial synthesis screening by 31 Dec 2027?"
+opened = "2026-12-08"
+resolves_by = "2027-12-31"
+basis = "NSTM-6 mandates NIST red-teaming; publication of aggregate results is uncertain."
+
+[[q.f]]
+label = "forecast C"
+p = 0.3
+date = "2026-12-08"
+
+[[q]]
+id = "third-frontier-bio-tier-2027-06"
+question = "Will a third frontier AI developer publicly state that a deployed model reached an elevated biological-risk safeguard tier by 30 Jun 2027?"
+opened = "2026-12-08"
+resolves_by = "2027-06-30"
+basis = "Two documented today; a third reported second-hand only."
+
+[[q.f]]
+label = "forecast D"
+p = 0.55
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast F"
+p = 0.45
+date = "2026-12-08"
+
+[[q]]
+id = "gov-ai-uplift-study-2027"
+question = "Will a government AI safety institute publish a controlled human uplift study on biology tasks by 31 Dec 2027?"
+opened = "2026-12-08"
+resolves_by = "2027-12-31"
+basis = "Evaluations are run but rarely published in full."
+
+[[q.f]]
+label = "forecast D"
+p = 0.35
+date = "2026-12-08"
+
+[[q]]
+id = "ebola-20k-2027-06"
+question = "Will WHO-reported cumulative cases in the current Ebola (Bundibugyo) outbreak exceed 20,000 by 30 Jun 2027?"
+opened = "2026-12-08"
+resolves_by = "2027-06-30"
+basis = "About 65 confirmed per day and flat; 20,000 needs roughly 115 days at that rate."
+auto = { kind = "who_cases", pathogen = "ebola", threshold = 20000 }
+
+[[q.f]]
+label = "forecast A"
+p = 0.7
+date = "2026-12-08"
+
+[[q.f]]
+label = "forecast F"
+p = 0.6
+date = "2026-12-08"
+
+[[q]]
+id = "ebola-local-outside-drc-2027-03"
+question = "Will WHO report a locally acquired case of the current Ebola outbreak outside the DRC by 31 Mar 2027?"
+opened = "2026-12-08"
+resolves_by = "2027-03-31"
+basis = "Imported cases have occurred; local transmission elsewhere has not been reported."
+
+[[q.f]]
+label = "forecast A"
+p = 0.25
+date = "2026-12-08"
+
+[[q]]
+id = "us-provider-screening-statute-2027"
+question = "Will a US statute requiring synthesis providers to screen orders regardless of the buyer's funding be enacted by 31 Dec 2027?"
+opened = "2026-12-08"
+resolves_by = "2027-12-31"
+basis = "NSTM-6 is a procurement lever; bills exist but none has passed a chamber."
+
+[[q.f]]
+label = "forecast B"
+p = 0.15
+date = "2026-12-08"
+
+[[q]]
+id = "bwc-wg-final-report-2026-12"
+question = "Will the BWC Working Group on strengthening the Convention adopt a final report by 16 Dec 2026?"
+opened = "2026-12-08"
+resolves_by = "2026-12-16"
+basis = "Consensus rule; recent sessions ended without agreed substantive text."
+
+[[q.f]]
+label = "forecast E"
+p = 0.35
+date = "2026-12-08"
+
+[[q]]
+id = "bwc-revcon10-2027"
+question = "Will the BWC Tenth Review Conference open by 31 Dec 2027?"
+opened = "2026-12-08"
+resolves_by = "2027-12-31"
+basis = "Review conferences are held roughly every five years; the Ninth was in 2022."
+
+[[q.f]]
+label = "forecast E"
+p = 0.75
+date = "2026-12-08"

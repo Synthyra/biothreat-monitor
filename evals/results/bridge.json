@@ -1,0 +1,194 @@
+{
+ "eval": "bridge",
+ "run": "2026-12-10",
+ "provenance": {
+  "method_version": "0.3.0",
+  "commit": "d58f6b15830ea4f42959eea19e0661c8cfc0dcf9",
+  "dirty": false,
+  "config_sha256": {
+   "countermeasures.toml": "75001d7f9ce7616d82c82400d0b1cb4225ba2cb095415da396abe2ea0902bbec",
+   "engineered.toml": "af55ee87997d82eab5c539ba63e284d9c86a150e822756e81e3eec41fbb4f1b7",
+   "epi_params.toml": "e9002f12b0981244047d4d5ea1cac4a7a5e291ab46ae7801d9d83621db6620a1",
+   "events.toml": "853cf2d0d935a4647b313a624ce74b9a5d39862656582bad26b4a402eb061602",
+   "forecasts.toml": "41326c85cc35fed5968de88ce28cdd875e4f9368ef7402a3059d5ac8ee87fe10",
+   "priors.toml": "3a69bf42200786eb2f973ff59a951f55dff16ecad2f4e0df7d3a9fc78383d140",
+   "structural.toml": "34fd2ddabd8e67eb9b63e5db725fe481d895279d3485e51c979f4b5a52be1190",
+   "uncertainty.toml": "0f6e870340b97a7d035dacbf2f7fd6543fd372fbc69b07fe1e48de402b515590"
+  },
+  "live": {
+   "items": 2463,
+   "sha256_12": "44ca0ba96549",
+   "snapshot": {
+    "name": "evals-2026-12-10",
+    "file": "evals/snapshots/evals-2026-12-10.db.gz",
+    "sha256": "76d4624274cf691803ef4c0edf72b6195e4e790c4214a5d2bc6c20026565e370",
+    "gz_sha256": "db5d21bb9e4c1da01b4e8d9d6679dc413803cdcbdaa6139d9390813d9a5bad63",
+    "in_git": true
+   }
+  }
+ },
+ "status": "reproducible (clean tree)",
+ "outcomes": {
+  "primary": "none: summary.steps, the effect of each method change on the index on frozen data",
+  "secondary": [
+   "summary.data"
+  ],
+  "exploratory": []
+ },
+ "summary": {
+  "frozen_data": {
+   "name": "bridge-2026-12-10",
+   "bytes": 5668864,
+   "file": "evals/snapshots/bridge-2026-12-10.db.gz",
+   "gz_bytes": 1415354,
+   "gz_sha256": "31c0fed546034e88b4dd3346b32a62bb1ec910f8598b3e84e0103c8da040c16f",
+   "in_git": true,
+   "sha256": "e60b1c31b39b9ee1776d941621ae5391d5c22b04287d943e99f6a85f76a2a2cd"
+  },
+  "as_of": "2026-12-10",
+  "steps": [
+   {
+    "step": "v0.1 code",
+    "version": "v0.1",
+    "index": 50.7,
+    "domains": {
+     "natural": 71.2,
+     "accidental": 34.7,
+     "deliberate": 38.2
+    },
+    "natural_only": 71.2,
+    "source": "git ea3c7e5, frozen data",
+    "effect": null,
+    "effect_natural_only": null
+   },
+   {
+    "step": "0.2.0 changes other than the two below (axis definitions, ladder, deaths to Scale, ...)",
+    "version": "0.2.0",
+    "index": 48.7,
+    "domains": {
+     "natural": 66.1,
+     "accidental": 34.7,
+     "deliberate": 38.2
+    },
+    "natural_only": 66.1,
+    "source": "0.2.0 threads with the v0.1 discount and v0.1 structural severities",
+    "effect": -2.0,
+    "effect_natural_only": -5.1
+   },
+   {
+    "step": "0.2.0: structural severities lowered",
+    "version": "0.2.0",
+    "index": 47.5,
+    "domains": {
+     "natural": 66.1,
+     "accidental": 33.6,
+     "deliberate": 35.9
+    },
+    "natural_only": 66.1,
+    "source": "0.2.0 threads with the v0.1 discount",
+    "effect": -1.2,
+    "effect_natural_only": 0.0
+   },
+   {
+    "step": "0.2.0: confidence discount removed",
+    "version": "0.2.0",
+    "index": 58.8,
+    "domains": {
+     "natural": 74.7,
+     "accidental": 45.1,
+     "deliberate": 49.8
+    },
+    "natural_only": 74.7,
+    "source": "git aa79cbb, frozen data",
+    "effect": 11.3,
+    "effect_natural_only": 8.6
+   },
+   {
+    "step": "0.3.0: engineered Scale is breadth (authors' judgment)",
+    "version": "0.3.0",
+    "index": 57.1,
+    "domains": {
+     "natural": 74.7,
+     "accidental": 43.4,
+     "deliberate": 46.3
+    },
+    "natural_only": 74.7,
+    "source": "0.2.0 threads, engineered C",
+    "effect": -1.7,
+    "effect_natural_only": 0.0
+   },
+   {
+    "step": "0.3.0: deaths count only without a case count",
+    "version": "0.3.0",
+    "index": 57.1,
+    "domains": {
+     "natural": 74.7,
+     "accidental": 43.4,
+     "deliberate": 46.3
+    },
+    "natural_only": 74.7,
+    "source": "and deaths off where cases exist",
+    "effect": 0.0,
+    "effect_natural_only": 0.0
+   },
+   {
+    "step": "0.3.0: one Imminence definition; WHO grade and HealthMap rating out",
+    "version": "0.3.0",
+    "index": 59.6,
+    "domains": {
+     "natural": 80.9,
+     "accidental": 43.4,
+     "deliberate": 46.3
+    },
+    "natural_only": 80.9,
+    "source": "0.3.0 code, frozen data (remainder)",
+    "effect": 2.5,
+    "effect_natural_only": 6.2
+   },
+   {
+    "step": "0.3.0: gazetteer re-places Global items",
+    "version": "0.3.0",
+    "index": 59.6,
+    "domains": {
+     "natural": 80.9,
+     "accidental": 43.4,
+     "deliberate": 46.3
+    },
+    "natural_only": 80.9,
+    "source": "0.3.0 code, frozen data after relocate_global (68 items moved)",
+    "effect": 0.0,
+    "effect_natural_only": 0.0
+   }
+  ],
+  "method_total": 8.9,
+  "data": {
+   "v01_stored_2026_12_09": {
+    "reading": 2,
+    "index": 50.4
+   },
+   "v01_code_frozen_data_known_by_2026_12_09": {
+    "index": 50.7,
+    "n_items": 1994
+   },
+   "v01_code_frozen_data_2026_12_10": {
+    "index": 50.7,
+    "n_items": 2439
+   },
+   "effect_of_data_2026_12_09_to_10_v01_code": 0.0,
+   "after_freeze": {
+    "reading": 5,
+    "date": "2026-12-10",
+    "method": "0.3.0",
+    "index": 59.6,
+    "natural_only": 80.9,
+    "effect_of_new_data": 0.0,
+    "effect_of_new_data_natural_only": 0.0
+   }
+  },
+  "relocated": {
+   "global_before": 557,
+   "moved": 68,
+   "global_after": 489
+  }
+ }
+}

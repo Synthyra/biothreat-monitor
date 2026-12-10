@@ -1,0 +1,184 @@
+{
+ "eval": "E10",
+ "run": "2026-12-10",
+ "provenance": {
+  "method_version": "0.3.0",
+  "commit": "d58f6b15830ea4f42959eea19e0661c8cfc0dcf9",
+  "dirty": false,
+  "config_sha256": {
+   "countermeasures.toml": "75001d7f9ce7616d82c82400d0b1cb4225ba2cb095415da396abe2ea0902bbec",
+   "engineered.toml": "af55ee87997d82eab5c539ba63e284d9c86a150e822756e81e3eec41fbb4f1b7",
+   "epi_params.toml": "e9002f12b0981244047d4d5ea1cac4a7a5e291ab46ae7801d9d83621db6620a1",
+   "events.toml": "853cf2d0d935a4647b313a624ce74b9a5d39862656582bad26b4a402eb061602",
+   "forecasts.toml": "41326c85cc35fed5968de88ce28cdd875e4f9368ef7402a3059d5ac8ee87fe10",
+   "priors.toml": "3a69bf42200786eb2f973ff59a951f55dff16ecad2f4e0df7d3a9fc78383d140",
+   "structural.toml": "34fd2ddabd8e67eb9b63e5db725fe481d895279d3485e51c979f4b5a52be1190",
+   "uncertainty.toml": "0f6e870340b97a7d035dacbf2f7fd6543fd372fbc69b07fe1e48de402b515590"
+  },
+  "live": {
+   "items": 2463,
+   "sha256_12": "44ca0ba96549",
+   "snapshot": {
+    "name": "evals-2026-12-10",
+    "file": "evals/snapshots/evals-2026-12-10.db.gz",
+    "sha256": "76d4624274cf691803ef4c0edf72b6195e4e790c4214a5d2bc6c20026565e370",
+    "gz_sha256": "db5d21bb9e4c1da01b4e8d9d6679dc413803cdcbdaa6139d9390813d9a5bad63",
+    "in_git": true
+   }
+  },
+  "archive": {
+   "items": 3211,
+   "sha256_12": "f1fa5c2b235b",
+   "file_sha256": "5c1e41de1a9537cd72db035c51b9e96fa39e3c7f2b3c1f10f68bc27fa9d51ffa"
+  }
+ },
+ "status": "reproducible (clean tree)",
+ "outcomes": {
+  "primary": "summary.continue.delta_count_minus_model: Brier(count-only) - Brier(model), paired pathogen-cluster bootstrap 95% interval",
+  "secondary": [
+   "summary.spread.delta_count_minus_model"
+  ],
+  "exploratory": [
+   "*.delta_base_minus_model",
+   "*.calibration",
+   "AUC and log loss"
+  ]
+ },
+ "summary": {
+  "n_samples": 2154,
+  "spread": {
+   "model": {
+    "brier": 0.2207,
+    "logloss": 0.6294,
+    "auc": 0.629,
+    "skill": 0.028
+   },
+   "count_only": {
+    "brier": 0.2187,
+    "logloss": 0.6284,
+    "auc": 0.606,
+    "skill": 0.037
+   },
+   "base_rate": {
+    "brier": 0.2271,
+    "logloss": 0.6466,
+    "auc": 0.499,
+    "skill": 0.0
+   },
+   "n": 1438,
+   "rate": 0.346,
+   "years": "2008-2026",
+   "calibration": [
+    {
+     "forecast": 0.199,
+     "observed": 0.16,
+     "n": 287
+    },
+    {
+     "forecast": 0.299,
+     "observed": 0.286,
+     "n": 287
+    },
+    {
+     "forecast": 0.374,
+     "observed": 0.404,
+     "n": 287
+    },
+    {
+     "forecast": 0.455,
+     "observed": 0.463,
+     "n": 287
+    },
+    {
+     "forecast": 0.594,
+     "observed": 0.411,
+     "n": 287
+    },
+    {
+     "forecast": 0.846,
+     "observed": 1.0,
+     "n": 3
+    }
+   ],
+   "delta_count_minus_model": {
+    "point": -0.002,
+    "lo95": -0.0134,
+    "hi95": 0.0114,
+    "n_pathogens": 30
+   },
+   "delta_base_minus_model": {
+    "point": 0.0063,
+    "lo95": -0.008,
+    "hi95": 0.0236,
+    "n_pathogens": 30
+   }
+  },
+  "continue": {
+   "model": {
+    "brier": 0.1861,
+    "logloss": 0.5446,
+    "auc": 0.79,
+    "skill": 0.253
+   },
+   "count_only": {
+    "brier": 0.2081,
+    "logloss": 0.5977,
+    "auc": 0.713,
+    "skill": 0.165
+   },
+   "base_rate": {
+    "brier": 0.2491,
+    "logloss": 0.6915,
+    "auc": 0.475,
+    "skill": 0.0
+   },
+   "n": 1438,
+   "rate": 0.542,
+   "years": "2008-2026",
+   "calibration": [
+    {
+     "forecast": 0.205,
+     "observed": 0.202,
+     "n": 287
+    },
+    {
+     "forecast": 0.377,
+     "observed": 0.366,
+     "n": 287
+    },
+    {
+     "forecast": 0.541,
+     "observed": 0.571,
+     "n": 287
+    },
+    {
+     "forecast": 0.728,
+     "observed": 0.634,
+     "n": 287
+    },
+    {
+     "forecast": 0.926,
+     "observed": 0.93,
+     "n": 287
+    },
+    {
+     "forecast": 0.99,
+     "observed": 1.0,
+     "n": 3
+    }
+   ],
+   "delta_count_minus_model": {
+    "point": 0.0219,
+    "lo95": 0.0075,
+    "hi95": 0.0357,
+    "n_pathogens": 30
+   },
+   "delta_base_minus_model": {
+    "point": 0.063,
+    "lo95": 0.0359,
+    "hi95": 0.0942,
+    "n_pathogens": 30
+   }
+  }
+ }
+}

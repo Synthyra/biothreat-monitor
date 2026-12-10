@@ -1,0 +1,23 @@
+# Evidence events that gate scheduled step-changes (METHODOLOGY.md section 5.6). A schedule entry with
+# `requires = "<id>"` applies only once that event has `occurred` set, with a source. Calendar dates alone
+# never move the score.
+[[event]]
+id = "hhs-adherent-supplier-list"
+what = "HHS publishes the NSTM-6 list of adherent synthesis suppliers"
+due = "2027-04-14"
+occurred = ""        # ISO date when confirmed
+source = ""
+
+[[event]]
+id = "nist-screening-standard"
+what = "NIST publishes the nucleic acid synthesis screening standard"
+due = "2027-02-03"
+occurred = ""
+source = ""
+
+[[event]]
+id = "nist-benchtop-standards"
+what = "NIST publishes benchtop synthesizer technical standards"
+due = "2027-10-11"
+occurred = ""
+source = ""

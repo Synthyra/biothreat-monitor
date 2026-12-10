@@ -1,0 +1,201 @@
+# Countermeasures: is there a licensed vaccine, and a specific treatment, for each tracked disease?
+# Public facts only, at the level of WHO fact sheets. No technical detail.
+#
+# vaccine / treatment: "yes" (licensed and in use), "limited" (licensed somewhere, narrow use or
+# coverage, or not proven), "no" (none licensed). `checked = true` means the line was read off the WHO
+# fact sheet in `source` on `as_of`; `gap = true` means nothing licensed covers the strain in play; `false` means drafted from general knowledge and needs a check
+# before anyone outside relies on it. The KB does not update itself.
+
+as_of = "2026-12-09"
+
+[ebola]
+gap = true
+vaccine = "limited"
+treatment = "limited"
+note = "Licensed vaccines and antibody treatments cover only one species (Ebola virus, Zaire). None is approved for Bundibugyo or Sudan virus disease."
+source = "https://www.who.int/news-room/fact-sheets/detail/ebola-disease"
+checked = true
+
+[marburg]
+gap = true
+vaccine = "no"
+treatment = "no"
+note = "No approved vaccines or antiviral treatments; candidates are in trials."
+source = "https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease"
+checked = true
+
+[nipah]
+gap = true
+vaccine = "no"
+treatment = "no"
+note = "No approved drugs or vaccines; supportive care only."
+source = "https://www.who.int/news-room/fact-sheets/detail/nipah-virus"
+checked = true
+
+[mers]
+gap = true
+vaccine = "no"
+treatment = "no"
+note = "No licensed vaccines or therapeutics; treatment is supportive."
+source = "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)"
+checked = true
+
+[lassa]
+gap = true
+vaccine = "no"
+treatment = "limited"
+note = "No licensed vaccine and no approved antiviral; ribavirin is used off label with uncertain benefit."
+source = "https://www.who.int/news-room/fact-sheets/detail/lassa-fever"
+checked = true
+
+[cchf]
+gap = true
+vaccine = "no"
+treatment = "limited"
+note = "No vaccine for people or animals; no approved treatment; ribavirin off label with uncertain benefit."
+source = "https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever"
+checked = true
+
+[zika]
+gap = true
+vaccine = "no"
+treatment = "no"
+note = "No vaccine and no specific treatment."
+source = "https://www.who.int/news-room/fact-sheets/detail/zika-virus"
+checked = true
+
+[oropouche]
+gap = true
+vaccine = "no"
+treatment = "no"
+note = "No specific treatment or vaccine; supportive care."
+source = "https://www.who.int/news-room/fact-sheets/detail/oropouche-virus-disease"
+checked = true
+
+[west-nile]
+gap = true
+vaccine = "no"
+treatment = "no"
+note = "No specific treatment or vaccine for people."
+source = "https://www.who.int/news-room/fact-sheets/detail/west-nile-virus"
+checked = true
+
+[mpox]
+vaccine = "yes"
+treatment = "no"
+note = "Vaccines are used before and after exposure; no proven effective antiviral."
+source = "https://www.who.int/news-room/fact-sheets/detail/mpox"
+checked = true
+
+[chikungunya]
+vaccine = "limited"
+treatment = "no"
+note = "Two vaccines approved in several countries but not widely available; no specific antiviral."
+source = "https://www.who.int/news-room/fact-sheets/detail/chikungunya"
+checked = true
+
+[dengue]
+vaccine = "limited"
+treatment = "no"
+note = "One vaccine (Qdenga) licensed in some countries; no specific treatment."
+source = "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+checked = true
+
+[yellow-fever]
+vaccine = "yes"
+treatment = "no"
+note = "A single dose gives lifelong protection; no specific antiviral."
+source = "https://www.who.int/news-room/fact-sheets/detail/yellow-fever"
+checked = true
+
+[plague]
+vaccine = "no"
+treatment = "yes"
+note = "Antibiotics work if given early. No vaccine in general use."
+source = "https://www.who.int/news-room/fact-sheets/detail/plague"
+checked = false
+
+[avian-influenza]
+vaccine = "limited"
+treatment = "yes"
+note = "H5 vaccines are licensed in some countries for preparedness stockpiles, not in general use; influenza antivirals are recommended."
+source = "https://www.who.int/news-room/fact-sheets/detail/influenza-(avian-and-other-zoonotic)"
+checked = false
+
+[hantavirus]
+gap = true
+vaccine = "no"
+treatment = "no"
+note = "No vaccine licensed in the US or EU and no specific antiviral; supportive care."
+source = "https://www.cdc.gov/hantavirus/"
+checked = false
+
+[anthrax]
+vaccine = "limited"
+treatment = "yes"
+note = "A vaccine is licensed for people at high risk; antibiotics and antitoxins treat it."
+source = "https://www.who.int/news-room/fact-sheets/detail/anthrax"
+checked = false
+
+[influenza]
+vaccine = "yes"
+treatment = "yes"
+note = "Seasonal vaccines every year; antivirals for people at risk."
+source = "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
+checked = false
+
+[covid]
+vaccine = "yes"
+treatment = "yes"
+note = "Vaccines and antivirals are licensed."
+source = "https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-(covid-19)"
+checked = false
+
+[measles]
+vaccine = "yes"
+treatment = "no"
+note = "Two vaccine doses protect; no specific antiviral."
+source = "https://www.who.int/news-room/fact-sheets/detail/measles"
+checked = false
+
+[polio]
+vaccine = "yes"
+treatment = "no"
+note = "Vaccine-preventable; no cure."
+source = "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis"
+checked = false
+
+[cholera]
+vaccine = "yes"
+treatment = "yes"
+note = "Oral vaccines (supply is short); rehydration and antibiotics treat it."
+source = "https://www.who.int/news-room/fact-sheets/detail/cholera"
+checked = false
+
+[tuberculosis]
+vaccine = "limited"
+treatment = "yes"
+note = "BCG protects young children only partly; antibiotic regimens cure most cases."
+source = "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
+checked = false
+
+[pertussis]
+vaccine = "yes"
+treatment = "yes"
+note = "Vaccine-preventable; antibiotics."
+source = "https://www.who.int/news-room/fact-sheets/detail/pertussis"
+checked = false
+
+[diphtheria]
+vaccine = "yes"
+treatment = "yes"
+note = "Vaccine-preventable; antitoxin and antibiotics (antitoxin supply is short)."
+source = "https://www.who.int/news-room/fact-sheets/detail/diphtheria"
+checked = false
+
+[rsv]
+vaccine = "yes"
+treatment = "limited"
+note = "Vaccines for older adults and in pregnancy, and a long-acting antibody for infants; no specific treatment."
+source = "https://www.who.int/news-room/fact-sheets/detail/respiratory-syncytial-virus"
+checked = false

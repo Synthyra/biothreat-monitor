@@ -1,0 +1,461 @@
+{
+ "eval": "E13-supplement",
+ "run": "2026-12-10",
+ "provenance": {
+  "method_version": "0.3.0",
+  "commit": "d58f6b15830ea4f42959eea19e0661c8cfc0dcf9",
+  "dirty": false,
+  "config_sha256": {
+   "countermeasures.toml": "75001d7f9ce7616d82c82400d0b1cb4225ba2cb095415da396abe2ea0902bbec",
+   "engineered.toml": "af55ee87997d82eab5c539ba63e284d9c86a150e822756e81e3eec41fbb4f1b7",
+   "epi_params.toml": "e9002f12b0981244047d4d5ea1cac4a7a5e291ab46ae7801d9d83621db6620a1",
+   "events.toml": "853cf2d0d935a4647b313a624ce74b9a5d39862656582bad26b4a402eb061602",
+   "forecasts.toml": "41326c85cc35fed5968de88ce28cdd875e4f9368ef7402a3059d5ac8ee87fe10",
+   "priors.toml": "3a69bf42200786eb2f973ff59a951f55dff16ecad2f4e0df7d3a9fc78383d140",
+   "structural.toml": "34fd2ddabd8e67eb9b63e5db725fe481d895279d3485e51c979f4b5a52be1190",
+   "uncertainty.toml": "0f6e870340b97a7d035dacbf2f7fd6543fd372fbc69b07fe1e48de402b515590"
+  },
+  "live": {
+   "items": 2463,
+   "sha256_12": "44ca0ba96549",
+   "snapshot": {
+    "name": "evals-2026-12-10",
+    "file": "evals/snapshots/evals-2026-12-10.db.gz",
+    "sha256": "76d4624274cf691803ef4c0edf72b6195e4e790c4214a5d2bc6c20026565e370",
+    "gz_sha256": "db5d21bb9e4c1da01b4e8d9d6679dc413803cdcbdaa6139d9390813d9a5bad63",
+    "in_git": true
+   }
+  },
+  "archive": {
+   "items": 3211,
+   "sha256_12": "f1fa5c2b235b",
+   "file_sha256": "5c1e41de1a9537cd72db035c51b9e96fa39e3c7f2b3c1f10f68bc27fa9d51ffa"
+  }
+ },
+ "status": "reproducible (clean tree)",
+ "outcomes": {
+  "primary": "none: reporting items for E13's registered model (coefficients with standard errors, penalty, reliability with counts, ablations, recency baselines)",
+  "secondary": [],
+  "exploratory": [
+   "everything"
+  ]
+ },
+ "summary": {
+  "design": {
+   "train_rows": 1379,
+   "test_rows": 716,
+   "train_start": "2009-04-01",
+   "holdout": [
+    "1997-01-01",
+    "2007-12-31"
+   ],
+   "features": [
+    "n30",
+    "n90",
+    "n365",
+    "countries90",
+    "new_country30",
+    "days_since",
+    "history",
+    "severity"
+   ],
+   "l2": 1.0,
+   "standardisation": "each feature centred and scaled by its training mean and sd; intercept not penalised"
+  },
+  "spread": {
+   "coefficients": [
+    {
+     "term": "intercept",
+     "coef_standardised": -0.7103,
+     "se_penalised_hessian": 0.0598,
+     "se_cluster_bootstrap": 0.2381,
+     "train_mean": null,
+     "train_sd": null
+    },
+    {
+     "term": "n30",
+     "coef_standardised": 0.0562,
+     "se_penalised_hessian": 0.1281,
+     "se_cluster_bootstrap": 0.1596,
+     "train_mean": 0.5294,
+     "train_sd": 0.6147
+    },
+    {
+     "term": "n90",
+     "coef_standardised": 0.1102,
+     "se_penalised_hessian": 0.1279,
+     "se_cluster_bootstrap": 0.1686,
+     "train_mean": 1.1822,
+     "train_sd": 0.6826
+    },
+    {
+     "term": "n365",
+     "coef_standardised": 0.177,
+     "se_penalised_hessian": 0.1066,
+     "se_cluster_bootstrap": 0.2176,
+     "train_mean": 1.8907,
+     "train_sd": 1.0151
+    },
+    {
+     "term": "countries90",
+     "coef_standardised": 0.1208,
+     "se_penalised_hessian": 0.0722,
+     "se_cluster_bootstrap": 0.1163,
+     "train_mean": 1.2622,
+     "train_sd": 0.7586
+    },
+    {
+     "term": "new_country30",
+     "coef_standardised": 0.1823,
+     "se_penalised_hessian": 0.0815,
+     "se_cluster_bootstrap": 0.0858,
+     "train_mean": 0.3017,
+     "train_sd": 0.459
+    },
+    {
+     "term": "days_since",
+     "coef_standardised": -0.0909,
+     "se_penalised_hessian": 0.1001,
+     "se_cluster_bootstrap": 0.0783,
+     "train_mean": 0.3644,
+     "train_sd": 0.2973
+    },
+    {
+     "term": "history",
+     "coef_standardised": 0.2279,
+     "se_penalised_hessian": 0.0784,
+     "se_cluster_bootstrap": 0.1419,
+     "train_mean": 4.3855,
+     "train_sd": 1.3906
+    },
+    {
+     "term": "severity",
+     "coef_standardised": -0.1786,
+     "se_penalised_hessian": 0.0705,
+     "se_cluster_bootstrap": 0.1287,
+     "train_mean": 0.5997,
+     "train_sd": 0.1719
+    }
+   ],
+   "bootstrap_fits": 200,
+   "brier_by_penalty": {
+    "0.1": 0.2098,
+    "1.0": 0.2098,
+    "10.0": 0.2101
+   },
+   "reliability_holdout": [
+    {
+     "bin": [
+      0.1,
+      0.2
+     ],
+     "n": 158,
+     "forecast": 0.161,
+     "observed": 0.133
+    },
+    {
+     "bin": [
+      0.2,
+      0.3
+     ],
+     "n": 202,
+     "forecast": 0.25,
+     "observed": 0.302
+    },
+    {
+     "bin": [
+      0.3,
+      0.4
+     ],
+     "n": 146,
+     "forecast": 0.348,
+     "observed": 0.432
+    },
+    {
+     "bin": [
+      0.4,
+      0.5
+     ],
+     "n": 103,
+     "forecast": 0.447,
+     "observed": 0.573
+    },
+    {
+     "bin": [
+      0.5,
+      0.6
+     ],
+     "n": 71,
+     "forecast": 0.546,
+     "observed": 0.493
+    },
+    {
+     "bin": [
+      0.6,
+      0.7
+     ],
+     "n": 31,
+     "forecast": 0.642,
+     "observed": 0.774
+    },
+    {
+     "bin": [
+      0.7,
+      0.8
+     ],
+     "n": 5,
+     "forecast": 0.734,
+     "observed": 0.6
+    }
+   ],
+   "ablation": {
+    "severity": {
+     "brier_without_minus_with": 0.0038,
+     "ci95": [
+      -0.0011,
+      0.0088
+     ],
+     "n_pathogens": 27
+    },
+    "history": {
+     "brier_without_minus_with": 0.0034,
+     "ci95": [
+      -0.005,
+      0.0145
+     ],
+     "n_pathogens": 27
+    }
+   },
+   "recency_baselines": {
+    "days_since": {
+     "brier": 0.2257,
+     "baseline_minus_model": 0.0159,
+     "ci95": [
+      -0.0002,
+      0.0315
+     ]
+    },
+    "n30_days_since": {
+     "brier": 0.2261,
+     "baseline_minus_model": 0.0163,
+     "ci95": [
+      0.0013,
+      0.0315
+     ]
+    }
+   },
+   "brier_model": 0.2098,
+   "n_test": 716,
+   "n_positive": 266
+  },
+  "continue": {
+   "coefficients": [
+    {
+     "term": "intercept",
+     "coef_standardised": 0.3121,
+     "se_penalised_hessian": 0.0695,
+     "se_cluster_bootstrap": 0.3615,
+     "train_mean": null,
+     "train_sd": null
+    },
+    {
+     "term": "n30",
+     "coef_standardised": 0.6221,
+     "se_penalised_hessian": 0.1646,
+     "se_cluster_bootstrap": 0.2489,
+     "train_mean": 0.5294,
+     "train_sd": 0.6147
+    },
+    {
+     "term": "n90",
+     "coef_standardised": 0.1222,
+     "se_penalised_hessian": 0.1492,
+     "se_cluster_bootstrap": 0.224,
+     "train_mean": 1.1822,
+     "train_sd": 0.6826
+    },
+    {
+     "term": "n365",
+     "coef_standardised": 0.7707,
+     "se_penalised_hessian": 0.122,
+     "se_cluster_bootstrap": 0.1941,
+     "train_mean": 1.8907,
+     "train_sd": 1.0151
+    },
+    {
+     "term": "countries90",
+     "coef_standardised": -0.0768,
+     "se_penalised_hessian": 0.0799,
+     "se_cluster_bootstrap": 0.099,
+     "train_mean": 1.2622,
+     "train_sd": 0.7586
+    },
+    {
+     "term": "new_country30",
+     "coef_standardised": 0.0006,
+     "se_penalised_hessian": 0.0949,
+     "se_cluster_bootstrap": 0.129,
+     "train_mean": 0.3017,
+     "train_sd": 0.459
+    },
+    {
+     "term": "days_since",
+     "coef_standardised": 0.0182,
+     "se_penalised_hessian": 0.1079,
+     "se_cluster_bootstrap": 0.1237,
+     "train_mean": 0.3644,
+     "train_sd": 0.2973
+    },
+    {
+     "term": "history",
+     "coef_standardised": 0.3135,
+     "se_penalised_hessian": 0.0796,
+     "se_cluster_bootstrap": 0.1051,
+     "train_mean": 4.3855,
+     "train_sd": 1.3906
+    },
+    {
+     "term": "severity",
+     "coef_standardised": 0.0197,
+     "se_penalised_hessian": 0.0705,
+     "se_cluster_bootstrap": 0.1086,
+     "train_mean": 0.5997,
+     "train_sd": 0.1719
+    }
+   ],
+   "bootstrap_fits": 200,
+   "brier_by_penalty": {
+    "0.1": 0.1711,
+    "1.0": 0.1711,
+    "10.0": 0.1713
+   },
+   "reliability_holdout": [
+    {
+     "bin": [
+      0.1,
+      0.2
+     ],
+     "n": 104,
+     "forecast": 0.154,
+     "observed": 0.115
+    },
+    {
+     "bin": [
+      0.2,
+      0.3
+     ],
+     "n": 96,
+     "forecast": 0.244,
+     "observed": 0.271
+    },
+    {
+     "bin": [
+      0.3,
+      0.4
+     ],
+     "n": 80,
+     "forecast": 0.35,
+     "observed": 0.412
+    },
+    {
+     "bin": [
+      0.4,
+      0.5
+     ],
+     "n": 75,
+     "forecast": 0.457,
+     "observed": 0.573
+    },
+    {
+     "bin": [
+      0.5,
+      0.6
+     ],
+     "n": 46,
+     "forecast": 0.553,
+     "observed": 0.609
+    },
+    {
+     "bin": [
+      0.6,
+      0.7
+     ],
+     "n": 68,
+     "forecast": 0.646,
+     "observed": 0.559
+    },
+    {
+     "bin": [
+      0.7,
+      0.8
+     ],
+     "n": 59,
+     "forecast": 0.749,
+     "observed": 0.627
+    },
+    {
+     "bin": [
+      0.8,
+      0.9
+     ],
+     "n": 81,
+     "forecast": 0.854,
+     "observed": 0.877
+    },
+    {
+     "bin": [
+      0.9,
+      1.0
+     ],
+     "n": 107,
+     "forecast": 0.949,
+     "observed": 0.981
+    }
+   ],
+   "ablation": {
+    "severity": {
+     "brier_without_minus_with": -0.0003,
+     "ci95": [
+      -0.0008,
+      0.0001
+     ],
+     "n_pathogens": 27
+    },
+    "history": {
+     "brier_without_minus_with": 0.0054,
+     "ci95": [
+      -0.0038,
+      0.018
+     ],
+     "n_pathogens": 27
+    }
+   },
+   "recency_baselines": {
+    "days_since": {
+     "brier": 0.2153,
+     "baseline_minus_model": 0.0442,
+     "ci95": [
+      0.0167,
+      0.0746
+     ]
+    },
+    "n30_days_since": {
+     "brier": 0.2102,
+     "baseline_minus_model": 0.0391,
+     "ci95": [
+      0.0156,
+      0.0653
+     ]
+    }
+   },
+   "brier_model": 0.1711,
+   "n_test": 716,
+   "n_positive": 393
+  },
+  "history_shift": {
+   "mean_history_train": 4.386,
+   "mean_history_holdout": 3.276,
+   "note": "the length of a disease's WHO record is cut off at the archive's start (1996), so it is shorter in the hold-out era by construction"
+  }
+ }
+}

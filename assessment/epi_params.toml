@@ -1,0 +1,18 @@
+# Epidemiological parameters used to turn growth rates into reproduction numbers.
+# Authors' judgment from public literature values (METHODOLOGY.md section 5.3); entries marked "verify" are unsourced.
+# R is reported ONLY where human-to-human transmission drives case counts. For zoonotic
+# spillover (H5N1 human cases, MERS) or vector-borne disease (dengue, chikungunya, yellow fever),
+# case growth reflects exposure or vector dynamics, so the monitor reports growth and doubling only.
+version = "v0.1"
+# Cholera removed: environmental transmission breaks the renewal logic, so growth and doubling only.
+# Values below are serial intervals used as proxies for generation intervals.
+
+[generation_interval]   # days: mean, sd (gamma), source note
+ebola = { mean = 15.3, sd = 9.3, note = "Zaire serial interval (WHO Ebola Response Team, NEJM 2014, West Africa) as proxy; no robust Bundibugyo estimate" }
+marburg = { mean = 9.0, sd = 5.0, note = "Sparse data; placeholder, verify" }
+mpox = { mean = 9.0, sd = 5.0, note = "Serial interval estimates 8-10 d (2022 clade II); verify for clade I" }
+measles = { mean = 11.7, sd = 2.0, note = "Serial interval about 11-12 d; verify" }
+covid = { mean = 3.5, sd = 2.4, note = "Omicron-era serial interval; verify" }
+influenza = { mean = 3.0, sd = 1.5, note = "Seasonal influenza serial interval about 3 d; verify" }
+diphtheria = { mean = 5.0, sd = 3.0, note = "Placeholder, verify" }
+pertussis = { mean = 20.0, sd = 7.0, note = "Long serial interval; placeholder, verify" }

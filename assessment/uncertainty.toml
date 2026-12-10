@@ -1,0 +1,43 @@
+# Judgment ranges for the Biothreat Index interval (threat_monitor/uncertainty.py) and the variance-based
+# sensitivity analysis (eval E3). Authors' judgment (method 0.3.0): each range says how far the authors think a
+# judgment value could plausibly be off. They are not elicited distributions and not measured error rates.
+# The interval is p05-p95 over Monte Carlo draws of all groups together; the point index uses the central values.
+version = "0.3.0"
+
+[draws]
+n = 2000          # interval draws (fixed seed, so a reading is reproducible)
+seed = 20261210
+sobol_n = 8000    # base sample size for the first- and total-order indices (E3): (groups + 2) x sobol_n evaluations
+
+[priors]
+# Severity priors (priors.toml): each pathogen's prior shifts by uniform(-per_pathogen, +per_pathogen), plus one
+# shift shared by every prior, uniform(-shared, +shared), for a systematic lean up or down.
+per_pathogen = 1.0
+shared = 0.5
+
+[weights]
+# Dirichlet around the central weights; concentration 30 gives a standard deviation of about 0.08 on a 0.4 weight.
+axis_concentration = 30      # severity, scale, imminence (0.4, 0.3, 0.3)
+domain_concentration = 30    # natural, accidental, deliberate (0.4, 0.2, 0.4)
+
+[constants]
+# Outbreak-thread scoring constants (point tiers, caps and log scales): each component of Scale (case magnitude,
+# countries, PHEIC, deaths, expansion) and of Imminence (status, trend) is
+# multiplied by its own factor, uniform(low, high), shared by every thread in a draw.
+low = 0.75
+high = 1.25
+
+[structural]
+# Structural and engineered threads: each of S, C and I shifts independently by uniform(-shift, +shift).
+shift = 1.5
+
+[decay]
+# Weight of a domain's second thread, uniform(low, high); the third gets its square. The domain is divided by the
+# sum of the weights in every draw (renormalised), so the draw changes the mix, not the overall level.
+low = 0.25
+high = 0.75
+
+[confidence]
+# Confidence widens a thread's distribution instead of lowering its point: each axis of the thread shifts by
+# normal(0, sd_at_zero * (1 - confidence)) in every draw, independently per thread and axis.
+sd_at_zero = 3.0

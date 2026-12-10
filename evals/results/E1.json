@@ -1,0 +1,7409 @@
+{
+ "eval": "E1",
+ "run": "2026-12-10",
+ "provenance": {
+  "method_version": "0.3.0",
+  "commit": "d58f6b15830ea4f42959eea19e0661c8cfc0dcf9",
+  "dirty": false,
+  "config_sha256": {
+   "countermeasures.toml": "75001d7f9ce7616d82c82400d0b1cb4225ba2cb095415da396abe2ea0902bbec",
+   "engineered.toml": "af55ee87997d82eab5c539ba63e284d9c86a150e822756e81e3eec41fbb4f1b7",
+   "epi_params.toml": "e9002f12b0981244047d4d5ea1cac4a7a5e291ab46ae7801d9d83621db6620a1",
+   "events.toml": "853cf2d0d935a4647b313a624ce74b9a5d39862656582bad26b4a402eb061602",
+   "forecasts.toml": "41326c85cc35fed5968de88ce28cdd875e4f9368ef7402a3059d5ac8ee87fe10",
+   "priors.toml": "3a69bf42200786eb2f973ff59a951f55dff16ecad2f4e0df7d3a9fc78383d140",
+   "structural.toml": "34fd2ddabd8e67eb9b63e5db725fe481d895279d3485e51c979f4b5a52be1190",
+   "uncertainty.toml": "0f6e870340b97a7d035dacbf2f7fd6543fd372fbc69b07fe1e48de402b515590"
+  },
+  "live": {
+   "items": 2463,
+   "sha256_12": "44ca0ba96549",
+   "snapshot": {
+    "name": "evals-2026-12-10",
+    "file": "evals/snapshots/evals-2026-12-10.db.gz",
+    "sha256": "76d4624274cf691803ef4c0edf72b6195e4e790c4214a5d2bc6c20026565e370",
+    "gz_sha256": "db5d21bb9e4c1da01b4e8d9d6679dc413803cdcbdaa6139d9390813d9a5bad63",
+    "in_git": true
+   }
+  },
+  "archive": {
+   "items": 3211,
+   "sha256_12": "f1fa5c2b235b",
+   "file_sha256": "5c1e41de1a9537cd72db035c51b9e96fa39e3c7f2b3c1f10f68bc27fa9d51ffa"
+  }
+ },
+ "status": "reproducible (clean tree)",
+ "outcomes": {
+  "primary": "summary.wis_new_cases: mean weighted interval score on log(1 + new cases), trend vs persistence, episode bootstrap 95% interval for the difference",
+  "secondary": [
+   "summary.mae_log_new_cases",
+   "summary.coverage_test_nominal",
+   "summary.coverage_test_inflated"
+  ],
+  "exploratory": [
+   "summary.direction_accuracy",
+   "summary.by_pathogen",
+   "summary.coverage_by_df"
+  ]
+ },
+ "rows": [
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "1996-10-18",
+   "as_of": "1997-01-02",
+   "target": "1997-01-08",
+   "obs": 58,
+   "z": -0.6182766235699849,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.25131442828090633,
+    "ols_120d": 0.28890256980152373,
+    "damped_half": 0.3563952778514168,
+    "mean_last3": 0.3291188191214167
+   },
+   "wis": {
+    "ols_120d": 0.5661548538887101,
+    "persistence": 0.8202398429368202
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 1
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "1996-10-18",
+   "as_of": "1997-01-08",
+   "target": "1997-01-16",
+   "obs": 59,
+   "z": -6.029578904231137,
+   "t": 4.3,
+   "err": {
+    "persistence": 1.5040773967762742,
+    "ols_120d": 1.8268641386861217,
+    "damped_half": 1.5907692404637683,
+    "mean_last3": 1.4371804845019716
+   },
+   "wis": {
+    "ols_120d": 1.1486409141133358,
+    "persistence": 0.6607817050957727
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 2
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "1996-10-18",
+   "as_of": "1997-01-16",
+   "target": "1997-01-21",
+   "obs": 60,
+   "z": -0.7436142670482773,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.2076393647782444,
+    "ols_120d": 0.637965614611456,
+    "damped_half": 0.19860258394043667,
+    "mean_last3": 0.9355485484785696
+   },
+   "wis": {
+    "ols_120d": 0.38898530542806437,
+    "persistence": 0.1919587038413114
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 3
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "1996-10-18",
+   "as_of": "1997-01-21",
+   "target": "1997-03-02",
+   "obs": 60,
+   "z": -2.4464002073421423,
+   "t": 2.78,
+   "err": {
+    "persistence": 2.1972245773362196,
+    "ols_120d": 2.8115922474443087,
+    "damped_half": 2.197508957695548,
+    "mean_last3": 2.926739402067039
+   },
+   "wis": {
+    "ols_120d": 1.5224215534776488,
+    "persistence": 1.2504393989755205
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 4
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2000-10-16",
+   "as_of": "2000-12-05",
+   "target": "2000-12-08",
+   "obs": 405,
+   "z": 2.0867479935323896,
+   "t": 12.71,
+   "err": {
+    "persistence": 1.2226649373380885,
+    "ols_120d": 1.6328821921059906,
+    "damped_half": 1.2830512358760537,
+    "mean_last3": 1.0063283530133051
+   },
+   "wis": {
+    "ols_120d": 0.9556462030262755,
+    "persistence": 1.0396784933607028
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 1
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2000-10-16",
+   "as_of": "2000-12-08",
+   "target": "2000-12-19",
+   "obs": 421,
+   "z": -0.8925276746049545,
+   "t": 4.3,
+   "err": {
+    "persistence": 2.0291797068989474,
+    "ols_120d": 1.1478764823661796,
+    "damped_half": 2.0306228202533037,
+    "mean_last3": 1.3029510053237496
+   },
+   "wis": {
+    "ols_120d": 0.7021599754704039,
+    "persistence": 0.8786149623616223
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 2
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2000-10-16",
+   "as_of": "2000-12-19",
+   "target": "2000-12-29",
+   "obs": 426,
+   "z": -1.1533362208026654,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.9520088144762346,
+    "ols_120d": 1.3764363039112917,
+    "damped_half": 0.8587185773189634,
+    "mean_last3": 2.2228930533466857
+   },
+   "wis": {
+    "ols_120d": 0.6008205269509607,
+    "persistence": 0.5315408075031384
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 3
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2001-12-11",
+   "as_of": "2001-12-28",
+   "target": "2002-01-04",
+   "obs": 32,
+   "z": 0.49447978976186013,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.1177830356563836,
+    "ols_120d": 0.8595947324305466,
+    "damped_half": 0.20528470474490024,
+    "mean_last3": 0.5294020093389262
+   },
+   "wis": {
+    "ols_120d": 1.9814151229884491,
+    "persistence": 1.5253305472961654
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 1
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2001-12-11",
+   "as_of": "2002-01-04",
+   "target": "2002-01-09",
+   "obs": 34,
+   "z": 0.36546809495610866,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.04652001563489283,
+    "ols_120d": 0.4361010360962717,
+    "damped_half": 0.08844007150544142,
+    "mean_last3": 0.08484921398513467
+   },
+   "wis": {
+    "ols_120d": 0.5040230452434336,
+    "persistence": 0.4599211390805137
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 2
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2001-12-11",
+   "as_of": "2002-01-09",
+   "target": "2002-02-07",
+   "obs": 49,
+   "z": 0.5508540325926933,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.23889190828234863,
+    "ols_120d": 1.0400073912449412,
+    "damped_half": 0.5292057152482736,
+    "mean_last3": 0.14481935239837407
+   },
+   "wis": {
+    "ols_120d": 0.6269714000040463,
+    "persistence": 0.44635333605140887
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "flat",
+   "dir_realised": null,
+   "df": 3
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2001-12-11",
+   "as_of": "2002-02-07",
+   "target": "2002-02-21",
+   "obs": 55,
+   "z": 0.15221522858082867,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.16325757288972365,
+    "ols_120d": 0.2232640004712092,
+    "damped_half": 0.08954260252203716,
+    "mean_last3": 0.03928386639464243
+   },
+   "wis": {
+    "ols_120d": 0.39345577749271066,
+    "persistence": 0.3372520889627341
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 4
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2001-12-11",
+   "as_of": "2002-02-21",
+   "target": "2002-02-25",
+   "obs": 57,
+   "z": 0.2226782338127936,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.10008345855698264,
+    "ols_120d": 0.1710472293577957,
+    "damped_half": 0.11130391715832111,
+    "mean_last3": 0.07098876296254986
+   },
+   "wis": {
+    "ols_120d": 0.20754547139190935,
+    "persistence": 0.21028616195669517
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": "declining",
+   "df": 5
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2001-12-11",
+   "as_of": "2002-02-25",
+   "target": "2002-03-06",
+   "obs": 60,
+   "z": -0.26078063825710257,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.3184537311185347,
+    "ols_120d": 0.20168129522019473,
+    "damped_half": 0.3143883593210475,
+    "mean_last3": 0.2884514808147358
+   },
+   "wis": {
+    "ols_120d": 0.2181182818144826,
+    "persistence": 0.26841938732796566
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 6
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2001-12-11",
+   "as_of": "2002-03-06",
+   "target": "2002-03-14",
+   "obs": 60,
+   "z": -2.0171733103735177,
+   "t": 2.36,
+   "err": {
+    "persistence": 1.2992829841302609,
+    "ols_120d": 1.3978347531057793,
+    "damped_half": 1.2893876558416086,
+    "mean_last3": 1.4736363712750387
+   },
+   "wis": {
+    "ols_120d": 0.8658539956710981,
+    "persistence": 0.7467723309800467
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 7
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2001-12-11",
+   "as_of": "2002-03-14",
+   "target": "2002-03-22",
+   "obs": 60,
+   "z": -1.0736511048763206,
+   "t": 2.31,
+   "err": {
+    "persistence": 0.4054651081081644,
+    "ols_120d": 0.9175893957569914,
+    "damped_half": 0.38910727929480227,
+    "mean_last3": 1.2205021062771464
+   },
+   "wis": {
+    "ols_120d": 0.5340627101980017,
+    "persistence": 0.2395676715331378
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 8
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2002-12-31",
+   "as_of": "2003-03-07",
+   "target": "2003-03-14",
+   "obs": 118,
+   "z": -1.150698605647557,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.0,
+    "ols_120d": 0.22399388630306927,
+    "damped_half": 0.06974582925112838,
+    "mean_last3": 0.16974787664092617
+   },
+   "wis": {
+    "ols_120d": 0.27773965532457867,
+    "persistence": 0.56560519861715
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "flat",
+   "dir_realised": "declining",
+   "df": 1
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2002-12-31",
+   "as_of": "2003-03-14",
+   "target": "2003-03-24",
+   "obs": 123,
+   "z": -7.4065668584106215,
+   "t": 4.3,
+   "err": {
+    "persistence": 1.1823113075447567,
+    "ols_120d": 1.4442030663082148,
+    "damped_half": 1.2549108948541696,
+    "mean_last3": 1.1895840668738362
+   },
+   "wis": {
+    "ols_120d": 1.0372685071067524,
+    "persistence": 0.5268199402456005
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 2
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2002-12-31",
+   "as_of": "2003-03-24",
+   "target": "2003-04-02",
+   "obs": 135,
+   "z": 0.11907144076649177,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.8602012652231115,
+    "ols_120d": 0.09996695442075687,
+    "damped_half": 0.8644139952193057,
+    "mean_last3": 0.04826674096983474
+   },
+   "wis": {
+    "ols_120d": 0.2729831012837545,
+    "persistence": 0.35426501154064466
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 3
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2002-12-31",
+   "as_of": "2003-04-02",
+   "target": "2003-04-14",
+   "obs": 140,
+   "z": -1.4061953277159258,
+   "t": 2.78,
+   "err": {
+    "persistence": 1.0414538748281612,
+    "ols_120d": 0.982499471150434,
+    "damped_half": 1.04158679994425,
+    "mean_last3": 0.9658364684255849
+   },
+   "wis": {
+    "ols_120d": 0.42874623435030995,
+    "persistence": 0.45414251362895686
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 4
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2002-12-31",
+   "as_of": "2003-04-14",
+   "target": "2003-05-07",
+   "obs": 143,
+   "z": -1.86590609494017,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.9729860755507003,
+    "ols_120d": 1.4244906841381815,
+    "damped_half": 0.8980671853573503,
+    "mean_last3": 1.51787071890861
+   },
+   "wis": {
+    "ols_120d": 0.6542920683809286,
+    "persistence": 0.42649012837130357
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 5
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2004-05-24",
+   "as_of": "2004-06-11",
+   "target": "2004-06-22",
+   "obs": 30,
+   "z": -5.134530883182302,
+   "t": 12.71,
+   "err": {
+    "persistence": 1.8718021769015913,
+    "ols_120d": 1.5118049391433022,
+    "damped_half": 1.7225714992165133,
+    "mean_last3": 2.044102175234527
+   },
+   "wis": {
+    "ols_120d": 0.7524222218034858,
+    "persistence": 0.9239424788838541
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "flat",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2012-08-17",
+   "as_of": "2012-09-18",
+   "target": "2012-09-27",
+   "obs": 51,
+   "z": -1.4031375851356818,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.7137664677626812,
+    "ols_120d": 2.5061545359521697,
+    "damped_half": 1.2874269573899837,
+    "mean_last3": 0.4568549516077236
+   },
+   "wis": {
+    "ols_120d": 2.03707048076107,
+    "persistence": 2.1585167766956634
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2014-03-30",
+   "as_of": "2014-04-19",
+   "target": "2014-04-22",
+   "obs": 208,
+   "z": -1.166617511105747,
+   "t": 4.3,
+   "err": {
+    "persistence": 1.2992829841302607,
+    "ols_120d": 1.0251603810816308,
+    "damped_half": 1.3629433200997347,
+    "mean_last3": 0.7602864833975738
+   },
+   "wis": {
+    "ols_120d": 0.52433799306755,
+    "persistence": 0.5664741019663339
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 2
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2014-03-30",
+   "as_of": "2014-04-22",
+   "target": "2014-04-25",
+   "obs": 218,
+   "z": 0.3506926410842025,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.6061358035703157,
+    "ols_120d": 0.2860042951711823,
+    "damped_half": 0.6368385809799106,
+    "mean_last3": 0.10080469912196532
+   },
+   "wis": {
+    "ols_120d": 0.28706975846581667,
+    "persistence": 0.32875617732904455
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 3
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2014-03-30",
+   "as_of": "2014-04-25",
+   "target": "2014-04-28",
+   "obs": 224,
+   "z": -0.40749320144271667,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.45198512374305744,
+    "ols_120d": 0.26967120356749485,
+    "damped_half": 0.43374269385553155,
+    "mean_last3": 0.6190392084062235
+   },
+   "wis": {
+    "ols_120d": 0.22332702738335358,
+    "persistence": 0.28960556533402804
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 4
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2014-03-30",
+   "as_of": "2014-04-28",
+   "target": "2014-05-02",
+   "obs": 226,
+   "z": -2.2152292771893634,
+   "t": 2.57,
+   "err": {
+    "persistence": 1.0986122886681098,
+    "ols_120d": 1.1894527185806554,
+    "damped_half": 1.0649922776715746,
+    "mean_last3": 1.236762627148927
+   },
+   "wis": {
+    "ols_120d": 0.5891356426487093,
+    "persistence": 0.4807840297110952
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 5
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2014-03-30",
+   "as_of": "2014-05-02",
+   "target": "2014-05-09",
+   "obs": 236,
+   "z": 0.5054301506467175,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.8938178760220965,
+    "ols_120d": 0.39241551121178553,
+    "damped_half": 1.0074300776282181,
+    "mean_last3": 0.2838870014832291
+   },
+   "wis": {
+    "ols_120d": 0.23812955859634802,
+    "persistence": 0.36789079810701086
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 6
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2014-03-30",
+   "as_of": "2014-05-09",
+   "target": "2014-05-15",
+   "obs": 248,
+   "z": 1.0799806870839168,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.306166887125884,
+    "ols_120d": 0.7903868935222935,
+    "damped_half": 0.4382964667805105,
+    "mean_last3": 0.3837251214717585
+   },
+   "wis": {
+    "ols_120d": 0.3310652745708765,
+    "persistence": 0.2437595429546546
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 7
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2014-03-30",
+   "as_of": "2014-05-15",
+   "target": "2014-05-30",
+   "obs": 291,
+   "z": 1.406664524821985,
+   "t": 2.31,
+   "err": {
+    "persistence": 0.35020242943311475,
+    "ols_120d": 1.168550207158412,
+    "damped_half": 0.5114946663764801,
+    "mean_last3": 0.7568202754210875
+   },
+   "wis": {
+    "ols_120d": 0.49878365647603723,
+    "persistence": 0.2542880407928235
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 8
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2014-03-30",
+   "as_of": "2014-05-30",
+   "target": "2014-07-01",
+   "obs": 413,
+   "z": 1.2897594730981872,
+   "t": 2.26,
+   "err": {
+    "persistence": 0.2824563645511846,
+    "ols_120d": 1.3078955545148094,
+    "damped_half": 0.46789176894252815,
+    "mean_last3": 0.5904848429439618
+   },
+   "wis": {
+    "ols_120d": 0.5617488326406487,
+    "persistence": 0.2369711177257155
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 9
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2014-03-30",
+   "as_of": "2014-07-01",
+   "target": "2014-07-15",
+   "obs": 24105,
+   "z": 6.538413554689536,
+   "t": 2.23,
+   "err": {
+    "persistence": 6.077030435437629,
+    "ols_120d": 6.68564231658193,
+    "damped_half": 6.10212744376632,
+    "mean_last3": 6.347174565445547
+   },
+   "wis": {
+    "ols_120d": 5.619883867287183,
+    "persistence": 5.204627891792866
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 10
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2014-03-30",
+   "as_of": "2014-07-15",
+   "target": "2014-07-24",
+   "obs": 27127,
+   "z": 0.4825517941155804,
+   "t": 2.2,
+   "err": {
+    "persistence": 1.6171206256013537,
+    "ols_120d": 0.9672185345276105,
+    "damped_half": 1.8795598839507441,
+    "mean_last3": 0.5225779235752857
+   },
+   "wis": {
+    "ols_120d": 0.5817504967091455,
+    "persistence": 0.7036158147713609
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 11
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2014-03-30",
+   "as_of": "2014-07-24",
+   "target": "2014-07-31",
+   "obs": 20218109,
+   "z": 5.0818298002450035,
+   "t": 2.18,
+   "err": {
+    "persistence": 9.057961601048632,
+    "ols_120d": 9.21895788513355,
+    "damped_half": 8.856529094548288,
+    "mean_last3": 8.356523135110418
+   },
+   "wis": {
+    "ols_120d": 7.359859450768363,
+    "persistence": 7.0989912502632695
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 12
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2014-03-30",
+   "as_of": "2014-07-31",
+   "target": "2014-08-06",
+   "obs": 27128110,
+   "z": 1.5765026825191133,
+   "t": 2.16,
+   "err": {
+    "persistence": 0.9181155198207076,
+    "ols_120d": 4.683992482806158,
+    "damped_half": 1.1906151345642417,
+    "mean_last3": 0.17979379229883818
+   },
+   "wis": {
+    "ols_120d": 2.1626570573552533,
+    "persistence": 0.7935691376023211
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 13
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-08-24",
+   "target": "2018-08-31",
+   "obs": 116,
+   "z": -2.649765267438683,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.6190392084062237,
+    "ols_120d": 1.6282706700218754,
+    "damped_half": 1.021536672337822,
+    "mean_last3": 0.1632819970662771
+   },
+   "wis": {
+    "ols_120d": 0.9681899750099799,
+    "persistence": 1.8966569814306413
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 1
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-08-31",
+   "target": "2018-09-07",
+   "obs": 129,
+   "z": -1.2065991464832753,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.0,
+    "ols_120d": 1.3426899950620728,
+    "damped_half": 0.29809249074160826,
+    "mean_last3": 0.13985195542711226
+   },
+   "wis": {
+    "ols_120d": 0.666194875530332,
+    "persistence": 0.6447555555658359
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 2
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-09-07",
+   "target": "2018-09-14",
+   "obs": 137,
+   "z": -1.487204972814704,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.44183275227903884,
+    "ols_120d": 1.666781044687601,
+    "damped_half": 0.6815927498088543,
+    "mean_last3": 0.693147180559945
+   },
+   "wis": {
+    "ols_120d": 0.7231876954671141,
+    "persistence": 0.5107549704341304
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "flat",
+   "dir_realised": "growing",
+   "df": 3
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-09-14",
+   "target": "2018-09-20",
+   "obs": 142,
+   "z": -1.327428812210788,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.26966356694910276,
+    "ols_120d": 1.588555889477914,
+    "damped_half": 0.42754170112567946,
+    "mean_last3": 0.5798184952529422
+   },
+   "wis": {
+    "ols_120d": 0.690401410279277,
+    "persistence": 0.37526840931897076
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 4
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-09-20",
+   "target": "2018-09-27",
+   "obs": 151,
+   "z": -0.6909838069127942,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.3807724955177929,
+    "ols_120d": 0.8849109387953504,
+    "damped_half": 0.2680567825019553,
+    "mean_last3": 0.005571045049455492
+   },
+   "wis": {
+    "ols_120d": 0.45658588899930547,
+    "persistence": 0.3380138095757543
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 5
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-09-27",
+   "target": "2018-10-04",
+   "obs": 162,
+   "z": -0.520905712123136,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.18232155679395445,
+    "ols_120d": 0.631686692626861,
+    "damped_half": 0.07663660132053796,
+    "mean_last3": 0.33185329076491854
+   },
+   "wis": {
+    "ols_120d": 0.38732899335165405,
+    "persistence": 0.2973283622267284
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 6
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-10-04",
+   "target": "2018-10-11",
+   "obs": 194,
+   "z": 0.3279100910984218,
+   "t": 2.36,
+   "err": {
+    "persistence": 1.0116009116784799,
+    "ols_120d": 0.3816678577916326,
+    "damped_half": 0.9178748760184208,
+    "mean_last3": 1.233587724864866
+   },
+   "wis": {
+    "ols_120d": 0.32345265060406037,
+    "persistence": 0.4236520853295466
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 7
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-10-11",
+   "target": "2018-10-18",
+   "obs": 220,
+   "z": -0.12819126849962761,
+   "t": 2.31,
+   "err": {
+    "persistence": 0.2006706954621511,
+    "ols_120d": 0.13943624823562262,
+    "damped_half": 0.3070431642684155,
+    "mean_last3": 0.38711596943996796
+   },
+   "wis": {
+    "ols_120d": 0.2704037814809853,
+    "persistence": 0.29171291996318294
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 8
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-10-18",
+   "target": "2018-10-25",
+   "obs": 247,
+   "z": -0.2673934941884546,
+   "t": 2.26,
+   "err": {
+    "persistence": 0.03636764417087468,
+    "ols_120d": 0.27272855834836607,
+    "damped_half": 0.06692211561352623,
+    "mean_last3": 0.1541506798272585
+   },
+   "wis": {
+    "ols_120d": 0.2700696671239528,
+    "persistence": 0.24802455582674246
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 9
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-10-25",
+   "target": "2018-11-01",
+   "obs": 279,
+   "z": -0.2463069325612275,
+   "t": 2.23,
+   "err": {
+    "persistence": 0.16430305129127598,
+    "ols_120d": 0.23820506661054974,
+    "damped_half": 0.06498062447154407,
+    "mean_last3": 0.11778303565638337
+   },
+   "wis": {
+    "ols_120d": 0.25052812255506857,
+    "persistence": 0.2527474720994246
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 10
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-11-01",
+   "target": "2018-11-08",
+   "obs": 308,
+   "z": -0.5118224813832126,
+   "t": 2.2,
+   "err": {
+    "persistence": 0.09531017980432477,
+    "ols_120d": 0.46976087319377813,
+    "damped_half": 0.19198425395825858,
+    "mean_last3": 0.022472855852058604
+   },
+   "wis": {
+    "ols_120d": 0.2707205359356769,
+    "persistence": 0.23226207858556647
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 11
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-11-08",
+   "target": "2018-11-15",
+   "obs": 341,
+   "z": 0.12526453356427156,
+   "t": 2.2,
+   "err": {
+    "persistence": 0.1251631429540061,
+    "ols_120d": 0.07186465068217496,
+    "damped_half": 0.07823593878114732,
+    "mean_last3": 0.11411330676742093
+   },
+   "wis": {
+    "ols_120d": 0.13696496764982197,
+    "persistence": 0.13704350677838012
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 11
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-11-15",
+   "target": "2018-11-22",
+   "obs": 386,
+   "z": 0.47468544195185597,
+   "t": 2.18,
+   "err": {
+    "persistence": 0.3022808718729335,
+    "ols_120d": 0.25997948379765035,
+    "damped_half": 0.2541749830481339,
+    "mean_last3": 0.35254270665382226
+   },
+   "wis": {
+    "ols_120d": 0.1567934482325584,
+    "persistence": 0.15740774199851862
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 12
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-11-22",
+   "target": "2018-11-29",
+   "obs": 422,
+   "z": -0.23188506526978692,
+   "t": 2.16,
+   "err": {
+    "persistence": 0.21772348384487028,
+    "ols_120d": 0.1220599006057479,
+    "damped_half": 0.2693661721124454,
+    "mean_last3": 0.009049835519917782
+   },
+   "wis": {
+    "ols_120d": 0.13201633591121836,
+    "persistence": 0.1425048131184897
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 13
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-11-29",
+   "target": "2018-12-06",
+   "obs": 458,
+   "z": -0.20118804078476363,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.0,
+    "ols_120d": 0.11728711699835737,
+    "damped_half": 0.042924833028668896,
+    "mean_last3": 0.05264373348542195
+   },
+   "wis": {
+    "ols_120d": 0.14183463949473693,
+    "persistence": 0.11505049055315841
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-12-06",
+   "target": "2018-12-13",
+   "obs": 505,
+   "z": 0.2708758686526672,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.2602830982636668,
+    "ols_120d": 0.1525240622132622,
+    "damped_half": 0.22388009173613943,
+    "mean_last3": 0.1823215567939549
+   },
+   "wis": {
+    "ols_120d": 0.14221967570416355,
+    "persistence": 0.1177457295791078
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": "declining",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-12-13",
+   "target": "2018-12-20",
+   "obs": 549,
+   "z": -0.2911571761205405,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.06453852113757108,
+    "ols_120d": 0.1426308361369979,
+    "damped_half": 0.11227239985611082,
+    "mean_last3": 0.10125373370517243
+   },
+   "wis": {
+    "ols_120d": 0.12558334825902526,
+    "persistence": 0.0914002488985668
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-12-20",
+   "target": "2018-12-28",
+   "obs": 591,
+   "z": -1.3050246374165582,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.1762121237394032,
+    "ols_120d": 0.5175554297410749,
+    "damped_half": 0.23675316658860046,
+    "mean_last3": 0.13836465481254212
+   },
+   "wis": {
+    "ols_120d": 0.22405681027207183,
+    "persistence": 0.10002989492161547
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "flat",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2018-12-28",
+   "target": "2019-01-04",
+   "obs": 609,
+   "z": -3.131790544028879,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.6865464965285932,
+    "ols_120d": 1.2530086014817465,
+    "damped_half": 0.7455910542645339,
+    "mean_last3": 0.8302358351104822
+   },
+   "wis": {
+    "ols_120d": 0.8494216933411413,
+    "persistence": 0.3546122336327184
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-01-04",
+   "target": "2019-01-10",
+   "obs": 628,
+   "z": -1.7536274468289024,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.19671029424605413,
+    "ols_120d": 0.8918987768714728,
+    "damped_half": 0.15563464259867432,
+    "mean_last3": 0.378925552873552
+   },
+   "wis": {
+    "ols_120d": 0.4370533330186291,
+    "persistence": 0.10491520068427504
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-01-10",
+   "target": "2019-01-17",
+   "obs": 663,
+   "z": -0.5175349651720216,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.4408044745534734,
+    "ols_120d": 0.2823561324281285,
+    "damped_half": 0.410367759336149,
+    "mean_last3": 0.30114680202878175
+   },
+   "wis": {
+    "ols_120d": 0.15767104054062836,
+    "persistence": 0.19029420457812732
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-01-17",
+   "target": "2019-01-24",
+   "obs": 713,
+   "z": 0.40614795737390186,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.3483066942682158,
+    "ols_120d": 0.18800156813918756,
+    "damped_half": 0.3274921000047817,
+    "mean_last3": 0.6715946221742111
+   },
+   "wis": {
+    "ols_120d": 0.12590024023602311,
+    "persistence": 0.15087086107610778
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-01-24",
+   "target": "2019-01-31",
+   "obs": 752,
+   "z": -0.0842837419922332,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.24294617861038947,
+    "ols_120d": 0.03317246812572883,
+    "damped_half": 0.2572100159244477,
+    "mean_last3": 0.08549737215841491
+   },
+   "wis": {
+    "ols_120d": 0.08919834534323463,
+    "persistence": 0.11587934385089813
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-01-31",
+   "target": "2019-02-07",
+   "obs": 789,
+   "z": 0.012285895897172508,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.05129329438755059,
+    "ols_120d": 0.0036714005989182397,
+    "damped_half": 0.05652962087579638,
+    "mean_last3": 0.10798863806409598
+   },
+   "wis": {
+    "ols_120d": 0.06464618206142415,
+    "persistence": 0.06706428831422465
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-02-07",
+   "target": "2019-02-14",
+   "obs": 823,
+   "z": -0.319983772648938,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.08223809823697215,
+    "ols_120d": 0.09545268330973888,
+    "damped_half": 0.08794436197924727,
+    "mean_last3": 0.20585205420414887
+   },
+   "wis": {
+    "ols_120d": 0.07773314411876939,
+    "persistence": 0.07047380100387193
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-02-14",
+   "target": "2019-02-21",
+   "obs": 848,
+   "z": -1.2272910523107516,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.2972515234679314,
+    "ols_120d": 0.3591080816165819,
+    "damped_half": 0.3002252398475882,
+    "mean_last3": 0.3706789920227487
+   },
+   "wis": {
+    "ols_120d": 0.1556193026807358,
+    "persistence": 0.1289894866886361
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-02-21",
+   "target": "2019-02-28",
+   "obs": 879,
+   "z": -0.15758827910843454,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.2076393647782444,
+    "ols_120d": 0.04716765654436905,
+    "damped_half": 0.21019832391684234,
+    "mean_last3": 0.030771658666753687
+   },
+   "wis": {
+    "ols_120d": 0.07100769960526307,
+    "persistence": 0.09018968813005036
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-02-28",
+   "target": "2019-03-07",
+   "obs": 907,
+   "z": -0.38678925576132916,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.0984400728132524,
+    "ols_120d": 0.11483044321391889,
+    "damped_half": 0.09425144876757274,
+    "mean_last3": 0.06669137449867213
+   },
+   "wis": {
+    "ols_120d": 0.08022556672693347,
+    "persistence": 0.07492708255292667
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-03-07",
+   "target": "2019-03-14",
+   "obs": 927,
+   "z": -1.2953021866247194,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.32277339226305113,
+    "ols_120d": 0.3709887067543147,
+    "damped_half": 0.31501302177390844,
+    "mean_last3": 0.32277339226305113
+   },
+   "wis": {
+    "ols_120d": 0.16070998162148048,
+    "persistence": 0.1400138164482799
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-03-14",
+   "target": "2019-03-21",
+   "obs": 980,
+   "z": 2.3283617041358875,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.9444616088408515,
+    "ols_120d": 0.6981415524630283,
+    "damped_half": 0.9573999839103355,
+    "mean_last3": 0.6808770879681312
+   },
+   "wis": {
+    "ols_120d": 0.39821012372298753,
+    "persistence": 0.6607727723601159
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-03-21",
+   "target": "2019-03-28",
+   "obs": 1029,
+   "z": 1.3613922041363928,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.07696104113612856,
+    "ols_120d": 0.4719986482943437,
+    "damped_half": 0.07153899601684177,
+    "mean_last3": 0.36624439495488303
+   },
+   "wis": {
+    "ols_120d": 0.20375457873707983,
+    "persistence": 0.09053514659819187
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-03-28",
+   "target": "2019-04-04",
+   "obs": 1100,
+   "z": 1.999450329980674,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.36464311358790935,
+    "ols_120d": 0.7383345206378853,
+    "damped_half": 0.3655152471640717,
+    "mean_last3": 0.5469646703818638
+   },
+   "wis": {
+    "ols_120d": 0.38234299295300567,
+    "persistence": 0.1579820095452844
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-04-04",
+   "target": "2019-04-11",
+   "obs": 1186,
+   "z": 1.8057157914836042,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.1892419996385284,
+    "ols_120d": 0.7501698840004347,
+    "damped_half": 0.18230835676385215,
+    "mean_last3": 0.39403641228454145
+   },
+   "wis": {
+    "ols_120d": 0.3725418708465078,
+    "persistence": 0.10822397972822399
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2018-07-06",
+   "as_of": "2019-04-11",
+   "target": "2019-04-18",
+   "obs": 1290,
+   "z": 1.5948154440476061,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.18805223150293937,
+    "ols_120d": 0.6931047871550313,
+    "damped_half": 0.16927168225917022,
+    "mean_last3": 0.41023838686082215
+   },
+   "wis": {
+    "ols_120d": 0.3241847886709492,
+    "persistence": 0.10881589232698499
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-05-16",
+   "target": "2019-05-30",
+   "obs": 1945,
+   "z": 1.3476147231811817,
+   "t": 12.71,
+   "err": {
+    "persistence": 2.8213788864092137,
+    "ols_120d": 3.082983062826729,
+    "damped_half": 2.732571369278287,
+    "mean_last3": 3.211177877772979
+   },
+   "wis": {
+    "ols_120d": 2.3704862029621157,
+    "persistence": 1.729898157564511
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 1
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-05-30",
+   "target": "2019-06-06",
+   "obs": 2025,
+   "z": -1.3910598257645062,
+   "t": 4.3,
+   "err": {
+    "persistence": 2.288285812982628,
+    "ols_120d": 3.0746761317185918,
+    "damped_half": 3.028395648112066,
+    "mean_last3": 1.2621252369969813
+   },
+   "wis": {
+    "ols_120d": 1.3770096486221306,
+    "persistence": 1.155937746769387
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 2
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-06-06",
+   "target": "2019-06-13",
+   "obs": 2084,
+   "z": -0.851418812906712,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.3001045924503378,
+    "ols_120d": 1.795816735041531,
+    "damped_half": 0.5276847827506863,
+    "mean_last3": 1.6395359435913797
+   },
+   "wis": {
+    "ols_120d": 0.921356141544651,
+    "persistence": 0.6591825258520242
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 3
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-06-13",
+   "target": "2019-06-20",
+   "obs": 2190,
+   "z": -0.28634431942947536,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.5784842722398054,
+    "ols_120d": 0.5411327090379148,
+    "damped_half": 0.45291033324850005,
+    "mean_last3": 1.0739066957235046
+   },
+   "wis": {
+    "ols_120d": 0.5986276356217004,
+    "persistence": 0.571672223794656
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 4
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-06-20",
+   "target": "2019-06-27",
+   "obs": 2277,
+   "z": -0.43304146055198606,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.1954920199836998,
+    "ols_120d": 0.7072025088488427,
+    "damped_half": 0.2991508422462177,
+    "mean_last3": 0.0625203569813344
+   },
+   "wis": {
+    "ols_120d": 0.521216790436901,
+    "persistence": 0.4570100880458448
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 5
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-06-27",
+   "target": "2019-07-04",
+   "obs": 2369,
+   "z": -0.3654412877675275,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.0552626786750503,
+    "ols_120d": 0.538583529944721,
+    "damped_half": 0.024736934372220354,
+    "mean_last3": 0.0899482366629396
+   },
+   "wis": {
+    "ols_120d": 0.43915093857278403,
+    "persistence": 0.38712129841509874
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 6
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-07-04",
+   "target": "2019-07-11",
+   "obs": 2437,
+   "z": -0.5791271354261184,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.2984929885559966,
+    "ols_120d": 0.7800706785907892,
+    "damped_half": 0.3639536076492007,
+    "mean_last3": 0.3302416868705764
+   },
+   "wis": {
+    "ols_120d": 0.4312980392926349,
+    "persistence": 0.38585726891597927
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 7
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-07-11",
+   "target": "2019-07-18",
+   "obs": 2522,
+   "z": -0.3197839237985841,
+   "t": 2.31,
+   "err": {
+    "persistence": 0.22024079165624766,
+    "ols_120d": 0.4055427945573271,
+    "damped_half": 0.17262999120845546,
+    "mean_last3": 0.03149866705937043
+   },
+   "wis": {
+    "ols_120d": 0.352310293205707,
+    "persistence": 0.3475663717103421
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 8
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-07-18",
+   "target": "2019-07-25",
+   "obs": 2612,
+   "z": -0.2605528596717886,
+   "t": 2.26,
+   "err": {
+    "persistence": 0.05651221026334152,
+    "ols_120d": 0.3091147958946294,
+    "damped_half": 0.01656049163224349,
+    "mean_last3": 0.09604304901997729
+   },
+   "wis": {
+    "ols_120d": 0.31369025551401625,
+    "persistence": 0.30375076190819644
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 9
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-07-25",
+   "target": "2019-08-01",
+   "obs": 2713,
+   "z": -0.16089170658929602,
+   "t": 2.23,
+   "err": {
+    "persistence": 0.11411330676742004,
+    "ols_120d": 0.1796941418718765,
+    "damped_half": 0.07925346074827111,
+    "mean_last3": 0.21825356602001733
+   },
+   "wis": {
+    "ols_120d": 0.27604353747686583,
+    "persistence": 0.29505986596989814
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 10
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-08-01",
+   "target": "2019-08-08",
+   "obs": 2781,
+   "z": -0.5591049703575877,
+   "t": 2.2,
+   "err": {
+    "persistence": 0.3908663086870119,
+    "ols_120d": 0.5889176778106409,
+    "damped_half": 0.4231764809038481,
+    "mean_last3": 0.2984929885559966
+   },
+   "wis": {
+    "ols_120d": 0.3177229693702096,
+    "persistence": 0.3199035139328582
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 11
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-08-08",
+   "target": "2019-08-15",
+   "obs": 2842,
+   "z": -0.595029189710917,
+   "t": 2.18,
+   "err": {
+    "persistence": 0.10697211955216801,
+    "ols_120d": 0.6024655773593404,
+    "damped_half": 0.1316936924933998,
+    "mean_last3": 0.3425978300478958
+   },
+   "wis": {
+    "ols_120d": 0.30866067046096474,
+    "persistence": 0.2662381663449561
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 12
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-08-15",
+   "target": "2019-08-22",
+   "obs": 2927,
+   "z": -0.17645932347705778,
+   "t": 2.16,
+   "err": {
+    "persistence": 0.32721291120841567,
+    "ols_120d": 0.1730731512076975,
+    "damped_half": 0.3092645118579993,
+    "mean_last3": 0.1019211313559163
+   },
+   "wis": {
+    "ols_120d": 0.2378566769998167,
+    "persistence": 0.2860434364354549
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 13
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-08-22",
+   "target": "2019-08-29",
+   "obs": 2997,
+   "z": -0.3833416635724491,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.19166741921219277,
+    "ols_120d": 0.3598336224997736,
+    "damped_half": 0.2079679899705127,
+    "mean_last3": 0.018605187831034264
+   },
+   "wis": {
+    "ols_120d": 0.2537810807206736,
+    "persistence": 0.2586662879667706
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-08-29",
+   "target": "2019-09-06",
+   "obs": 3054,
+   "z": -0.6177464342443294,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.33400614412602003,
+    "ols_120d": 0.5749761639190254,
+    "damped_half": 0.34171844875175417,
+    "mean_last3": 0.36183402674875964
+   },
+   "wis": {
+    "ols_120d": 0.2831119936413138,
+    "persistence": 0.2693631990395116
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-09-06",
+   "target": "2019-09-12",
+   "obs": 3091,
+   "z": -0.4313041177761462,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.140905453077238,
+    "ols_120d": 0.29387775926932846,
+    "damped_half": 0.11870738498198197,
+    "mean_last3": 0.44899021284920426
+   },
+   "wis": {
+    "ols_120d": 0.18906792882036202,
+    "persistence": 0.22517372152333417
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-09-12",
+   "target": "2019-09-19",
+   "obs": 3145,
+   "z": 0.3411101753653474,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.2193628284743041,
+    "ols_120d": 0.20266079229967904,
+    "damped_half": 0.2551250746847811,
+    "mean_last3": 0.006293286975789236
+   },
+   "wis": {
+    "ols_120d": 0.1565632847089729,
+    "persistence": 0.16843613441842412
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-09-19",
+   "target": "2019-09-26",
+   "obs": 3175,
+   "z": -0.3716073551841973,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.5733459807473249,
+    "ols_120d": 0.27442153380019896,
+    "damped_half": 0.5305622413921673,
+    "mean_last3": 0.4783135401476737
+   },
+   "wis": {
+    "ols_120d": 0.19776250782725066,
+    "persistence": 0.2503674544137079
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-09-26",
+   "target": "2019-10-03",
+   "obs": 3197,
+   "z": -2.6202465605186154,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.2984929885559966,
+    "ols_120d": 0.7230613178513567,
+    "damped_half": 0.2771614318384623,
+    "mean_last3": 0.6347091760143715
+   },
+   "wis": {
+    "ols_120d": 0.445930489634126,
+    "persistence": 0.12967681884914442
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-10-03",
+   "target": "2019-10-10",
+   "obs": 3207,
+   "z": -3.875566343411386,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.737598943130779,
+    "ols_120d": 1.2190695135699459,
+    "damped_half": 0.707402988467484,
+    "mean_last3": 1.1948403207626632
+   },
+   "wis": {
+    "ols_120d": 0.8989656738716282,
+    "persistence": 0.4502173154174751
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-10-10",
+   "target": "2019-10-17",
+   "obs": 3227,
+   "z": -0.35924053207132417,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.6466271649250523,
+    "ols_120d": 0.14080771014522941,
+    "damped_half": 0.6925392816863534,
+    "mean_last3": 0.03125254350410467
+   },
+   "wis": {
+    "ols_120d": 0.1044002798738916,
+    "persistence": 0.3402931163763715
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-10-17",
+   "target": "2019-10-24",
+   "obs": 3250,
+   "z": 0.3847037205739615,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.13353139262452274,
+    "ols_120d": 0.14918449653333754,
+    "damped_half": 0.18515356186165377,
+    "mean_last3": 0.2693329337835846
+   },
+   "wis": {
+    "ols_120d": 0.10411766582406166,
+    "persistence": 0.09489771080281724
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-10-24",
+   "target": "2019-10-31",
+   "obs": 3269,
+   "z": 0.2218423282894264,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.1823215567939549,
+    "ols_120d": 0.08252871320852906,
+    "damped_half": 0.128047166410993,
+    "mean_last3": 0.06899287148695166
+   },
+   "wis": {
+    "ols_120d": 0.09132484537193804,
+    "persistence": 0.10263794712256469
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-10-31",
+   "target": "2019-11-07",
+   "obs": 3285,
+   "z": 0.11698858406684613,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.1625189294977747,
+    "ols_120d": 0.04225741144871353,
+    "damped_half": 0.1067828759962497,
+    "mean_last3": 0.24256163717131152
+   },
+   "wis": {
+    "ols_120d": 0.08332418768456086,
+    "persistence": 0.09818409944040977
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-11-07",
+   "target": "2019-11-14",
+   "obs": 3291,
+   "z": -2.176926509982413,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.8873031950009029,
+    "ols_120d": 0.6792492195505877,
+    "damped_half": 0.8272739616505242,
+    "mean_last3": 1.0663514264498886
+   },
+   "wis": {
+    "ols_120d": 0.36547487797763284,
+    "persistence": 0.5510259281954534
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-11-14",
+   "target": "2019-11-21",
+   "obs": 3298,
+   "z": -0.6757854673900804,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.13353139262452252,
+    "ols_120d": 0.22988411745957382,
+    "damped_half": 0.19698459512336242,
+    "mean_last3": 0.6061358035703157
+   },
+   "wis": {
+    "ols_120d": 0.10667068520015778,
+    "persistence": 0.09974712123626575
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-11-21",
+   "target": "2019-11-28",
+   "obs": 3304,
+   "z": -0.4485171956822043,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.13353139262452252,
+    "ols_120d": 0.14760099355316236,
+    "damped_half": 0.06425593245703198,
+    "mean_last3": 0.4212134650763033
+   },
+   "wis": {
+    "ols_120d": 0.09227381854645689,
+    "persistence": 0.10159903340926464
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-11-28",
+   "target": "2019-12-05",
+   "obs": 3313,
+   "z": 1.1583580950888928,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.35667494393873267,
+    "ols_120d": 0.38775092066946804,
+    "damped_half": 0.426394315089174,
+    "mean_last3": 0.31015492830383984
+   },
+   "wis": {
+    "ols_120d": 0.16630599072390267,
+    "persistence": 0.15279256408989017
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-12-05",
+   "target": "2019-12-12",
+   "obs": 3340,
+   "z": 4.240262040417915,
+   "t": 2.13,
+   "err": {
+    "persistence": 1.029619417181158,
+    "ols_120d": 1.5055446978702183,
+    "damped_half": 1.1022250247058931,
+    "mean_last3": 1.2119409739751128
+   },
+   "wis": {
+    "ols_120d": 1.162090611235289,
+    "persistence": 0.6159315985288778
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-12-12",
+   "target": "2019-12-19",
+   "obs": 3351,
+   "z": 0.9812363047960848,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.8472978603872039,
+    "ols_120d": 0.5015643905580465,
+    "damped_half": 0.7817080782612904,
+    "mean_last3": 0.22314355131421015
+   },
+   "wis": {
+    "ols_120d": 0.21394896617933937,
+    "persistence": 0.41416834192262303
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2019-12-19",
+   "target": "2020-01-02",
+   "obs": 3380,
+   "z": 1.4687352501648754,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.2657031657330058,
+    "ols_120d": 0.8162360805170037,
+    "damped_half": 0.35066283796742237,
+    "mean_last3": 0.0749013081731178
+   },
+   "wis": {
+    "ols_120d": 0.36265615198994894,
+    "persistence": 0.15240812427023082
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-01-02",
+   "target": "2020-01-09",
+   "obs": 3392,
+   "z": 0.8125513933567877,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.17589066646366414,
+    "ols_120d": 0.46264219924484884,
+    "damped_half": 0.1160636838644784,
+    "mean_last3": 0.35282137462274266
+   },
+   "wis": {
+    "ols_120d": 0.19709988755502147,
+    "persistence": 0.14038660728489655
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-01-09",
+   "target": "2020-01-16",
+   "obs": 3406,
+   "z": 0.8823721382435256,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.14310084364067333,
+    "ols_120d": 0.505528552396199,
+    "damped_half": 0.17325455813800028,
+    "mean_last3": 0.10536051565782634
+   },
+   "wis": {
+    "ols_120d": 0.21586340597451523,
+    "persistence": 0.13392230655582665
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-01-16",
+   "target": "2020-01-23",
+   "obs": 3416,
+   "z": 0.02081582717746399,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.3101549283038394,
+    "ols_120d": 0.010830526680499108,
+    "damped_half": 0.29389840134159373,
+    "mean_last3": 0.2762533766281581
+   },
+   "wis": {
+    "ols_120d": 0.11297971052609114,
+    "persistence": 0.15534910680854713
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-01-23",
+   "target": "2020-01-30",
+   "obs": 3421,
+   "z": -1.3375639238986563,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.6061358035703157,
+    "ols_120d": 0.6357821582590191,
+    "damped_half": 0.5957323235239982,
+    "mean_last3": 0.7731898882334818
+   },
+   "wis": {
+    "ols_120d": 0.27653665132226457,
+    "persistence": 0.2639857891550102
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-01-30",
+   "target": "2020-02-06",
+   "obs": 3429,
+   "z": -0.1774961998308137,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.4054651081081646,
+    "ols_120d": 0.08971539808398266,
+    "damped_half": 0.41789066961121013,
+    "mean_last3": 0.16989903679539742
+   },
+   "wis": {
+    "ols_120d": 0.12166166326003615,
+    "persistence": 0.1723923327774899
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-02-06",
+   "target": "2020-02-13",
+   "obs": 3432,
+   "z": -1.772210431377107,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.810930216216329,
+    "ols_120d": 0.8037008318569907,
+    "damped_half": 0.7929987292687388,
+    "mean_last3": 0.7731898882334816
+   },
+   "wis": {
+    "ols_120d": 0.3938169212217032,
+    "persistence": 0.40430588907709947
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-02-13",
+   "target": "2020-02-20",
+   "obs": 3433,
+   "z": -3.023109079752024,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.6931471805599453,
+    "ols_120d": 1.2822450083373544,
+    "damped_half": 0.672743267697879,
+    "mean_last3": 1.1526795099383853
+   },
+   "wis": {
+    "ols_120d": 0.8144047109114141,
+    "persistence": 0.34608199157393915
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-02-20",
+   "target": "2020-02-27",
+   "obs": 3444,
+   "z": 1.3132511290208202,
+   "t": 2.14,
+   "err": {
+    "persistence": 1.791759469228055,
+    "ols_120d": 0.8772168160117653,
+    "damped_half": 1.8121016582460105,
+    "mean_last3": 0.8754687373539001
+   },
+   "wis": {
+    "ols_120d": 0.37024646895398955,
+    "persistence": 1.3640621813252063
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-02-27",
+   "target": "2020-03-05",
+   "obs": 3444,
+   "z": -2.778936394573272,
+   "t": 2.14,
+   "err": {
+    "persistence": 2.4849066497880004,
+    "ols_120d": 1.7551714431121783,
+    "damped_half": 2.458004725203115,
+    "mean_last3": 1.791759469228055
+   },
+   "wis": {
+    "ols_120d": 1.2013098235693536,
+    "persistence": 1.7527479981818332
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-03-05",
+   "target": "2020-03-12",
+   "obs": 3444,
+   "z": -1.6750838851922014,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.40546510810816433,
+    "ols_120d": 1.3143455287502115,
+    "damped_half": 0.3893692355738066,
+    "mean_last3": 1.6422277352570913
+   },
+   "wis": {
+    "ols_120d": 0.8023769571676221,
+    "persistence": 0.24013880778368168
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-03-12",
+   "target": "2020-03-19",
+   "obs": 3444,
+   "z": -1.0220236909580598,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.40546510810816433,
+    "ols_120d": 0.902019165324852,
+    "damped_half": 0.3808627272031847,
+    "mean_last3": 1.6094379124341003
+   },
+   "wis": {
+    "ols_120d": 0.5324433238329938,
+    "persistence": 0.24014692595709955
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "flat",
+   "dir_realised": "growing",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-03-19",
+   "target": "2020-03-26",
+   "obs": 3453,
+   "z": 2.310589426454652,
+   "t": 2.14,
+   "err": {
+    "persistence": 1.8971199848858815,
+    "ols_120d": 1.6895580176930598,
+    "damped_half": 1.9287613242965018,
+    "mean_last3": 1.8971199848858815
+   },
+   "wis": {
+    "ols_120d": 0.9775256100102993,
+    "persistence": 1.185233624431321
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "flat",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-03-26",
+   "target": "2020-04-02",
+   "obs": 3453,
+   "z": -0.6038565545545006,
+   "t": 2.14,
+   "err": {
+    "persistence": 2.302585092994046,
+    "ols_120d": 0.6902002665550078,
+    "damped_half": 2.2210660517041183,
+    "mean_last3": 1.4663370687934272
+   },
+   "wis": {
+    "ols_120d": 0.39970193037808294,
+    "persistence": 1.346723993522847
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-04-02",
+   "target": "2020-04-09",
+   "obs": 3453,
+   "z": -0.18495095301729972,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.40546510810816433,
+    "ols_120d": 0.47843876114053996,
+    "damped_half": 0.3704050107365616,
+    "mean_last3": 1.4663370687934272
+   },
+   "wis": {
+    "ols_120d": 0.2822690840742053,
+    "persistence": 0.24349693199979913
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-04-09",
+   "target": "2020-04-16",
+   "obs": 3458,
+   "z": 2.1213668600962605,
+   "t": 2.14,
+   "err": {
+    "persistence": 1.3862943611198906,
+    "ols_120d": 1.4030498493092738,
+    "damped_half": 1.4217166320330112,
+    "mean_last3": 0.3254224004346278
+   },
+   "wis": {
+    "ols_120d": 0.7614895950059017,
+    "persistence": 0.6016706132620119
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "flat",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-04-16",
+   "target": "2020-04-23",
+   "obs": 3461,
+   "z": 1.245248685700204,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.4054651081081644,
+    "ols_120d": 0.9068627921793302,
+    "damped_half": 0.3285419281847979,
+    "mean_last3": 0.2876820724517808
+   },
+   "wis": {
+    "ols_120d": 0.3654424575438663,
+    "persistence": 0.3341238177798783
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-04-23",
+   "target": "2020-04-30",
+   "obs": 3462,
+   "z": 0.19501399784420775,
+   "t": 2.14,
+   "err": {
+    "persistence": 0.6931471805599453,
+    "ols_120d": 0.12213518469082063,
+    "damped_half": 0.6378851893061627,
+    "mean_last3": 0.6505875661411494
+   },
+   "wis": {
+    "ols_120d": 0.14635500009576313,
+    "persistence": 0.34821254659419526
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 14
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-04-30",
+   "target": "2020-05-07",
+   "obs": 3462,
+   "z": -0.2676954932927731,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.6931471805599453,
+    "ols_120d": 0.5339711798510477,
+    "damped_half": 0.6578812673957624,
+    "mean_last3": 1.3862943611198906
+   },
+   "wis": {
+    "ols_120d": 0.3081558492307166,
+    "persistence": 0.38638567625420617
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-05-07",
+   "target": "2020-05-14",
+   "obs": 3462,
+   "z": -0.13584620058105612,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.40546510810816433,
+    "ols_120d": 0.46709914644747963,
+    "damped_half": 0.3823920154059824,
+    "mean_last3": 0.916290731874155
+   },
+   "wis": {
+    "ols_120d": 0.27255543249628505,
+    "persistence": 0.24555909733211673
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-05-14",
+   "target": "2020-05-21",
+   "obs": 3462,
+   "z": -0.07611606264794861,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.40546510810816433,
+    "ols_120d": 0.43856483403794116,
+    "damped_half": 0.3844734309966801,
+    "mean_last3": 0.5108256237659907
+   },
+   "wis": {
+    "ols_120d": 0.25741072803821446,
+    "persistence": 0.24548907241065968
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "flat",
+   "dir_realised": "growing",
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2019-04-25",
+   "as_of": "2020-05-21",
+   "target": "2020-05-28",
+   "obs": 3463,
+   "z": 0.5219461516396855,
+   "t": 2.13,
+   "err": {
+    "persistence": 0.28768207245178096,
+    "ols_120d": 0.272694055090588,
+    "damped_half": 0.30646361114178267,
+    "mean_last3": 0.28768207245178096
+   },
+   "wis": {
+    "ols_120d": 0.13648653311052647,
+    "persistence": 0.1683606451423036
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "flat",
+   "dir_realised": null,
+   "df": 15
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2022-09-26",
+   "as_of": "2022-12-08",
+   "target": "2023-01-14",
+   "obs": 164,
+   "z": 5.2214543630309205,
+   "t": 12.71,
+   "err": {
+    "persistence": 1.8427259128200826,
+    "ols_120d": 2.7511297027177246,
+    "damped_half": 2.4433941366529437,
+    "mean_last3": 0.381799496535427
+   },
+   "wis": {
+    "ols_120d": 0.956591931228654,
+    "persistence": 1.4706426201759315
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2026-05-16",
+   "as_of": "2026-06-19",
+   "target": "2026-07-03",
+   "obs": 1481,
+   "z": 64.81164144836535,
+   "t": 12.71,
+   "err": {
+    "persistence": 4.394449154672438,
+    "ols_120d": 6.27853328547888,
+    "damped_half": 5.861734368846436,
+    "mean_last3": 0.007079675588061107
+   },
+   "wis": {
+    "ols_120d": 6.167165070749311,
+    "persistence": 2.707163333071088
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 1
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2026-05-16",
+   "as_of": "2026-07-03",
+   "target": "2026-07-17",
+   "obs": 2145,
+   "z": 0.5104589890064106,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.15942773692810253,
+    "ols_120d": 2.395846296708953,
+    "damped_half": 0.3855163791713929,
+    "mean_last3": 0.8472978603872034
+   },
+   "wis": {
+    "ols_120d": 1.8000703789916546,
+    "persistence": 1.3754256384468542
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 2
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2026-05-16",
+   "as_of": "2026-07-17",
+   "target": "2026-08-01",
+   "obs": 3626,
+   "z": 0.4256405029676226,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.7324681493652232,
+    "ols_120d": 1.5572902656926972,
+    "damped_half": 0.7040221729017402,
+    "mean_last3": 1.2088687749381428
+   },
+   "wis": {
+    "ols_120d": 1.285610187320384,
+    "persistence": 1.049479187488816
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 3
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2026-05-16",
+   "as_of": "2026-08-01",
+   "target": "2026-08-14",
+   "obs": 4686,
+   "z": 0.07971800341538333,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.19118362803391786,
+    "ols_120d": 0.24221920565740707,
+    "damped_half": 0.33193842358059644,
+    "mean_last3": 0.27047781697453477
+   },
+   "wis": {
+    "ols_120d": 0.8643904728028661,
+    "persistence": 0.7946240693842098
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 4
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2026-05-16",
+   "as_of": "2026-08-14",
+   "target": "2026-08-28",
+   "obs": 5815,
+   "z": -0.06921283652042272,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.011034874861609367,
+    "ols_120d": 0.17912362985286912,
+    "damped_half": 0.15923018154244506,
+    "mean_last3": 0.06055664515405379
+   },
+   "wis": {
+    "ols_120d": 0.6912750895335983,
+    "persistence": 0.6533433910390236
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 5
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2026-05-16",
+   "as_of": "2026-08-28",
+   "target": "2026-09-10",
+   "obs": 6778,
+   "z": -0.2066436926631658,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.08484171614462355,
+    "ols_120d": 0.47186756675619534,
+    "damped_half": 0.2259294737104458,
+    "mean_last3": 0.16032319586695465
+   },
+   "wis": {
+    "ols_120d": 0.6296868058862642,
+    "persistence": 0.5888303408449556
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 6
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2026-05-16",
+   "as_of": "2026-09-10",
+   "target": "2026-09-25",
+   "obs": 7890,
+   "z": -0.26876387952722863,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.0007605351768393831,
+    "ols_120d": 0.556850865363093,
+    "damped_half": 0.13008031742123194,
+    "mean_last3": 0.060395185882218705
+   },
+   "wis": {
+    "ols_120d": 0.5717923222065499,
+    "persistence": 0.5207799709942517
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 7
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2026-05-16",
+   "as_of": "2026-09-25",
+   "target": "2026-10-08",
+   "obs": 8728,
+   "z": -0.8966859478597755,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.139641018168577,
+    "ols_120d": 1.6360776982710084,
+    "damped_half": 0.3857548098050074,
+    "mean_last3": 0.16821459917516002
+   },
+   "wis": {
+    "ols_120d": 0.7122042425795748,
+    "persistence": 0.4492913205524412
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 6
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2026-05-16",
+   "as_of": "2026-10-08",
+   "target": "2026-10-23",
+   "obs": 9704,
+   "z": -1.041022628517811,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.009334033912351103,
+    "ols_120d": 0.37082884122923776,
+    "damped_half": 0.03111504306389712,
+    "mean_last3": 0.08564134287465652
+   },
+   "wis": {
+    "ols_120d": 0.16102480063002034,
+    "persistence": 0.06834873701198159
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 7
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2026-05-16",
+   "as_of": "2026-10-23",
+   "target": "2026-11-06",
+   "obs": 10668,
+   "z": -0.09723590252743769,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.05656121335175168,
+    "ols_120d": 0.02881125250301686,
+    "damped_half": 0.058112954307959264,
+    "mean_last3": 0.014171956904205807
+   },
+   "wis": {
+    "ols_120d": 0.07729642686735806,
+    "persistence": 0.08037742295152203
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 6
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2026-05-16",
+   "as_of": "2026-11-06",
+   "target": "2026-11-20",
+   "obs": 11613,
+   "z": 1.4354094903597399,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.01988553228710721,
+    "ols_120d": 0.1242995514455334,
+    "damped_half": 0.00595969935511409,
+    "mean_last3": 0.020506620908077977
+   },
+   "wis": {
+    "ols_120d": 0.053797963709175035,
+    "persistence": 0.026940261507842837
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 6
+  },
+  {
+   "pathogen": "ebola",
+   "region": "Africa",
+   "episode_start": "2026-05-16",
+   "as_of": "2026-11-20",
+   "target": "2026-12-04",
+   "obs": 12550,
+   "z": 1.0517226360764678,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.008492620045653432,
+    "ols_120d": 0.07180550672989039,
+    "damped_half": 0.007190996961782936,
+    "mean_last3": 0.0031695747612792147
+   },
+   "wis": {
+    "ols_120d": 0.03118928062703774,
+    "persistence": 0.01751706400779576
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": null,
+   "df": 6
+  },
+  {
+   "pathogen": "yellow-fever",
+   "region": "Africa",
+   "episode_start": "2002-10-25",
+   "as_of": "2002-11-29",
+   "target": "2003-05-27",
+   "obs": 178,
+   "z": 1.4643966263308388,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.6737290947028436,
+    "ols_120d": 2.3865371955390406,
+    "damped_half": 1.6014749132218595,
+    "mean_last3": 0.25009663756332223
+   },
+   "wis": {
+    "ols_120d": 1.6688805872768877,
+    "persistence": 0.6446623525008838
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "yellow-fever",
+   "region": "Africa",
+   "episode_start": "2005-08-31",
+   "as_of": "2005-11-16",
+   "target": "2005-11-21",
+   "obs": 404,
+   "z": 3.7634781802103254,
+   "t": 12.71,
+   "err": {
+    "persistence": 4.010432589971758,
+    "ols_120d": 3.184341762053672,
+    "damped_half": 3.789398958365748,
+    "mean_last3": 4.227978211408426
+   },
+   "wis": {
+    "ols_120d": 1.2742518011100101,
+    "persistence": 2.5121147547818916
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 1
+  },
+  {
+   "pathogen": "yellow-fever",
+   "region": "Africa",
+   "episode_start": "2005-08-31",
+   "as_of": "2005-11-21",
+   "target": "2005-11-27",
+   "obs": 530,
+   "z": -0.08485755369712582,
+   "t": 4.3,
+   "err": {
+    "persistence": 1.2699374733852782,
+    "ols_120d": 0.18850713801037955,
+    "damped_half": 1.6288876913823156,
+    "mean_last3": 0.2103587609792683
+   },
+   "wis": {
+    "ols_120d": 0.9089139387894566,
+    "persistence": 1.4383076776423498
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 2
+  },
+  {
+   "pathogen": "marburg",
+   "region": "Africa",
+   "episode_start": "2005-03-23",
+   "as_of": "2005-04-22",
+   "target": "2005-04-29",
+   "obs": 275,
+   "z": -3.17993376404049,
+   "t": 12.71,
+   "err": {
+    "persistence": 1.0340737675305385,
+    "ols_120d": 1.206570416732264,
+    "damped_half": 1.063163596591365,
+    "mean_last3": 1.094436917257629
+   },
+   "wis": {
+    "ols_120d": 0.6463284334892022,
+    "persistence": 0.5172371854695318
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 1
+  },
+  {
+   "pathogen": "marburg",
+   "region": "Africa",
+   "episode_start": "2005-03-23",
+   "as_of": "2005-04-29",
+   "target": "2005-05-06",
+   "obs": 308,
+   "z": 1.2972511560259545,
+   "t": 4.3,
+   "err": {
+    "persistence": 1.2237754316221157,
+    "ols_120d": 1.0393343630215668,
+    "damped_half": 1.3336725230842754,
+    "mean_last3": 0.319219955966382
+   },
+   "wis": {
+    "ols_120d": 0.46714469890550453,
+    "persistence": 0.5105300110055372
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 2
+  },
+  {
+   "pathogen": "marburg",
+   "region": "Africa",
+   "episode_start": "2005-03-23",
+   "as_of": "2005-05-06",
+   "target": "2005-05-11",
+   "obs": 316,
+   "z": -0.6300313828579562,
+   "t": 3.18,
+   "err": {
+    "persistence": 1.0043597504219202,
+    "ols_120d": 0.49311284293180924,
+    "damped_half": 0.9780366495284736,
+    "mean_last3": 0.6625925122379721
+   },
+   "wis": {
+    "ols_120d": 0.32007901202329186,
+    "persistence": 0.4389923150074679
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 3
+  },
+  {
+   "pathogen": "marburg",
+   "region": "Africa",
+   "episode_start": "2005-03-23",
+   "as_of": "2005-05-11",
+   "target": "2005-05-18",
+   "obs": 337,
+   "z": 0.6051264173334978,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.5896065016191052,
+    "ols_120d": 0.42937587706451685,
+    "damped_half": 0.640647145048399,
+    "mean_last3": 0.16073798512678028
+   },
+   "wis": {
+    "ols_120d": 0.2543332131316055,
+    "persistence": 0.3155200081369153
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 4
+  },
+  {
+   "pathogen": "marburg",
+   "region": "Africa",
+   "episode_start": "2005-03-23",
+   "as_of": "2005-05-18",
+   "target": "2005-05-27",
+   "obs": 399,
+   "z": 1.7200518390731654,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.8109302162163283,
+    "ols_120d": 1.1593936666982083,
+    "damped_half": 0.8586408664163319,
+    "mean_last3": 0.7778112836322628
+   },
+   "wis": {
+    "ols_120d": 0.5051471500908618,
+    "persistence": 0.34818708917588725
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 5
+  },
+  {
+   "pathogen": "marburg",
+   "region": "Africa",
+   "episode_start": "2005-03-23",
+   "as_of": "2005-05-27",
+   "target": "2005-06-07",
+   "obs": 423,
+   "z": -0.5615882376977946,
+   "t": 2.45,
+   "err": {
+    "persistence": 1.1220394215632497,
+    "ols_120d": 0.4345826718622172,
+    "damped_half": 1.127683703435244,
+    "mean_last3": 0.5452485209989386
+   },
+   "wis": {
+    "ols_120d": 0.2533392684719368,
+    "persistence": 0.48658894837035316
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 6
+  },
+  {
+   "pathogen": "marburg",
+   "region": "Africa",
+   "episode_start": "2024-09-30",
+   "as_of": "2024-10-25",
+   "target": "2024-11-01",
+   "obs": 66,
+   "z": 2.5225036037847794,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.0,
+    "ols_120d": 0.6069063968346294,
+    "damped_half": 0.3115983744003119,
+    "mean_last3": 1.1825324730880664
+   },
+   "wis": {
+    "ols_120d": 0.3379991631917839,
+    "persistence": 0.8751427084878485
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 1
+  },
+  {
+   "pathogen": "marburg",
+   "region": "Africa",
+   "episode_start": "2024-09-30",
+   "as_of": "2024-11-01",
+   "target": "2024-11-13",
+   "obs": 66,
+   "z": -0.681104509123049,
+   "t": 4.3,
+   "err": {
+    "persistence": 1.4880770554298328,
+    "ols_120d": 0.6302929585559083,
+    "damped_half": 1.131420997948339,
+    "mean_last3": 1.717651497074333
+   },
+   "wis": {
+    "ols_120d": 0.3565538064447239,
+    "persistence": 0.7488105478631423
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "flat",
+   "dir_realised": null,
+   "df": 2
+  },
+  {
+   "pathogen": "marburg",
+   "region": "Africa",
+   "episode_start": "2024-09-30",
+   "as_of": "2024-11-13",
+   "target": "2024-12-20",
+   "obs": 66,
+   "z": 1.7325835107089862,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.9328200338253656,
+    "ols_120d": 0.10038333253655689,
+    "damped_half": 0.3100550907774516,
+    "mean_last3": 2.14727633544616
+   },
+   "wis": {
+    "ols_120d": 0.06855280217446875,
+    "persistence": 0.49956639996758734
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 3
+  },
+  {
+   "pathogen": "marburg",
+   "region": "Africa",
+   "episode_start": "2024-09-30",
+   "as_of": "2024-12-20",
+   "target": "2025-02-14",
+   "obs": 90,
+   "z": 6.945646390329579,
+   "t": 2.78,
+   "err": {
+    "persistence": 2.6554064676167877,
+    "ols_120d": 3.2117818370312796,
+    "damped_half": 3.1329501761437615,
+    "mean_last3": 1.2223590177925425
+   },
+   "wis": {
+    "ols_120d": 3.151140882843644,
+    "persistence": 1.3986871787465547
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 4
+  },
+  {
+   "pathogen": "marburg",
+   "region": "Africa",
+   "episode_start": "2024-09-30",
+   "as_of": "2025-02-14",
+   "target": "2025-03-13",
+   "obs": 108,
+   "z": 0.4641579196257215,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.4130123137435473,
+    "ols_120d": 1.2652636677076003,
+    "damped_half": 0.3462120500569621,
+    "mean_last3": 1.2666390248071544
+   },
+   "wis": {
+    "ols_120d": 0.8182236694318957,
+    "persistence": 0.5904365364323894
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 3
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "1999-10-27",
+   "as_of": "2000-01-27",
+   "target": "2000-03-08",
+   "obs": 12481,
+   "z": -2.04978083160281,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.06724570410532316,
+    "ols_120d": 2.401973777480073,
+    "damped_half": 1.0833375829702465,
+    "mean_last3": 0.8680388531634105
+   },
+   "wis": {
+    "ols_120d": 1.8095834760694829,
+    "persistence": 1.7859484589269943
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "1999-10-27",
+   "as_of": "2000-03-08",
+   "target": "2000-03-16",
+   "obs": 15173,
+   "z": 0.4100485434773046,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.9194702261514998,
+    "ols_120d": 0.35427075853370216,
+    "damped_half": 0.7311792619840753,
+    "mean_last3": 1.2226801462179555
+   },
+   "wis": {
+    "ols_120d": 1.1165351775939263,
+    "persistence": 1.174270906563647
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "flat",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2000-10-13",
+   "as_of": "2000-11-03",
+   "target": "2000-11-10",
+   "obs": 4583,
+   "z": 0.31066521298316147,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.3926444196791028,
+    "ols_120d": 0.14126886439347341,
+    "damped_half": 0.17646199152559383,
+    "mean_last3": 0.8007345143798803
+   },
+   "wis": {
+    "ols_120d": 0.5929495919077843,
+    "persistence": 0.7223127964297859
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 1
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2000-10-13",
+   "as_of": "2000-11-10",
+   "target": "2000-11-20",
+   "obs": 5285,
+   "z": 3.170432782995623,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.4502448326752999,
+    "ols_120d": 0.9658998687724587,
+    "damped_half": 0.6869668515908733,
+    "mean_last3": 0.12249335995656718
+   },
+   "wis": {
+    "ols_120d": 0.44832992273018696,
+    "persistence": 0.27577918597626605
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 2
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2000-11-22",
+   "as_of": "2000-12-19",
+   "target": "2000-12-29",
+   "obs": 11183,
+   "z": 0.8725238287603811,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.912599086791329,
+    "ols_120d": 2.6237018658872424,
+    "damped_half": 1.5337518861380186,
+    "mean_last3": 0.3659287949511931
+   },
+   "wis": {
+    "ols_120d": 2.8822021912530635,
+    "persistence": 2.123571852201502
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 1
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2000-11-22",
+   "as_of": "2000-12-29",
+   "target": "2001-01-09",
+   "obs": 15983,
+   "z": 0.5561741020930836,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.3593863857918098,
+    "ols_120d": 1.2678364010460088,
+    "damped_half": 0.48968976344366766,
+    "mean_last3": 0.9591543518412466
+   },
+   "wis": {
+    "ols_120d": 1.138448912413519,
+    "persistence": 0.7737136158676147
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 2
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2000-11-22",
+   "as_of": "2001-01-09",
+   "target": "2001-01-16",
+   "obs": 19499,
+   "z": 0.3492279464654681,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.14065023194612714,
+    "ols_120d": 0.6166249659627345,
+    "damped_half": 0.13845955028650536,
+    "mean_last3": 0.5569294677058316
+   },
+   "wis": {
+    "ols_120d": 0.6525362822811148,
+    "persistence": 0.4880496893788622
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 3
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2000-11-22",
+   "as_of": "2001-01-16",
+   "target": "2001-01-26",
+   "obs": 27431,
+   "z": 0.46730631587105464,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.45683328049910443,
+    "ols_120d": 0.679957461614956,
+    "damped_half": 0.41848354195210113,
+    "mean_last3": 0.649088799628796
+   },
+   "wis": {
+    "ols_120d": 0.5047235167461511,
+    "persistence": 0.4318569307623963
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 4
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2000-11-22",
+   "as_of": "2001-01-26",
+   "target": "2001-02-05",
+   "obs": 37204,
+   "z": 0.3301201648587711,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.2086945245280969,
+    "ols_120d": 0.42810519842082684,
+    "damped_half": 0.12835482586784508,
+    "mean_last3": 0.526389957932329
+   },
+   "wis": {
+    "ols_120d": 0.39707840303342795,
+    "persistence": 0.34300300788432786
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 5
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2000-11-22",
+   "as_of": "2001-02-05",
+   "target": "2001-02-16",
+   "obs": 48647,
+   "z": 0.09466613493821575,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.062438897693105844,
+    "ols_120d": 0.110667026579371,
+    "damped_half": 0.04054697828505027,
+    "mean_last3": 0.3170563353173552
+   },
+   "wis": {
+    "ols_120d": 0.3045198628765808,
+    "persistence": 0.28604530538644796
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 6
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2000-11-22",
+   "as_of": "2001-02-16",
+   "target": "2001-02-23",
+   "obs": 56092,
+   "z": -0.08779278268343334,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.022146592661307807,
+    "ols_120d": 0.09226293984835898,
+    "damped_half": 0.06948539212343086,
+    "mean_last3": 0.1267672146387362
+   },
+   "wis": {
+    "ols_120d": 0.26319251285656514,
+    "persistence": 0.2529105227185774
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 7
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2000-11-22",
+   "as_of": "2001-02-23",
+   "target": "2001-03-05",
+   "obs": 62607,
+   "z": -0.7498353040109212,
+   "t": 2.31,
+   "err": {
+    "persistence": 0.4900509377491531,
+    "ols_120d": 0.7198210862207297,
+    "damped_half": 0.5744475161763418,
+    "mean_last3": 0.4551104824484966
+   },
+   "wis": {
+    "ols_120d": 0.3263823975030629,
+    "persistence": 0.30050456827638905
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 8
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2000-11-22",
+   "as_of": "2001-03-05",
+   "target": "2001-03-16",
+   "obs": 69761,
+   "z": -0.7286808314776206,
+   "t": 2.26,
+   "err": {
+    "persistence": 0.001745505766974631,
+    "ols_120d": 0.6753450787216657,
+    "damped_half": 0.08883474233092592,
+    "mean_last3": 0.34511290267874095
+   },
+   "wis": {
+    "ols_120d": 0.30763337857918843,
+    "persistence": 0.2170668863492518
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 9
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2000-11-22",
+   "as_of": "2001-03-16",
+   "target": "2001-03-28",
+   "obs": 78140,
+   "z": -0.6316986398708692,
+   "t": 2.23,
+   "err": {
+    "persistence": 0.07103677143076581,
+    "ols_120d": 0.5674810288353545,
+    "damped_half": 0.009094471493240164,
+    "mean_last3": 0.12151409467275975
+   },
+   "wis": {
+    "ols_120d": 0.28302161108002966,
+    "persistence": 0.21413551820300497
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "flat",
+   "dir_realised": "declining",
+   "df": 10
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2000-11-22",
+   "as_of": "2001-03-28",
+   "target": "2001-04-17",
+   "obs": 86107,
+   "z": -2.1557322389469884,
+   "t": 2.26,
+   "err": {
+    "persistence": 0.561192284141546,
+    "ols_120d": 1.2722006682513065,
+    "damped_half": 0.6723925567004709,
+    "mean_last3": 0.5149654546580944
+   },
+   "wis": {
+    "ols_120d": 0.6628677723717481,
+    "persistence": 0.24267765205879735
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "flat",
+   "dir_realised": null,
+   "df": 9
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2001-07-26",
+   "as_of": "2001-08-22",
+   "target": "2001-09-05",
+   "obs": 3557,
+   "z": -0.48779363516901125,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.09631068013790856,
+    "ols_120d": 0.35850226820932996,
+    "damped_half": 0.043307191017611935,
+    "mean_last3": 0.10863424243397812
+   },
+   "wis": {
+    "ols_120d": 0.9701721510799656,
+    "persistence": 0.7073012638458019
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2001-11-27",
+   "as_of": "2002-03-15",
+   "target": "2002-03-26",
+   "obs": 22023,
+   "z": 1.3494482852177418,
+   "t": 12.71,
+   "err": {
+    "persistence": 2.182549666369331,
+    "ols_120d": 2.789329265158125,
+    "damped_half": 2.1989264242467,
+    "mean_last3": 2.324362301121866
+   },
+   "wis": {
+    "ols_120d": 2.449869657247717,
+    "persistence": 2.1998460305971705
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2002-07-24",
+   "as_of": "2002-09-06",
+   "target": "2002-09-13",
+   "obs": 773,
+   "z": -0.17679619254794363,
+   "t": 12.71,
+   "err": {
+    "persistence": 2.0288405283860467,
+    "ols_120d": 0.6592817158096027,
+    "damped_half": 1.9599260799912717,
+    "mean_last3": 1.695776548564452
+   },
+   "wis": {
+    "ols_120d": 2.9622428280784305,
+    "persistence": 2.8315331566303397
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 1
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2002-07-24",
+   "as_of": "2002-09-13",
+   "target": "2002-09-16",
+   "obs": 2636,
+   "z": 2.1900481952671416,
+   "t": 4.3,
+   "err": {
+    "persistence": 5.3655162801275385,
+    "ols_120d": 5.2498401281482625,
+    "damped_half": 5.437098074928856,
+    "mean_last3": 4.3114137123251455
+   },
+   "wis": {
+    "ols_120d": 1.99352681966851,
+    "persistence": 1.9621478279676425
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 2
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2003-08-01",
+   "as_of": "2003-09-02",
+   "target": "2003-09-30",
+   "obs": 18038,
+   "z": -1.1062058651752817,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.3037265812148231,
+    "ols_120d": 3.2795382330653844,
+    "damped_half": 1.1609694480042627,
+    "mean_last3": 0.41094920652423994
+   },
+   "wis": {
+    "ols_120d": 3.6838077521321,
+    "persistence": 2.568964359501936
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2003-11-20",
+   "as_of": "2003-12-17",
+   "target": "2004-01-28",
+   "obs": 3699,
+   "z": 4.678512967023765,
+   "t": 12.71,
+   "err": {
+    "persistence": 2.435603442821316,
+    "ols_120d": 6.42814839991968,
+    "damped_half": 4.608732452757392,
+    "mean_last3": 0.22632534927030612
+   },
+   "wis": {
+    "ols_120d": 2.08038980738285,
+    "persistence": 1.9761539133762103
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2003-11-20",
+   "as_of": "2004-01-28",
+   "target": "2004-02-18",
+   "obs": 9391,
+   "z": 0.7425199791959723,
+   "t": 4.3,
+   "err": {
+    "persistence": 1.5221118709802983,
+    "ols_120d": 2.363815261429437,
+    "damped_half": 1.5981195686135017,
+    "mean_last3": 1.9554339335914293
+   },
+   "wis": {
+    "ols_120d": 1.573793497077336,
+    "persistence": 1.0473434570919722
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 2
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2003-11-20",
+   "as_of": "2004-02-18",
+   "target": "2004-03-23",
+   "obs": 15237,
+   "z": -0.22709227407498628,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.4550795634697433,
+    "ols_120d": 0.52562065019705,
+    "damped_half": 0.7728646087254756,
+    "mean_last3": 0.43058582054707983
+   },
+   "wis": {
+    "ols_120d": 0.8156799867456173,
+    "persistence": 0.6593233700065078
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 3
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2006-02-24",
+   "as_of": "2006-05-10",
+   "target": "2006-05-18",
+   "obs": 35775,
+   "z": -0.7643736165519981,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.37700264848522735,
+    "ols_120d": 0.17084865763942858,
+    "damped_half": 0.09049003316865978,
+    "mean_last3": 0.8439999099230713
+   },
+   "wis": {
+    "ols_120d": 0.31076910472583774,
+    "persistence": 0.753059515263219
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 1
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2006-02-24",
+   "as_of": "2006-05-18",
+   "target": "2006-05-25",
+   "obs": 38897,
+   "z": -3.9516042561311493,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.3694136657240925,
+    "ols_120d": 0.546787166039131,
+    "damped_half": 0.4369411328269752,
+    "mean_last3": 0.03375900754664585
+   },
+   "wis": {
+    "ols_120d": 0.2808870167707603,
+    "persistence": 0.26838381286573637
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 2
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2006-02-24",
+   "as_of": "2006-05-25",
+   "target": "2006-06-06",
+   "obs": 41475,
+   "z": -3.7113164680770865,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.7302554245120367,
+    "ols_120d": 1.1425805234419775,
+    "damped_half": 0.7964560119203155,
+    "mean_last3": 0.8669392846401545
+   },
+   "wis": {
+    "ols_120d": 0.6823964187518917,
+    "persistence": 0.316678687065379
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 3
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2006-02-24",
+   "as_of": "2006-06-06",
+   "target": "2006-06-09",
+   "obs": 43076,
+   "z": 0.26668074172025674,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.9089829173416071,
+    "ols_120d": 0.15958455538905092,
+    "damped_half": 0.8808813708578027,
+    "mean_last3": 0.20335902859388444
+   },
+   "wis": {
+    "ols_120d": 0.1904712921224471,
+    "persistence": 0.39315356983414446
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 4
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2006-02-24",
+   "as_of": "2006-06-09",
+   "target": "2006-06-21",
+   "obs": 46758,
+   "z": -0.967472420619546,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.5533512978857686,
+    "ols_120d": 0.5075090265117037,
+    "damped_half": 0.5841851710202643,
+    "mean_last3": 0.26050368213309305
+   },
+   "wis": {
+    "ols_120d": 0.22086079606668493,
+    "persistence": 0.24106044853072792
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 5
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2008-09-24",
+   "as_of": "2009-03-23",
+   "target": "2009-06-09",
+   "obs": 98424,
+   "z": -1.1457121140318975,
+   "t": 12.71,
+   "err": {
+    "persistence": 1.3870104815764144,
+    "ols_120d": 1.2624783736664114,
+    "damped_half": 1.217309906169005,
+    "mean_last3": 1.9363241874863935
+   },
+   "wis": {
+    "ols_120d": 1.5553261879798808,
+    "persistence": 1.1285269394992121
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2012-07-23",
+   "as_of": "2012-09-08",
+   "target": "2012-09-18",
+   "obs": 18508,
+   "z": -1.480390932045557,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.22697262076160651,
+    "ols_120d": 0.08739266763312248,
+    "damped_half": 0.16746810563742276,
+    "mean_last3": 0.3676323058875308
+   },
+   "wis": {
+    "ols_120d": 0.08812400820726053,
+    "persistence": 0.2884470610860444
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "flat",
+   "dir_realised": "declining",
+   "df": 1
+  },
+  {
+   "pathogen": "cholera",
+   "region": "Africa",
+   "episode_start": "2012-07-23",
+   "as_of": "2012-09-18",
+   "target": "2012-10-08",
+   "obs": 20736,
+   "z": -6.300271321437722,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.6563640503891266,
+    "ols_120d": 0.4749587757480418,
+    "damped_half": 0.5481726531248432,
+    "mean_last3": 0.8337222532280615
+   },
+   "wis": {
+    "ols_120d": 0.32258483029100954,
+    "persistence": 0.3029430662657139
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2006-05-29",
+   "as_of": "2006-06-20",
+   "target": "2006-07-04",
+   "obs": 52,
+   "z": 0.5718860395906015,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.6418538861723949,
+    "ols_120d": 0.5554081970244803,
+    "damped_half": 0.026899366170883066,
+    "mean_last3": 2.7229996278995037
+   },
+   "wis": {
+    "ols_120d": 2.0171136741189453,
+    "persistence": 2.028547733719343
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2006-05-29",
+   "as_of": "2006-07-04",
+   "target": "2006-07-14",
+   "obs": 53,
+   "z": 1.101467438239735,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.15415067982725839,
+    "ols_120d": 0.6293652914156632,
+    "damped_half": 0.4460900322459685,
+    "mean_last3": 0.1288910130680203
+   },
+   "wis": {
+    "ols_120d": 0.3576920704053768,
+    "persistence": 0.5080952877162138
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2006-05-29",
+   "as_of": "2006-07-14",
+   "target": "2006-07-20",
+   "obs": 54,
+   "z": 0.996378355024252,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.22314355131420965,
+    "ols_120d": 0.5802794939913949,
+    "damped_half": 0.3444490719209091,
+    "mean_last3": 0.13762137787604778
+   },
+   "wis": {
+    "ols_120d": 0.24139399983031,
+    "persistence": 0.31911036910270757
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 3
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2006-05-29",
+   "as_of": "2006-07-20",
+   "target": "2006-08-09",
+   "obs": 56,
+   "z": 0.5885557291873756,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.3677247801253174,
+    "ols_120d": 0.6384985125668796,
+    "damped_half": 0.09399979503541545,
+    "mean_last3": 0.08126296407876565
+   },
+   "wis": {
+    "ols_120d": 0.33678096093708226,
+    "persistence": 0.4144143502486397
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 4
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2006-05-29",
+   "as_of": "2006-08-09",
+   "target": "2006-08-14",
+   "obs": 57,
+   "z": 0.9808693537517001,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.28768207245178085,
+    "ols_120d": 0.5436828338348918,
+    "damped_half": 0.3689090412412831,
+    "mean_last3": 0.21622310846963583
+   },
+   "wis": {
+    "ols_120d": 0.2086946677515728,
+    "persistence": 0.2115857581942522
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 5
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2006-05-29",
+   "as_of": "2006-08-14",
+   "target": "2006-08-17",
+   "obs": 58,
+   "z": 0.9452473632364397,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.22314355131420965,
+    "ols_120d": 0.5076587793778633,
+    "damped_half": 0.2425528981814103,
+    "mean_last3": 0.3101549283038394
+   },
+   "wis": {
+    "ols_120d": 0.1941821304297147,
+    "persistence": 0.1948809439376137
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 6
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2006-05-29",
+   "as_of": "2006-08-17",
+   "target": "2006-08-23",
+   "obs": 60,
+   "z": 0.6908161101981555,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.0,
+    "ols_120d": 0.590050758495353,
+    "damped_half": 0.02399343244732388,
+    "mean_last3": 0.2803019651541584
+   },
+   "wis": {
+    "ols_120d": 0.2451626892986469,
+    "persistence": 0.22925766954372467
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 7
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2006-05-29",
+   "as_of": "2006-08-23",
+   "target": "2006-09-25",
+   "obs": 67,
+   "z": 0.3306360409135101,
+   "t": 2.31,
+   "err": {
+    "persistence": 0.4054651081081646,
+    "ols_120d": 0.4493698743822394,
+    "damped_half": 0.3123225760566446,
+    "mean_last3": 0.2751032902449211
+   },
+   "wis": {
+    "ols_120d": 0.34514309525461906,
+    "persistence": 0.35208826572825797
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": null,
+   "df": 8
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2006-09-27",
+   "as_of": "2006-11-13",
+   "target": "2006-11-29",
+   "obs": 74,
+   "z": -0.08061082863662779,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.7621400520468966,
+    "ols_120d": 0.4269070521412203,
+    "damped_half": 0.5575254833303706,
+    "mean_last3": 1.3024746884156453
+   },
+   "wis": {
+    "ols_120d": 0.5023777378132531,
+    "persistence": 0.6665361640540002
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2006-09-27",
+   "as_of": "2006-11-29",
+   "target": "2007-01-12",
+   "obs": 77,
+   "z": 4.087889116531692,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.5212969236332861,
+    "ols_120d": 1.0347985625242293,
+    "damped_half": 0.8233567671347581,
+    "mean_last3": 0.3870580267311581
+   },
+   "wis": {
+    "ols_120d": 0.5528336177163051,
+    "persistence": 0.27693487908875963
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2006-09-27",
+   "as_of": "2007-01-12",
+   "target": "2007-01-15",
+   "obs": 79,
+   "z": 3.3259021600456884,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.9125100090342491,
+    "ols_120d": 1.0265220035786686,
+    "damped_half": 0.9465075076971459,
+    "mean_last3": 0.9408734343793203
+   },
+   "wis": {
+    "ols_120d": 0.6454517390206507,
+    "persistence": 0.4798499651955221
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 3
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2006-09-27",
+   "as_of": "2007-01-15",
+   "target": "2007-01-22",
+   "obs": 80,
+   "z": -0.10273752461730953,
+   "t": 2.78,
+   "err": {
+    "persistence": 1.0414538748281612,
+    "ols_120d": 0.08289836257340355,
+    "damped_half": 1.049797715430068,
+    "mean_last3": 0.3320206039745405
+   },
+   "wis": {
+    "ols_120d": 0.24163864097031632,
+    "persistence": 0.472732845009378
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 4
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2006-09-27",
+   "as_of": "2007-01-22",
+   "target": "2007-01-29",
+   "obs": 81,
+   "z": -0.09176701334874197,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.0,
+    "ols_120d": 0.06187827936590973,
+    "damped_half": 0.005832160244463758,
+    "mean_last3": 0.42133182928310553
+   },
+   "wis": {
+    "ols_120d": 0.1864685343597658,
+    "persistence": 0.16939319912869275
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 5
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-04-10",
+   "as_of": "2007-05-31",
+   "target": "2007-06-06",
+   "obs": 99,
+   "z": -0.4110308866356963,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.07410797215372189,
+    "ols_120d": 1.3820184708711425,
+    "damped_half": 0.0313972570999167,
+    "mean_last3": 2.408302687748685
+   },
+   "wis": {
+    "ols_120d": 3.4307304959769738,
+    "persistence": 2.5939914239910644
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-04-10",
+   "as_of": "2007-06-06",
+   "target": "2007-06-15",
+   "obs": 100,
+   "z": -0.3685412608083974,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.22314355131420982,
+    "ols_120d": 0.8199547761725793,
+    "damped_half": 0.20204236378385265,
+    "mean_last3": 2.793572374540372
+   },
+   "wis": {
+    "ols_120d": 0.9947306112982359,
+    "persistence": 0.7933264258452583
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-04-10",
+   "as_of": "2007-06-15",
+   "target": "2007-06-25",
+   "obs": 101,
+   "z": -0.17421311901240136,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.054067221270275745,
+    "ols_120d": 0.28039555348005807,
+    "damped_half": 0.016403985815999778,
+    "mean_last3": 0.18320300242176024
+   },
+   "wis": {
+    "ols_120d": 0.5496199780643863,
+    "persistence": 0.4796561737654184
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 3
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-04-10",
+   "as_of": "2007-06-25",
+   "target": "2007-07-11",
+   "obs": 102,
+   "z": -0.10942000976318296,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.26236426446749117,
+    "ols_120d": 0.14781348317390153,
+    "damped_half": 0.12615004964165943,
+    "mean_last3": 0.4103912264442201
+   },
+   "wis": {
+    "ols_120d": 0.4014955541821576,
+    "persistence": 0.4428989431115097
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "flat",
+   "dir_realised": null,
+   "df": 4
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-04-10",
+   "as_of": "2007-07-11",
+   "target": "2007-08-16",
+   "obs": 104,
+   "z": 0.2988483475394148,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.08004270767353638,
+    "ols_120d": 0.4296955959838834,
+    "damped_half": 0.23962609914242627,
+    "mean_last3": 0.35611923400500944
+   },
+   "wis": {
+    "ols_120d": 0.37859553281858194,
+    "persistence": 0.3890129108140505
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 5
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-04-10",
+   "as_of": "2007-08-16",
+   "target": "2007-08-23",
+   "obs": 105,
+   "z": 1.2863657156974266,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.3646431135879093,
+    "ols_120d": 0.6403553220459949,
+    "damped_half": 0.48765854845003864,
+    "mean_last3": 0.28183500240059445
+   },
+   "wis": {
+    "ols_120d": 0.2730018867740597,
+    "persistence": 0.20793201196600292
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "flat",
+   "dir_realised": null,
+   "df": 5
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2007-10-08",
+   "target": "2007-10-12",
+   "obs": 109,
+   "z": 0.5806639381651884,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.18232155679395456,
+    "ols_120d": 0.593376082190764,
+    "damped_half": 0.3092752888229587,
+    "mean_last3": 1.9980616609274504
+   },
+   "wis": {
+    "ols_120d": 2.3306729141603313,
+    "persistence": 2.500213759195332
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2007-10-12",
+   "target": "2007-10-17",
+   "obs": 109,
+   "z": 0.19296469855711534,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.8109302162163288,
+    "ols_120d": 0.2540237200445389,
+    "damped_half": 0.6959674923097688,
+    "mean_last3": 0.5710936757801096
+   },
+   "wis": {
+    "ols_120d": 0.5229083169814441,
+    "persistence": 0.8398627656870131
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2007-10-17",
+   "target": "2007-10-25",
+   "obs": 110,
+   "z": 0.4877852992352586,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.10536051565782623,
+    "ols_120d": 0.40866460804762433,
+    "damped_half": 0.22317415519429962,
+    "mean_last3": 0.1730191641316412
+   },
+   "wis": {
+    "ols_120d": 0.3192914864205033,
+    "persistence": 0.4451635426201939
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 3
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2007-10-25",
+   "target": "2007-10-31",
+   "obs": 111,
+   "z": 0.7321255214513143,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.13353139262452252,
+    "ols_120d": 0.4875455508786863,
+    "damped_half": 0.23698548147192167,
+    "mean_last3": 0.02531780798428973
+   },
+   "wis": {
+    "ols_120d": 0.22990161812868207,
+    "persistence": 0.3459838511850436
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 4
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2007-10-31",
+   "target": "2007-11-05",
+   "obs": 112,
+   "z": 0.7621231412817607,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.08701137698962969,
+    "ols_120d": 0.4767193690431971,
+    "damped_half": 0.15672500336788375,
+    "mean_last3": 0.1906898064644712
+   },
+   "wis": {
+    "ols_120d": 0.200602376829934,
+    "persistence": 0.29538337856205304
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 5
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2007-11-05",
+   "target": "2007-11-12",
+   "obs": 113,
+   "z": 0.4950850703031187,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.18232155679395468,
+    "ols_120d": 0.34449150762731534,
+    "damped_half": 0.10502661628366672,
+    "mean_last3": 0.07102783657732092
+   },
+   "wis": {
+    "ols_120d": 0.2013453440992639,
+    "persistence": 0.31885336338848946
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 6
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2007-11-12",
+   "target": "2007-12-13",
+   "obs": 115,
+   "z": 0.29794890426790416,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.5930637220029626,
+    "ols_120d": 0.32512449421738887,
+    "damped_half": 0.3040953926785286,
+    "mean_last3": 0.7363789676091588
+   },
+   "wis": {
+    "ols_120d": 0.2733013151621713,
+    "persistence": 0.43593659858410794
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 7
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2007-12-13",
+   "target": "2007-12-18",
+   "obs": 115,
+   "z": 0.7976836234500858,
+   "t": 2.31,
+   "err": {
+    "persistence": 0.27958486221916157,
+    "ols_120d": 0.1192171154283319,
+    "damped_half": 0.2122273965056856,
+    "mean_last3": 0.5181718459679693
+   },
+   "wis": {
+    "ols_120d": 0.09881322334372498,
+    "persistence": 0.203210279804737
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 8
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2007-12-18",
+   "target": "2007-12-26",
+   "obs": 116,
+   "z": 0.7476562624654978,
+   "t": 2.26,
+   "err": {
+    "persistence": 0.10536051565782623,
+    "ols_120d": 0.42334618361653154,
+    "damped_half": 0.14175662329567995,
+    "mean_last3": 0.09449637892564966
+   },
+   "wis": {
+    "ols_120d": 0.16268627843349978,
+    "persistence": 0.20520013911789897
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 9
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2007-12-26",
+   "target": "2008-01-11",
+   "obs": 117,
+   "z": 0.21391994115982935,
+   "t": 2.23,
+   "err": {
+    "persistence": 0.4054651081081645,
+    "ols_120d": 0.148178337031466,
+    "damped_half": 0.32594684183060896,
+    "mean_last3": 0.2406242778310851
+   },
+   "wis": {
+    "ols_120d": 0.16906214415668158,
+    "persistence": 0.3022147959185916
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 10
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2008-01-11",
+   "target": "2008-01-15",
+   "obs": 118,
+   "z": 3.0040436917249624,
+   "t": 2.26,
+   "err": {
+    "persistence": 0.4700036292457355,
+    "ols_120d": 0.4444942398823126,
+    "damped_half": 0.47904532427993884,
+    "mean_last3": 0.36865113498544805
+   },
+   "wis": {
+    "ols_120d": 0.30728003678260213,
+    "persistence": 0.3051678233639305
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 9
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2008-01-15",
+   "target": "2008-01-18",
+   "obs": 118,
+   "z": 0.843582109260676,
+   "t": 2.23,
+   "err": {
+    "persistence": 0.5596157879354227,
+    "ols_120d": 0.27544380757642223,
+    "damped_half": 0.5567785495168096,
+    "mean_last3": 0.3629054936893685
+   },
+   "wis": {
+    "ols_120d": 0.18836606089704083,
+    "persistence": 0.3706033184853312
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 10
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2008-01-18",
+   "target": "2008-01-24",
+   "obs": 120,
+   "z": 1.9965033141267274,
+   "t": 2.2,
+   "err": {
+    "persistence": 0.4054651081081645,
+    "ols_120d": 0.5630874192847292,
+    "damped_half": 0.40801463866170695,
+    "mean_last3": 0.42651851730599677
+   },
+   "wis": {
+    "ols_120d": 0.28989991625486916,
+    "persistence": 0.16750447212246852
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 11
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2008-01-24",
+   "target": "2008-02-01",
+   "obs": 124,
+   "z": 2.0899083405771783,
+   "t": 2.18,
+   "err": {
+    "persistence": 0.3101549283038394,
+    "ols_120d": 0.8197875596471442,
+    "damped_half": 0.30857898806530093,
+    "mean_last3": 0.5108256237659905
+   },
+   "wis": {
+    "ols_120d": 0.4300866681968906,
+    "persistence": 0.14411166969253683
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 12
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2008-02-01",
+   "target": "2008-02-05",
+   "obs": 126,
+   "z": 1.35921785803012,
+   "t": 2.18,
+   "err": {
+    "persistence": 0.0,
+    "ols_120d": 0.5024768075246101,
+    "damped_half": 0.008667145403485232,
+    "mean_last3": 0.2513144282809062
+   },
+   "wis": {
+    "ols_120d": 0.20862688131263551,
+    "persistence": 0.09162711679335313
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 12
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2008-02-05",
+   "target": "2008-02-12",
+   "obs": 127,
+   "z": -0.8466350773059546,
+   "t": 2.16,
+   "err": {
+    "persistence": 0.8109302162163289,
+    "ols_120d": 0.32606529976630905,
+    "damped_half": 0.8247354129750927,
+    "mean_last3": 0.7205461547480597
+   },
+   "wis": {
+    "ols_120d": 0.14959125885271832,
+    "persistence": 0.4157322271518576
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": "growing",
+   "df": 13
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2008-02-12",
+   "target": "2008-02-21",
+   "obs": 129,
+   "z": -0.20903698644636018,
+   "t": 2.18,
+   "err": {
+    "persistence": 0.27193371548364187,
+    "ols_120d": 0.09647672017867492,
+    "damped_half": 0.25565113541571094,
+    "mean_last3": 0.38946476676172304
+   },
+   "wis": {
+    "ols_120d": 0.11600744144468866,
+    "persistence": 0.12149313480204905
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 12
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2008-02-21",
+   "target": "2008-04-02",
+   "obs": 132,
+   "z": -1.9988454152711599,
+   "t": 2.18,
+   "err": {
+    "persistence": 0.9273405680607401,
+    "ols_120d": 1.211366445188139,
+    "damped_half": 1.0101181302932025,
+    "mean_last3": 1.1649266791058979
+   },
+   "wis": {
+    "ols_120d": 0.6162159833259407,
+    "persistence": 0.4342887443522626
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 12
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2008-04-02",
+   "target": "2008-04-30",
+   "obs": 133,
+   "z": -1.7579753629148296,
+   "t": 2.26,
+   "err": {
+    "persistence": 0.42159449003804783,
+    "ols_120d": 1.3749934277603857,
+    "damped_half": 0.4657358513114852,
+    "mean_last3": 0.9341963132052945
+   },
+   "wis": {
+    "ols_120d": 0.6492420548665877,
+    "persistence": 0.19403114703890484
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 9
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2008-04-30",
+   "target": "2008-06-19",
+   "obs": 135,
+   "z": 1.051820928593869,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.07410797215372189,
+    "ols_120d": 0.5039036018647371,
+    "damped_half": 0.3433247164313742,
+    "mean_last3": 0.7760249416787737
+   },
+   "wis": {
+    "ols_120d": 0.20208738592333544,
+    "persistence": 0.12092165397231867
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 7
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2007-08-31",
+   "as_of": "2008-06-19",
+   "target": "2008-09-10",
+   "obs": 137,
+   "z": 0.194714957213303,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.36464311358790935,
+    "ols_120d": 0.10324000025467417,
+    "damped_half": 0.16738067553285507,
+    "mean_last3": 0.534376540706786
+   },
+   "wis": {
+    "ols_120d": 0.5933958676534666,
+    "persistence": 0.489125753073977
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2010-05-04",
+   "as_of": "2010-08-03",
+   "target": "2010-10-18",
+   "obs": 170,
+   "z": -16.971221563907545,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.8938178760220963,
+    "ols_120d": 2.1848632155602408,
+    "damped_half": 1.5031135449754343,
+    "mean_last3": 0.5155204680701981
+   },
+   "wis": {
+    "ols_120d": 1.368954268603194,
+    "persistence": 0.9107558280549073
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2010-05-04",
+   "as_of": "2010-10-18",
+   "target": "2010-12-09",
+   "obs": 171,
+   "z": 0.6096236737707756,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.16907633004393408,
+    "ols_120d": 0.27943357751171827,
+    "damped_half": 0.1036000698058902,
+    "mean_last3": 0.6729936144989778
+   },
+   "wis": {
+    "ols_120d": 0.6717526505587151,
+    "persistence": 0.6021592982073606
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2011-02-09",
+   "as_of": "2011-03-14",
+   "target": "2011-03-25",
+   "obs": 175,
+   "z": -0.3540915984158455,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.3483066942682159,
+    "ols_120d": 2.3389794455088495,
+    "damped_half": 0.4828107781893808,
+    "mean_last3": 4.083194669589707
+   },
+   "wis": {
+    "ols_120d": 6.0502257178260015,
+    "persistence": 3.572249716725884
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2011-02-09",
+   "as_of": "2011-03-25",
+   "target": "2011-04-01",
+   "obs": 176,
+   "z": 0.030923787750588357,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.20067069546215122,
+    "ols_120d": 0.07638860657138469,
+    "damped_half": 0.29313822580149124,
+    "mean_last3": 3.6349644378704378
+   },
+   "wis": {
+    "ols_120d": 1.108977746191734,
+    "persistence": 0.9384363911815008
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2012-01-20",
+   "as_of": "2012-03-01",
+   "target": "2012-03-12",
+   "obs": 187,
+   "z": -0.39992174783754586,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.10536051565782623,
+    "ols_120d": 1.932527591657517,
+    "damped_half": 0.24800888422051615,
+    "mean_last3": 2.9062108992797864
+   },
+   "wis": {
+    "ols_120d": 4.635103609615648,
+    "persistence": 3.1376582292125894
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Southeast Asia",
+   "episode_start": "2012-01-20",
+   "as_of": "2012-03-12",
+   "target": "2012-03-26",
+   "obs": 188,
+   "z": -0.2351552467970418,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.12783337150988483,
+    "ols_120d": 0.6735539941542653,
+    "damped_half": 0.09902874336606482,
+    "mean_last3": 3.145349437988881
+   },
+   "wis": {
+    "ols_120d": 1.1993293961722067,
+    "persistence": 0.9009999525917892
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 2
+  },
+  {
+   "pathogen": "dengue",
+   "region": "Southeast Asia",
+   "episode_start": "2005-01-31",
+   "as_of": "2005-02-15",
+   "target": "2005-03-01",
+   "obs": 336,
+   "z": 0.42338647381669825,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.15387749310243404,
+    "ols_120d": 0.2669706758813959,
+    "damped_half": 0.26200498856843435,
+    "mean_last3": 0.09696471360333803
+   },
+   "wis": {
+    "ols_120d": 0.7838486238375222,
+    "persistence": 0.48676343621587315
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "East Asia",
+   "episode_start": "2009-01-07",
+   "as_of": "2009-01-27",
+   "target": "2009-02-02",
+   "obs": 38,
+   "z": -0.558911136473591,
+   "t": 12.71,
+   "err": {
+    "persistence": 1.252762968495368,
+    "ols_120d": 0.8707418906003782,
+    "damped_half": 1.4024131257124783,
+    "mean_last3": 0.6151856390902336
+   },
+   "wis": {
+    "ols_120d": 1.790159105597761,
+    "persistence": 1.493380958218808
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 1
+  },
+  {
+   "pathogen": "mers",
+   "region": "East Asia",
+   "episode_start": "2015-06-01",
+   "as_of": "2015-06-16",
+   "target": "2015-06-19",
+   "obs": 166,
+   "z": -0.7104554063781184,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.5260930958967789,
+    "ols_120d": 0.947445711072501,
+    "damped_half": 0.5354196077907969,
+    "mean_last3": 1.0300771878460528
+   },
+   "wis": {
+    "ols_120d": 1.4028085516108304,
+    "persistence": 1.0483150343046992
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 1
+  },
+  {
+   "pathogen": "mers",
+   "region": "East Asia",
+   "episode_start": "2015-06-01",
+   "as_of": "2015-06-19",
+   "target": "2015-06-23",
+   "obs": 175,
+   "z": -0.6551737565620154,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.5306282510621703,
+    "ols_120d": 0.6679268216228089,
+    "damped_half": 0.42937314922121494,
+    "mean_last3": 1.4637696732881813
+   },
+   "wis": {
+    "ols_120d": 0.519251887170219,
+    "persistence": 0.42675549782453714
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 2
+  },
+  {
+   "pathogen": "mers",
+   "region": "East Asia",
+   "episode_start": "2015-06-01",
+   "as_of": "2015-06-23",
+   "target": "2015-06-26",
+   "obs": 181,
+   "z": -0.10823708939660363,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.10178269430994225,
+    "ols_120d": 0.08651998374180558,
+    "damped_half": 0.043444685356089474,
+    "mean_last3": 0.7108467576593462
+   },
+   "wis": {
+    "ols_120d": 0.2589675700861635,
+    "persistence": 0.23876205211475993
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 3
+  },
+  {
+   "pathogen": "mers",
+   "region": "East Asia",
+   "episode_start": "2015-06-01",
+   "as_of": "2015-06-26",
+   "target": "2015-06-30",
+   "obs": 182,
+   "z": -2.323833640495544,
+   "t": 2.78,
+   "err": {
+    "persistence": 1.5040773967762742,
+    "ols_120d": 1.2429703262365632,
+    "damped_half": 1.350138429932949,
+    "mean_last3": 1.791759469228055
+   },
+   "wis": {
+    "ols_120d": 0.6044303671389477,
+    "persistence": 0.7753527432760406
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 4
+  },
+  {
+   "pathogen": "mers",
+   "region": "East Asia",
+   "episode_start": "2015-06-01",
+   "as_of": "2015-06-30",
+   "target": "2015-07-03",
+   "obs": 184,
+   "z": 0.5043244920102363,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.5389965007326871,
+    "ols_120d": 0.3102370976455031,
+    "damped_half": 0.6428104536709851,
+    "mean_last3": 0.6061358035703155
+   },
+   "wis": {
+    "ols_120d": 0.18574116771644208,
+    "persistence": 0.20454078845155982
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 5
+  },
+  {
+   "pathogen": "mers",
+   "region": "East Asia",
+   "episode_start": "2015-06-01",
+   "as_of": "2015-07-03",
+   "target": "2015-07-07",
+   "obs": 186,
+   "z": 0.5447860249459291,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.2006706954621511,
+    "ols_120d": 0.3054018584460607,
+    "damped_half": 0.03084848304780441,
+    "mean_last3": 0.4883527679139319
+   },
+   "wis": {
+    "ols_120d": 0.1670141882774349,
+    "persistence": 0.21390418417662166
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 6
+  },
+  {
+   "pathogen": "mers",
+   "region": "East Asia",
+   "episode_start": "2015-06-01",
+   "as_of": "2015-07-07",
+   "target": "2015-07-10",
+   "obs": 186,
+   "z": -0.3838911417492269,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.9162907318741551,
+    "ols_120d": 0.5271660310655457,
+    "damped_half": 0.7868838620981803,
+    "mean_last3": 0.8823891801984737
+   },
+   "wis": {
+    "ols_120d": 0.31934170353936203,
+    "persistence": 0.5323503311210851
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 7
+  },
+  {
+   "pathogen": "mers",
+   "region": "East Asia",
+   "episode_start": "2015-06-01",
+   "as_of": "2015-07-10",
+   "target": "2015-07-14",
+   "obs": 186,
+   "z": -0.04590049424950419,
+   "t": 2.31,
+   "err": {
+    "persistence": 0.5108256237659907,
+    "ols_120d": 0.4177421912876538,
+    "damped_half": 0.4234981037876882,
+    "mean_last3": 1.0216512475319812
+   },
+   "wis": {
+    "ols_120d": 0.2590019783843006,
+    "persistence": 0.30070209810356735
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 8
+  },
+  {
+   "pathogen": "mers",
+   "region": "East Asia",
+   "episode_start": "2015-06-01",
+   "as_of": "2015-07-14",
+   "target": "2015-07-17",
+   "obs": 186,
+   "z": 0.9963291945268345,
+   "t": 2.26,
+   "err": {
+    "persistence": 0.3184537311185347,
+    "ols_120d": 0.21525014713833898,
+    "damped_half": 0.2595668571054996,
+    "mean_last3": 0.5831462853456169
+   },
+   "wis": {
+    "ols_120d": 0.1369475538154419,
+    "persistence": 0.1931042074432517
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 9
+  },
+  {
+   "pathogen": "mers",
+   "region": "East Asia",
+   "episode_start": "2015-06-01",
+   "as_of": "2015-07-17",
+   "target": "2015-07-21",
+   "obs": 186,
+   "z": 0.9325485182774419,
+   "t": 2.23,
+   "err": {
+    "persistence": 0.5108256237659907,
+    "ols_120d": 0.22638264402525213,
+    "damped_half": 0.4279374401716308,
+    "mean_last3": 0.47692407209030935
+   },
+   "wis": {
+    "ols_120d": 0.14466718797981687,
+    "persistence": 0.30765689215332614
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 10
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2006-10-11",
+   "as_of": "2007-02-06",
+   "target": "2007-02-16",
+   "obs": 21,
+   "z": 1.2674889170339925,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.18232155679395468,
+    "ols_120d": 0.10869015344933597,
+    "damped_half": 0.15740885354101586,
+    "mean_last3": 0.3104744389987547
+   },
+   "wis": {
+    "ols_120d": 0.12035336297377595,
+    "persistence": 0.3201655852204401
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": "growing",
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2006-10-11",
+   "as_of": "2007-02-16",
+   "target": "2007-02-19",
+   "obs": 22,
+   "z": 4.733350665538336,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.4307829160924542,
+    "ols_120d": 0.44313951848246097,
+    "damped_half": 0.4228893478371547,
+    "mean_last3": 0.4985187995537568
+   },
+   "wis": {
+    "ols_120d": 0.16826154894455683,
+    "persistence": 0.20418492763748528
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2006-10-11",
+   "as_of": "2007-02-19",
+   "target": "2007-03-01",
+   "obs": 23,
+   "z": -0.7495508442232073,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.7731898882334817,
+    "ols_120d": 0.3682659918423338,
+    "damped_half": 0.8254444023011095,
+    "mean_last3": 0.287682072451781
+   },
+   "wis": {
+    "ols_120d": 0.28079693470009415,
+    "persistence": 0.36052553446608343
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2006-10-11",
+   "as_of": "2007-03-01",
+   "target": "2007-03-12",
+   "obs": 24,
+   "z": -0.8449746228659358,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.04879016416943216,
+    "ols_120d": 0.6192517549462188,
+    "damped_half": 0.14137301993093865,
+    "mean_last3": 0.3905394578914886
+   },
+   "wis": {
+    "ols_120d": 0.4260999528992856,
+    "persistence": 0.2333907918082855
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2006-10-11",
+   "as_of": "2007-03-12",
+   "target": "2007-03-15",
+   "obs": 25,
+   "z": 0.8581722254125924,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.4519851237430572,
+    "ols_120d": 0.3377799137103735,
+    "damped_half": 0.44540082233912215,
+    "mean_last3": 0.27164966492073206
+   },
+   "wis": {
+    "ols_120d": 0.15458185920487932,
+    "persistence": 0.17931392638592678
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": "flat",
+   "df": 3
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2006-10-11",
+   "as_of": "2007-03-15",
+   "target": "2007-03-20",
+   "obs": 26,
+   "z": -0.2055233485506912,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.2876820724517809,
+    "ols_120d": 0.09319550146594202,
+    "damped_half": 0.3163687320188494,
+    "mean_last3": 0.0652121486470455
+   },
+   "wis": {
+    "ols_120d": 0.14438532580363184,
+    "persistence": 0.20687400597933864
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 4
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2006-10-11",
+   "as_of": "2007-03-20",
+   "target": "2007-03-28",
+   "obs": 29,
+   "z": 0.5064821955148417,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.4307829160924542,
+    "ols_120d": 0.2748983818128554,
+    "damped_half": 0.38902720706675686,
+    "mean_last3": 0.40622297097126625
+   },
+   "wis": {
+    "ols_120d": 0.16897349024741207,
+    "persistence": 0.20407857071639984
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 5
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2006-10-11",
+   "as_of": "2007-03-28",
+   "target": "2007-04-02",
+   "obs": 32,
+   "z": 0.7949384765423707,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.33024168687057687,
+    "ols_120d": 0.3857336549320389,
+    "damped_half": 0.2776434570627795,
+    "mean_last3": 0.46446344887012014
+   },
+   "wis": {
+    "ols_120d": 0.16279738749984832,
+    "persistence": 0.18549114740621692
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 6
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2006-10-11",
+   "as_of": "2007-04-02",
+   "target": "2007-04-11",
+   "obs": 34,
+   "z": -1.2341358798134403,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.7576857016975163,
+    "ols_120d": 0.6213179130050386,
+    "damped_half": 0.8444723704997399,
+    "mean_last3": 0.4110052884837796
+   },
+   "wis": {
+    "ols_120d": 0.27438023695033725,
+    "persistence": 0.33511493696879446
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 7
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2006-10-11",
+   "as_of": "2007-04-11",
+   "target": "2007-06-12",
+   "obs": 36,
+   "z": -3.9768920221215893,
+   "t": 2.31,
+   "err": {
+    "persistence": 1.5945122622174244,
+    "ols_120d": 2.9293260798392993,
+    "damped_half": 1.9830789702405263,
+    "mean_last3": 2.1495346307506624
+   },
+   "wis": {
+    "ols_120d": 2.0652123125581534,
+    "persistence": 0.8230165448375678
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 8
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2006-10-11",
+   "as_of": "2007-06-12",
+   "target": "2007-06-25",
+   "obs": 37,
+   "z": 0.2685200912167384,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.34294475112683037,
+    "ols_120d": 0.1773198596180886,
+    "damped_half": 0.4158201907906332,
+    "mean_last3": 0.8549998188399163
+   },
+   "wis": {
+    "ols_120d": 0.17291448056034833,
+    "persistence": 0.13142043434481718
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 7
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2006-10-11",
+   "as_of": "2007-06-25",
+   "target": "2007-07-25",
+   "obs": 38,
+   "z": -0.15014356276468116,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.5031035776720806,
+    "ols_120d": 0.09798621911707261,
+    "damped_half": 0.3889380692685932,
+    "mean_last3": 0.7687261644592095
+   },
+   "wis": {
+    "ols_120d": 0.17970114294169628,
+    "persistence": 0.24948541620330247
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 6
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2007-12-26",
+   "as_of": "2008-03-05",
+   "target": "2008-03-11",
+   "obs": 47,
+   "z": 0.08263514177263792,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.4054651081081645,
+    "ols_120d": 0.13127825220763312,
+    "damped_half": 0.4054651081081645,
+    "mean_last3": 0.1693408453212335
+   },
+   "wis": {
+    "ols_120d": 2.1781057445761536,
+    "persistence": 2.007188777994347
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2007-12-26",
+   "as_of": "2008-03-11",
+   "target": "2008-04-08",
+   "obs": 48,
+   "z": -0.6146898770228796,
+   "t": 4.3,
+   "err": {
+    "persistence": 1.0414538748281612,
+    "ols_120d": 0.9656014198585731,
+    "damped_half": 1.060096136402401,
+    "mean_last3": 1.0704414117014132
+   },
+   "wis": {
+    "ols_120d": 0.7950558994064869,
+    "persistence": 0.8305694135627248
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2007-12-26",
+   "as_of": "2008-04-08",
+   "target": "2008-04-17",
+   "obs": 50,
+   "z": 0.6039318615306201,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.8198988861990892,
+    "ols_120d": 0.6416934062219415,
+    "damped_half": 0.8389488983545881,
+    "mean_last3": 0.14035735769492252
+   },
+   "wis": {
+    "ols_120d": 0.37026906564248946,
+    "persistence": 0.3696542858413775
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 3
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-02-05",
+   "target": "2009-02-09",
+   "obs": 55,
+   "z": 2.6113973403695434,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.3566749439387323,
+    "ols_120d": 0.2527036550741893,
+    "damped_half": 0.32014549352170174,
+    "mean_last3": 0.43817830551446696
+   },
+   "wis": {
+    "ols_120d": 0.14628092772890017,
+    "persistence": 0.3697480146999898
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-02-09",
+   "target": "2009-03-02",
+   "obs": 56,
+   "z": -4.39826034851938,
+   "t": 4.3,
+   "err": {
+    "persistence": 1.1394342831883648,
+    "ols_120d": 1.4041087464999693,
+    "damped_half": 1.38647074591495,
+    "mean_last3": 0.7014459833746406
+   },
+   "wis": {
+    "ols_120d": 0.7358420468285438,
+    "persistence": 0.5094658488820187
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-03-02",
+   "target": "2009-03-11",
+   "obs": 58,
+   "z": 0.3432361997372945,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.7419373447293774,
+    "ols_120d": 0.25097325759631994,
+    "damped_half": 0.7040790818162876,
+    "mean_last3": 0.3134069636902168
+   },
+   "wis": {
+    "ols_120d": 0.2454553413055897,
+    "persistence": 0.2892976945801961
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 3
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-03-11",
+   "target": "2009-03-23",
+   "obs": 59,
+   "z": -1.0560831708180725,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.6061358035703156,
+    "ols_120d": 0.6289640863896305,
+    "damped_half": 0.6870535829304899,
+    "mean_last3": 0.43157625211185013
+   },
+   "wis": {
+    "ols_120d": 0.292658562061928,
+    "persistence": 0.31084046617612565
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 4
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-03-23",
+   "target": "2009-03-30",
+   "obs": 60,
+   "z": -0.14362320856558558,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.23361485118150516,
+    "ols_120d": 0.06811670960539329,
+    "damped_half": 0.21189027430134716,
+    "mean_last3": 0.09207467894617649
+   },
+   "wis": {
+    "ols_120d": 0.13552860938020095,
+    "persistence": 0.14820777101456425
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 5
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-03-30",
+   "target": "2009-04-08",
+   "obs": 63,
+   "z": 0.8391483468306181,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.5596157879354227,
+    "ols_120d": 0.4597915932977724,
+    "damped_half": 0.5339067167431428,
+    "mean_last3": 0.5339074312252158
+   },
+   "wis": {
+    "ols_120d": 0.18399844854561945,
+    "persistence": 0.22627240543290905
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 6
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-04-08",
+   "target": "2009-04-17",
+   "obs": 64,
+   "z": -1.0156796924635323,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.6931471805599453,
+    "ols_120d": 0.46668091562497327,
+    "damped_half": 0.7438364247689081,
+    "mean_last3": 0.29213642280116126
+   },
+   "wis": {
+    "ols_120d": 0.2134592779782353,
+    "persistence": 0.31653595869501966
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 7
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-04-17",
+   "target": "2009-04-23",
+   "obs": 67,
+   "z": 1.3782095441050641,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.8754687373539,
+    "ols_120d": 0.6692229335261631,
+    "damped_half": 0.8657539118732389,
+    "mean_last3": 0.6094481616832985
+   },
+   "wis": {
+    "ols_120d": 0.2755051271017245,
+    "persistence": 0.35456715138251405
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 7
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-04-23",
+   "target": "2009-05-06",
+   "obs": 68,
+   "z": -1.5743719946002617,
+   "t": 2.31,
+   "err": {
+    "persistence": 1.3217558399823193,
+    "ols_120d": 0.8102632393958257,
+    "damped_half": 1.369291399076848,
+    "mean_last3": 0.9346398705423516
+   },
+   "wis": {
+    "ols_120d": 0.3659339430312138,
+    "persistence": 0.6054999600995515
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 8
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-05-06",
+   "target": "2009-05-15",
+   "obs": 69,
+   "z": -0.6915417555929231,
+   "t": 2.26,
+   "err": {
+    "persistence": 0.16705408466316618,
+    "ols_120d": 0.337942544394065,
+    "damped_half": 0.15282495071030155,
+    "mean_last3": 0.4266075446819738
+   },
+   "wis": {
+    "ols_120d": 0.170963367940348,
+    "persistence": 0.1417701984030406
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 9
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-05-15",
+   "target": "2009-05-22",
+   "obs": 74,
+   "z": 1.6956611078526833,
+   "t": 2.26,
+   "err": {
+    "persistence": 1.2163953243244932,
+    "ols_120d": 1.0234332482141273,
+    "damped_half": 1.2118435346614351,
+    "mean_last3": 0.8341682248630004
+   },
+   "wis": {
+    "ols_120d": 0.4691472508934081,
+    "persistence": 0.5065643335337308
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 9
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-05-22",
+   "target": "2009-05-28",
+   "obs": 76,
+   "z": 0.2655608599221004,
+   "t": 2.23,
+   "err": {
+    "persistence": 0.5663954749208013,
+    "ols_120d": 0.15647891761584976,
+    "damped_half": 0.587682999690019,
+    "mean_last3": 0.06733716983208105
+   },
+   "wis": {
+    "ols_120d": 0.14665450854476378,
+    "persistence": 0.306022489575203
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 10
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-05-28",
+   "target": "2009-06-02",
+   "obs": 78,
+   "z": 0.3488401321048683,
+   "t": 2.23,
+   "err": {
+    "persistence": 0.1177830356563836,
+    "ols_120d": 0.2019105011556248,
+    "damped_half": 0.1026398871802997,
+    "mean_last3": 0.02319461698046843
+   },
+   "wis": {
+    "ols_120d": 0.14927649646070323,
+    "persistence": 0.19185654923591447
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 10
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-06-02",
+   "target": "2009-07-01",
+   "obs": 81,
+   "z": -1.416526302518568,
+   "t": 2.2,
+   "err": {
+    "persistence": 1.147402452837542,
+    "ols_120d": 1.0752978334323535,
+    "damped_half": 1.224243648645112,
+    "mean_last3": 1.3213324699505933
+   },
+   "wis": {
+    "ols_120d": 0.4685865486121915,
+    "persistence": 0.5025106224437202
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 11
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-07-01",
+   "target": "2009-08-11",
+   "obs": 83,
+   "z": -1.7536041966706195,
+   "t": 2.26,
+   "err": {
+    "persistence": 0.5579724021916928,
+    "ols_120d": 1.6293643779293598,
+    "damped_half": 0.6559601814541947,
+    "mean_last3": 1.4219844358909783
+   },
+   "wis": {
+    "ols_120d": 0.769355977109411,
+    "persistence": 0.2888276040956876
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 9
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-08-11",
+   "target": "2009-08-31",
+   "obs": 85,
+   "z": 0.5479166184654969,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.41773520069997894,
+    "ols_120d": 0.45417694145542153,
+    "damped_half": 0.5352314341918787,
+    "mean_last3": 0.4450116423454311
+   },
+   "wis": {
+    "ols_120d": 0.2367284678339585,
+    "persistence": 0.2065739639406318
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 6
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-08-31",
+   "target": "2009-09-24",
+   "obs": 87,
+   "z": 0.5376418026091873,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.1251631429540061,
+    "ols_120d": 0.37639508444182135,
+    "damped_half": 0.0063042974618028325,
+    "mean_last3": 0.005925777626392792
+   },
+   "wis": {
+    "ols_120d": 0.21054763462921167,
+    "persistence": 0.20696240736306426
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 5
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-09-24",
+   "target": "2009-11-20",
+   "obs": 88,
+   "z": -0.7573725385618322,
+   "t": 3.18,
+   "err": {
+    "persistence": 1.056052674249314,
+    "ols_120d": 0.4978857924950514,
+    "damped_half": 0.8785310489325467,
+    "mean_last3": 0.9951319676002025
+   },
+   "wis": {
+    "ols_120d": 0.30143656975286637,
+    "persistence": 0.4703213377434013
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": null,
+   "df": 3
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-11-20",
+   "target": "2009-11-27",
+   "obs": 89,
+   "z": 4.511417077166573,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.5773153650348236,
+    "ols_120d": 0.6412478113986309,
+    "damped_half": 0.6189586646757095,
+    "mean_last3": 0.3087603668665514
+   },
+   "wis": {
+    "ols_120d": 0.2612270413337501,
+    "persistence": 0.5728017773494525
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-11-27",
+   "target": "2009-12-21",
+   "obs": 90,
+   "z": -0.2303202789432669,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.7949298748698875,
+    "ols_120d": 0.20399359932401318,
+    "damped_half": 0.7847749866011756,
+    "mean_last3": 0.3886155098104679
+   },
+   "wis": {
+    "ols_120d": 0.4157201161157316,
+    "persistence": 0.5519418464624082
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2009-12-21",
+   "target": "2010-01-28",
+   "obs": 94,
+   "z": 0.38455133419159593,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.6603573577369544,
+    "ols_120d": 0.4793310187939068,
+    "damped_half": 0.6582252879205618,
+    "mean_last3": 0.33981113788672745
+   },
+   "wis": {
+    "ols_120d": 0.5029013643605059,
+    "persistence": 0.49951409301634103
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2010-01-28",
+   "target": "2010-02-10",
+   "obs": 97,
+   "z": 0.61043172085296,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.5240708505160113,
+    "ols_120d": 0.6745771399421898,
+    "damped_half": 0.5340408318630814,
+    "mean_last3": 0.5728147194607875
+   },
+   "wis": {
+    "ols_120d": 1.2146728635274193,
+    "persistence": 0.806517656440351
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2010-02-10",
+   "target": "2010-02-17",
+   "obs": 99,
+   "z": 0.36026419201925897,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.13720112151348507,
+    "ols_120d": 0.23866347290143042,
+    "damped_half": 0.10022681494025965,
+    "mean_last3": 0.46665043308564236
+   },
+   "wis": {
+    "ols_120d": 0.28939844427254785,
+    "persistence": 0.2728032131507464
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "flat",
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2010-02-17",
+   "target": "2010-03-04",
+   "obs": 104,
+   "z": 0.22062049823758004,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.12675170563914384,
+    "ols_120d": 0.14916814524195887,
+    "damped_half": 0.06012951558298063,
+    "mean_last3": 0.37864467023933956
+   },
+   "wis": {
+    "ols_120d": 0.22575563007698854,
+    "persistence": 0.23456454705824673
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 3
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2010-03-04",
+   "target": "2010-03-12",
+   "obs": 106,
+   "z": -0.5259279785862714,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.2006706954621511,
+    "ols_120d": 0.25630604138720914,
+    "damped_half": 0.2679715336416968,
+    "mean_last3": 0.08500828680892769
+   },
+   "wis": {
+    "ols_120d": 0.17685427745684054,
+    "persistence": 0.18350309637389414
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 4
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2010-03-12",
+   "target": "2010-03-30",
+   "obs": 108,
+   "z": -1.9589290678701665,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.6061358035703155,
+    "ols_120d": 0.9583805383859041,
+    "damped_half": 0.6820156444933481,
+    "mean_last3": 0.7282385003712153
+   },
+   "wis": {
+    "ols_120d": 0.4519837123166407,
+    "persistence": 0.270092198092216
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 5
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2010-03-30",
+   "target": "2010-04-09",
+   "obs": 109,
+   "z": -1.1659302553100455,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.054067221270275745,
+    "ols_120d": 0.5157621903321351,
+    "damped_half": 0.06711603755789242,
+    "mean_last3": 0.5052545787165353
+   },
+   "wis": {
+    "ols_120d": 0.23685317179570706,
+    "persistence": 0.08626335569613862
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 4
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2010-04-09",
+   "target": "2010-07-29",
+   "obs": 110,
+   "z": -2.687507157966848,
+   "t": 2.57,
+   "err": {
+    "persistence": 1.80005827204275,
+    "ols_120d": 2.052239081332214,
+    "damped_half": 1.7105118524824534,
+    "mean_last3": 2.2006138888537494
+   },
+   "wis": {
+    "ols_120d": 1.083963006497515,
+    "persistence": 1.2927972035505386
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": null,
+   "df": 5
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-01-13",
+   "target": "2011-01-20",
+   "obs": 121,
+   "z": -0.36100113131116934,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.06453852113757108,
+    "ols_120d": 0.44489455045455595,
+    "damped_half": 0.015387975840754353,
+    "mean_last3": 0.35319667956240763
+   },
+   "wis": {
+    "ols_120d": 1.4781181064695095,
+    "persistence": 1.0592711699094213
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-01-20",
+   "target": "2011-02-02",
+   "obs": 122,
+   "z": -0.6453822075279139,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.35667494393873234,
+    "ols_120d": 0.6012182692858751,
+    "damped_half": 0.3771310628134551,
+    "mean_last3": 0.8408998859075439
+   },
+   "wis": {
+    "ols_120d": 0.5014226917021357,
+    "persistence": 0.4000382879771322
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-02-02",
+   "target": "2011-02-28",
+   "obs": 125,
+   "z": 0.1844134268217958,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.2876820724517808,
+    "ols_120d": 0.19657794620072222,
+    "damped_half": 0.3768716211902634,
+    "mean_last3": 0.0029806281381379307
+   },
+   "wis": {
+    "ols_120d": 0.3295733548895604,
+    "persistence": 0.28562360818190935
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "growing",
+   "df": 3
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-02-28",
+   "target": "2011-03-07",
+   "obs": 127,
+   "z": 1.0119838129416578,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.5065612249795332,
+    "ols_120d": 0.6143190047167155,
+    "damped_half": 0.5422627136880005,
+    "mean_last3": 0.5208471822270098
+   },
+   "wis": {
+    "ols_120d": 0.23096441115822539,
+    "persistence": 0.21356563733830697
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 4
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-03-07",
+   "target": "2011-03-10",
+   "obs": 129,
+   "z": 1.364689432409669,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.4795730802618864,
+    "ols_120d": 0.6805353989219424,
+    "damped_half": 0.4773095649171475,
+    "mean_last3": 0.707907596143066
+   },
+   "wis": {
+    "ols_120d": 0.27302798346064017,
+    "persistence": 0.19852471576394315
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 5
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-03-10",
+   "target": "2011-03-15",
+   "obs": 130,
+   "z": -0.446023462252684,
+   "t": 2.45,
+   "err": {
+    "persistence": 0.7731898882334817,
+    "ols_120d": 0.24442231307229934,
+    "damped_half": 0.7904343437225164,
+    "mean_last3": 0.32916319036182207
+   },
+   "wis": {
+    "ols_120d": 0.18001032894017546,
+    "persistence": 0.3509202075507268
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 6
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-03-15",
+   "target": "2011-03-29",
+   "obs": 133,
+   "z": -0.3459321043327564,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.05129329438755037,
+    "ols_120d": 0.24732730168324957,
+    "damped_half": 0.019935996833690295,
+    "mean_last3": 0.46652536486941076
+   },
+   "wis": {
+    "ols_120d": 0.2060529445601434,
+    "persistence": 0.18700865958526203
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "flat",
+   "df": 7
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-03-29",
+   "target": "2011-04-06",
+   "obs": 137,
+   "z": 0.6284577855192689,
+   "t": 2.31,
+   "err": {
+    "persistence": 0.6109090823229733,
+    "ols_120d": 0.4074199003281578,
+    "damped_half": 0.5847183766561173,
+    "mean_last3": 0.252948415572561
+   },
+   "wis": {
+    "ols_120d": 0.19523107080438765,
+    "persistence": 0.24249475955053415
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "flat",
+   "dir_realised": "declining",
+   "df": 8
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-04-06",
+   "target": "2011-04-11",
+   "obs": 141,
+   "z": 0.9733011163106075,
+   "t": 2.26,
+   "err": {
+    "persistence": 0.3566749439387322,
+    "ols_120d": 0.575569384699653,
+    "damped_half": 0.3341951101501037,
+    "mean_last3": 0.6836684366054014
+   },
+   "wis": {
+    "ols_120d": 0.23533274074009608,
+    "persistence": 0.20718066732930537
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": "declining",
+   "df": 9
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-04-11",
+   "target": "2011-04-21",
+   "obs": 143,
+   "z": -1.0042542353483002,
+   "t": 2.26,
+   "err": {
+    "persistence": 1.0986122886681098,
+    "ols_120d": 0.6410585536933939,
+    "damped_half": 1.136430946958628,
+    "mean_last3": 0.7010523600670584
+   },
+   "wis": {
+    "ols_120d": 0.28534309909937056,
+    "persistence": 0.5115707218649789
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 9
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-04-21",
+   "target": "2011-06-01",
+   "obs": 144,
+   "z": -3.3125931349299034,
+   "t": 2.23,
+   "err": {
+    "persistence": 1.5260563034950492,
+    "ols_120d": 2.3122288873066545,
+    "damped_half": 1.6217951010956035,
+    "mean_last3": 2.3749057545736716
+   },
+   "wis": {
+    "ols_120d": 1.4920450477825271,
+    "persistence": 0.817534697223825
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 10
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-06-01",
+   "target": "2011-06-16",
+   "obs": 149,
+   "z": 0.9609274904856793,
+   "t": 2.36,
+   "err": {
+    "persistence": 1.4799798451972137,
+    "ols_120d": 1.035592497569126,
+    "damped_half": 1.5314813148710082,
+    "mean_last3": 0.02012140319942124
+   },
+   "wis": {
+    "ols_120d": 0.3943518627272087,
+    "persistence": 0.8058811278549448
+   },
+   "dir_trend": "declining",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 7
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-06-16",
+   "target": "2011-06-22",
+   "obs": 150,
+   "z": 0.2758864928415375,
+   "t": 2.36,
+   "err": {
+    "persistence": 0.4054651081081645,
+    "ols_120d": 0.17099407282306855,
+    "damped_half": 0.366733550361816,
+    "mean_last3": 0.05611903014604214
+   },
+   "wis": {
+    "ols_120d": 0.16276375027452167,
+    "persistence": 0.27307555622049196
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 7
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-06-22",
+   "target": "2011-08-09",
+   "obs": 151,
+   "z": -1.257810569865122,
+   "t": 2.31,
+   "err": {
+    "persistence": 1.5040773967762742,
+    "ols_120d": 1.1041500314824333,
+    "damped_half": 1.3937338004803888,
+    "mean_last3": 1.5465240870235313
+   },
+   "wis": {
+    "ols_120d": 0.4926597352472425,
+    "persistence": 0.662838449173175
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 8
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-08-09",
+   "target": "2011-11-02",
+   "obs": 152,
+   "z": -0.29408861506799405,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.3260009367539175,
+    "ols_120d": 0.47508554293625227,
+    "damped_half": 0.10611256903670374,
+    "mean_last3": 2.0641340046438956
+   },
+   "wis": {
+    "ols_120d": 0.5806054309681381,
+    "persistence": 0.4200218270239086
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 3
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2011-12-21",
+   "target": "2012-01-05",
+   "obs": 157,
+   "z": -5.404452116020725,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.5596157879354228,
+    "ols_120d": 1.0176509560166878,
+    "damped_half": 0.7446433164380247,
+    "mean_last3": 0.2789636214118999
+   },
+   "wis": {
+    "ols_120d": 0.463865793179333,
+    "persistence": 0.7412636850218808
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 1
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2012-01-05",
+   "target": "2012-01-19",
+   "obs": 159,
+   "z": -0.12774001586138967,
+   "t": 4.3,
+   "err": {
+    "persistence": 0.4393666597838458,
+    "ols_120d": 0.09193679671685895,
+    "damped_half": 0.36755629463995987,
+    "mean_last3": 0.11570186945255878
+   },
+   "wis": {
+    "ols_120d": 0.306369879556989,
+    "persistence": 0.25170005996872274
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 2
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2012-01-19",
+   "target": "2012-02-24",
+   "obs": 161,
+   "z": -1.5872489798999718,
+   "t": 3.18,
+   "err": {
+    "persistence": 0.7166776779701391,
+    "ols_120d": 1.1549779186374993,
+    "damped_half": 0.907178046028587,
+    "mean_last3": 0.6087298387473621
+   },
+   "wis": {
+    "ols_120d": 0.5086611784801107,
+    "persistence": 0.3243344408945531
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 3
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2012-02-24",
+   "target": "2012-02-28",
+   "obs": 163,
+   "z": 1.63267156534498,
+   "t": 2.78,
+   "err": {
+    "persistence": 0.8979415932059587,
+    "ols_120d": 0.7550572463970713,
+    "damped_half": 0.8928663218099584,
+    "mean_last3": 0.7959634145830099
+   },
+   "wis": {
+    "ols_120d": 0.3052749357685756,
+    "persistence": 0.47719187206724234
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 4
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2012-02-28",
+   "target": "2012-03-19",
+   "obs": 164,
+   "z": -1.7151349204493949,
+   "t": 2.57,
+   "err": {
+    "persistence": 1.7047480922384253,
+    "ols_120d": 1.1986407628418667,
+    "damped_half": 1.7821658490295889,
+    "mean_last3": 1.0395847154054572
+   },
+   "wis": {
+    "ols_120d": 0.5336279525827017,
+    "persistence": 0.786658826295316
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": "growing",
+   "df": 5
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2012-03-19",
+   "target": "2012-04-02",
+   "obs": 166,
+   "z": 0.21484262521662414,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.5679840376059393,
+    "ols_120d": 0.15839179093464828,
+    "damped_half": 0.5698851692994457,
+    "mean_last3": 0.243188221453154
+   },
+   "wis": {
+    "ols_120d": 0.19930514884624986,
+    "persistence": 0.24309719622127074
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": "declining",
+   "df": 5
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2012-04-02",
+   "target": "2012-04-12",
+   "obs": 167,
+   "z": -0.22096633660566498,
+   "t": 2.57,
+   "err": {
+    "persistence": 0.19415601444095743,
+    "ols_120d": 0.1313145897078576,
+    "damped_half": 0.19884586973913898,
+    "mean_last3": 0.503657134287378
+   },
+   "wis": {
+    "ols_120d": 0.17860533986346255,
+    "persistence": 0.24816599674302822
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 5
+  },
+  {
+   "pathogen": "avian-influenza",
+   "region": "Africa",
+   "episode_start": "2008-12-16",
+   "as_of": "2012-04-12",
+   "target": "2012-06-07",
+   "obs": 168,
+   "z": -1.746239432859207,
+   "t": 2.45,
+   "err": {
+    "persistence": 1.1939224684724348,
+    "ols_120d": 1.331131197056378,
+    "damped_half": 1.196537267951908,
+    "mean_last3": 1.1735135968412274
+   },
+   "wis": {
+    "ols_120d": 0.6075872573231209,
+    "persistence": 0.5342301012494811
+   },
+   "dir_trend": "flat",
+   "dir_last_change": "declining",
+   "dir_realised": null,
+   "df": 6
+  },
+  {
+   "pathogen": "influenza",
+   "region": "Europe",
+   "episode_start": "2009-06-19",
+   "as_of": "2009-10-09",
+   "target": "2009-10-25",
+   "obs": 440000,
+   "z": -1.0105659891034564,
+   "t": 12.71,
+   "err": {
+    "persistence": 0.1000063967438436,
+    "ols_120d": 7.986807642465809,
+    "damped_half": 4.048150857184002,
+    "mean_last3": 1.1962880160173093
+   },
+   "wis": {
+    "ols_120d": 8.24729289789089,
+    "persistence": 6.054892579783833
+   },
+   "dir_trend": "growing",
+   "dir_last_change": "growing",
+   "dir_realised": null,
+   "df": 1
+  }
+ ],
+ "summary": {
+  "n": 303,
+  "episodes": 40,
+  "wis_new_cases": {
+   "ols_120d": 0.673,
+   "persistence": 0.597,
+   "relative_trend_to_persistence": 1.127,
+   "trend_minus_persistence_ci95_episode_bootstrap": [
+    0.029,
+    0.153
+   ],
+   "trend_better_share": 0.455,
+   "scale": "log(1 + new cases)",
+   "intervals": "median and central 50/80/95% intervals, nominal (no x1.2 widening)"
+  },
+  "mae_log_new_cases": {
+   "persistence": 0.649,
+   "ols_120d": 0.859,
+   "damped_half": 0.706,
+   "mean_last3": 0.729
+  },
+  "persistence_beats_trend_share": 0.611,
+  "coverage_95_nominal": 0.921,
+  "inflation_fit_pre_split": 1.2,
+  "split": "2015-01-01",
+  "n_train": 189,
+  "n_test": 114,
+  "coverage_test_nominal": 0.904,
+  "coverage_test_inflated": 0.93,
+  "test_share_ebola": 0.87,
+  "coverage_by_df": {
+   "1-3": 0.925,
+   "4-10": 0.95,
+   "11+": 0.868
+  },
+  "direction_n": 225,
+  "direction_horizon_days": 42,
+  "direction_accuracy": {
+   "trend_120d": 0.311,
+   "last_change": 0.4,
+   "always_declining": 0.391
+  },
+  "direction_confusion_trend": {
+   "declining->declining": 32,
+   "declining->flat": 11,
+   "declining->growing": 31,
+   "flat->declining": 38,
+   "flat->flat": 17,
+   "flat->growing": 25,
+   "growing->declining": 18,
+   "growing->flat": 32,
+   "growing->growing": 21
+  },
+  "by_pathogen": {
+   "ebola": {
+    "n": 133,
+    "coverage_nominal": 0.895,
+    "mae_trend": 0.92,
+    "mae_persistence": 0.67
+   },
+   "avian-influenza": {
+    "n": 113,
+    "coverage_nominal": 0.938,
+    "mae_trend": 0.62,
+    "mae_persistence": 0.52
+   },
+   "cholera": {
+    "n": 31,
+    "coverage_nominal": 0.935,
+    "mae_trend": 1.26,
+    "mae_persistence": 0.8
+   },
+   "marburg": {
+    "n": 11,
+    "coverage_nominal": 0.909,
+    "mae_trend": 0.96,
+    "mae_persistence": 1.02
+   },
+   "mers": {
+    "n": 10,
+    "coverage_nominal": 1.0,
+    "mae_trend": 0.49,
+    "mae_persistence": 0.57
+   }
+  }
+ }
+}

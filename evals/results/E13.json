@@ -1,0 +1,107 @@
+{
+ "eval": "E13",
+ "registered_commit": "6f0f03b062c26b8d45dacc46dc63f431b4ac938c",
+ "run_commit": "6f0f03b062c26b8d45dacc46dc63f431b4ac938c",
+ "run_at": "2026-12-10",
+ "spread": {
+  "scores": {
+   "model": {
+    "brier": 0.2098,
+    "logloss": 0.6055,
+    "auc": 0.703,
+    "skill_vs_base": 0.105,
+    "murphy": {
+     "reliability": 0.0058,
+     "resolution": 0.0293,
+     "uncertainty": 0.2335
+    }
+   },
+   "count_only": {
+    "brier": 0.2265,
+    "logloss": 0.6445,
+    "auc": 0.619,
+    "skill_vs_base": 0.034,
+    "murphy": {
+     "reliability": 0.0035,
+     "resolution": 0.0117,
+     "uncertainty": 0.2335
+    }
+   },
+   "base_rate": {
+    "brier": 0.2345,
+    "logloss": 0.6619,
+    "auc": 0.5,
+    "skill_vs_base": 0.0,
+    "murphy": {
+     "reliability": 0.001,
+     "resolution": 0.0,
+     "uncertainty": 0.2335
+    }
+   }
+  },
+  "delta_count_minus_model": {
+   "point": 0.0167,
+   "lo95": 0.0042,
+   "hi95": 0.03
+  },
+  "n_rows": 716,
+  "n_positive": 266,
+  "n_pathogens": 27,
+  "n_train": 1379
+ },
+ "continue": {
+  "scores": {
+   "model": {
+    "brier": 0.1711,
+    "logloss": 0.508,
+    "auc": 0.826,
+    "skill_vs_base": 0.31,
+    "murphy": {
+     "reliability": 0.0045,
+     "resolution": 0.0806,
+     "uncertainty": 0.2476
+    }
+   },
+   "count_only": {
+    "brier": 0.2058,
+    "logloss": 0.5955,
+    "auc": 0.734,
+    "skill_vs_base": 0.17,
+    "murphy": {
+     "reliability": 0.0039,
+     "resolution": 0.0456,
+     "uncertainty": 0.2476
+    }
+   },
+   "base_rate": {
+    "brier": 0.2478,
+    "logloss": 0.6888,
+    "auc": 0.5,
+    "skill_vs_base": 0.0,
+    "murphy": {
+     "reliability": 0.0002,
+     "resolution": 0.0,
+     "uncertainty": 0.2476
+    }
+   }
+  },
+  "delta_count_minus_model": {
+   "point": 0.0347,
+   "lo95": 0.0209,
+   "hi95": 0.0538
+  },
+  "n_rows": 716,
+  "n_positive": 393,
+  "n_pathogens": 27,
+  "n_train": 1379
+ },
+ "primary": {
+  "outcome": "continue",
+  "metric": "Brier(count_only) - Brier(model)",
+  "point": 0.0347,
+  "lo95": 0.0209,
+  "hi95": 0.0538,
+  "pass": true,
+  "verdict": "the model beats counting reports in the hold-out"
+ }
+}
